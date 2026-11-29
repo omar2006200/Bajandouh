@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx1kjddbwyy7j",
+    "action": "add-customer",
+    "title": "إضافة: ولاية ناجي محمد",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "29/11/2026 11:19 AM",
+    "ts": 1795940389487,
+    "month": "2026-11"
+  },
+  {
     "id": "mx1k0q1619p48",
     "action": "add-order",
     "title": "طلب جديد: 1558",
