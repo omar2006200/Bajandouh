@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx1llln9sow3q",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام الا نور عوض سعيد بن نويصر",
+    "type": "success",
+    "time": "29/11/2026 11:49 AM",
+    "ts": 1795942173141,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mx07q2rk27ztq",
+    "orderInvoice": "1526"
+  },
+  {
     "id": "mx1ll8y5coo51",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام عبدالرحيم المسجدي",
