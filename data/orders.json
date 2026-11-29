@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "invoice": "1548",
+    "branch": "الرئيسي",
+    "customerId": "muz67cxs7p38p",
+    "customerPhone": "772040167",
+    "customer": "فاطمة محمد عبدالله القثمي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "29/11/2026 09:55 AM",
+    "approvalDate": "29/11/2026 09:55 AM",
+    "id": "mx1hizcmzr2f9",
+    "createdAt": "29/11/2026 09:55 AM"
+  }
+]
