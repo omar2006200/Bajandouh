@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx222h2v5epuv",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام هبة بافقير",
+    "type": "success",
+    "time": "29/11/2026 07:30 PM",
+    "ts": 1795969834231,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mx0ny5oyl8j0v",
+    "orderInvoice": "1545"
+  },
+  {
     "id": "mx1zejdwe8jno",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل متجر روى",
@@ -3508,23 +3522,5 @@
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
-  },
-  {
-    "id": "mwtbomo1d3jxb",
-    "title": "إلغاء استلام",
-    "message": "تم إلغاء استلام الطلب للعميل متجر نور الكثيري",
-    "type": "warning",
-    "time": "23/11/2026 04:49 PM",
-    "ts": 1795441788865,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "المحل",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mwi2n93wp6ug2",
-    "orderInvoice": "1259"
   }
 ]
