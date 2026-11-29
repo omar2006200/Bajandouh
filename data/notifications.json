@@ -3531,23 +3531,5 @@
     "category": "delivery",
     "orderId": "mwnrx43kuc1wz",
     "orderInvoice": "1347"
-  },
-  {
-    "id": "mwrf4shlcea2t",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل متجر اختياري حريضة يسلم صالح عشيت",
-    "type": "success",
-    "time": "22/11/2026 08:50 AM",
-    "ts": 1795326649401,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "المحل"
-    ],
-    "category": "delivery",
-    "orderId": "mwme9xpblx6v3",
-    "orderInvoice": "1333"
   }
 ]
