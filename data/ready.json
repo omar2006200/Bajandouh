@@ -548,5 +548,26 @@
     "waSentCount": 0,
     "transferredAt": "29/11/2026 11:35 AM",
     "transferredBy": "اشرف"
+  },
+  {
+    "invoice": "1560",
+    "branch": "الرئيسي",
+    "customerId": "mwn4x8ahypte6",
+    "customerPhone": "782385962",
+    "customer": "ابراهيم صالح محمد بن عبدالحق",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "29/11/2026 11:55 AM",
+    "approvalDate": "29/11/2026 11:55 AM",
+    "id": "mx1lt5e4drvwb",
+    "createdAt": "29/11/2026 11:55 AM",
+    "transferredAt": "29/11/2026 11:55 AM",
+    "transferredBy": "اشرف"
   }
 ]
