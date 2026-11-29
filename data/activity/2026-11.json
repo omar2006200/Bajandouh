@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx225pdym5olb",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1553",
+    "description": "العميل: وهبي احمد سعيد عصعوص",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 07:33 PM",
+    "ts": 1795969984966,
+    "month": "2026-11"
+  },
+  {
     "id": "mx222h2vz2v2n",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1545",
