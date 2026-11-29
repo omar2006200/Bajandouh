@@ -3512,23 +3512,5 @@
     "category": "delivery",
     "orderId": "mwtbvkwlho5io",
     "orderInvoice": "1352"
-  },
-  {
-    "id": "mwtbvwe7o6jyn",
-    "title": "نقل طلبات",
-    "message": "تم نقل 1 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "23/11/2026 04:55 PM",
-    "ts": 1795442128063,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "اشرف",
-      "المحل",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
