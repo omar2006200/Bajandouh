@@ -154,5 +154,24 @@
     "approvalDate": "29/11/2026 11:05 AM",
     "id": "mx1k0q16fegrl",
     "createdAt": "29/11/2026 11:05 AM"
+  },
+  {
+    "invoice": "1559",
+    "branch": "الرئيسي",
+    "customerId": "mx1kjddb4o4h8",
+    "customerPhone": "739265378",
+    "customer": "ولاية ناجي محمد",
+    "location": "حجر المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "29/11/2026 11:19 AM",
+    "approvalDate": "29/11/2026 11:19 AM",
+    "id": "mx1kjj949y34w",
+    "createdAt": "29/11/2026 11:19 AM"
   }
 ]
