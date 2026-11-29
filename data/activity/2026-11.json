@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx22gx1phjzd5",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1542",
+    "description": "العميل: منى عمر مبارك الخامر - أم هاجر ناصر",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 07:41 PM",
+    "ts": 1795970508109,
+    "month": "2026-11"
+  },
+  {
     "id": "mx225pdym5olb",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1553",
