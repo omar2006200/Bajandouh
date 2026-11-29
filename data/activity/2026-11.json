@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx1zcnzxy3mvf",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1546",
+    "description": "العميل: ام سعيد باعباد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 06:14 PM",
+    "ts": 1795965270909,
+    "month": "2026-11"
+  },
+  {
     "id": "mx1z424snu3i9",
     "action": "add-order",
     "title": "طلب جديد: 1563",
