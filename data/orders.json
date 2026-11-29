@@ -96,5 +96,24 @@
     "approvalDate": "29/11/2026 06:20 PM",
     "id": "mx1zkirbvxymv",
     "createdAt": "29/11/2026 06:20 PM"
+  },
+  {
+    "invoice": "1568",
+    "branch": "الرئيسي",
+    "customerId": "mv231e7j1pjea",
+    "customerPhone": "777531348",
+    "customer": "مريم سالم عبيد مصيباح ام طيبة",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "29/11/2026 06:22 PM",
+    "approvalDate": "29/11/2026 06:22 PM",
+    "id": "mx1zmihmkan3c",
+    "createdAt": "29/11/2026 06:22 PM"
   }
 ]
