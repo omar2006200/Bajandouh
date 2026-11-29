@@ -16,7 +16,8 @@
     "updatedAt": "29/11/2026 05:54 PM",
     "approvalDate": "29/11/2026 05:54 PM",
     "id": "mx1ynjze67ucb",
-    "createdAt": "29/11/2026 05:54 PM"
+    "createdAt": "29/11/2026 05:54 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1562",
@@ -35,7 +36,8 @@
     "updatedAt": "29/11/2026 06:05 PM",
     "approvalDate": "29/11/2026 06:05 PM",
     "id": "mx1z1gcfsmrou",
-    "createdAt": "29/11/2026 06:05 PM"
+    "createdAt": "29/11/2026 06:05 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1563",
@@ -54,6 +56,26 @@
     "updatedAt": "29/11/2026 06:07 PM",
     "approvalDate": "29/11/2026 06:07 PM",
     "id": "mx1z424sqnrc2",
-    "createdAt": "29/11/2026 06:07 PM"
+    "createdAt": "29/11/2026 06:07 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1564",
+    "branch": "الرئيسي",
+    "customerId": "c151",
+    "customerPhone": "",
+    "customer": "ام محمد عبدالرحمن محمد باشامخة",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالله باوزير",
+    "driverPhone": "771317281",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "29/11/2026 06:12 PM",
+    "approvalDate": "29/11/2026 06:12 PM",
+    "id": "mx1zajv1q1rzq",
+    "createdAt": "29/11/2026 06:12 PM"
   }
 ]
