@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx1ll8y5qil16",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1529",
+    "description": "العميل: ام عبدالرحيم المسجدي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 11:49 AM",
+    "ts": 1795942156685,
+    "month": "2026-11"
+  },
+  {
+    "id": "mx1ll74ts0tri",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1476",
+    "description": "العميل: أم قصي محمد  باكثير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 11:49 AM",
+    "ts": 1795942154333,
+    "month": "2026-11"
+  },
+  {
     "id": "mx1l443993lu8",
     "action": "bulk-transfer",
     "title": "تحويل جماعي: 9",
