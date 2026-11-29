@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx1j5phti3eru",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1457",
+    "description": "العميل: ام عبدالله باراس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 10:41 AM",
+    "ts": 1795938072401,
+    "month": "2026-11"
+  },
+  {
+    "id": "mx1j5bojjzfsv",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 10:40 AM",
+    "ts": 1795938054499,
+    "month": "2026-11"
+  },
+  {
     "id": "mx1iof1bhqrdr",
     "action": "edit-order",
     "title": "تعديل: 1552",
