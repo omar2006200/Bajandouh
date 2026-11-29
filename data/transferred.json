@@ -1,28 +1,5 @@
 [
   {
-    "invoice": "1128",
-    "branch": "الرئيسي",
-    "customerId": "mw906pu4wu768",
-    "customerPhone": "739656488",
-    "customer": "فهمي حسن بادبيس",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "09/11/2026 11:32 AM",
-    "approvalDate": "09/11/2026 11:32 AM",
-    "id": "mw906wj5i0k63",
-    "createdAt": "09/11/2026 11:32 AM",
-    "transferredAt": "09/11/2026 12:01 PM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا",
-    "waSentCount": 0
-  },
-  {
     "invoice": "1250",
     "branch": "الرئيسي",
     "customerId": "mwhzs8nfo9269",
