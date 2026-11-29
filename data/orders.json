@@ -55,5 +55,24 @@
     "approvalDate": "29/11/2026 10:16 AM",
     "id": "mx1iai31g285u",
     "createdAt": "29/11/2026 10:16 AM"
+  },
+  {
+    "invoice": "1552",
+    "branch": "الرئيسي",
+    "customerId": "muy9jfbgzbsom",
+    "customerPhone": "771425685",
+    "customer": "سعيد صالح عبود باموسي - 771425685",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "29/11/2026 10:22 AM",
+    "approvalDate": "29/11/2026 10:22 AM",
+    "id": "mx1ihdac78e54",
+    "createdAt": "29/11/2026 10:22 AM"
   }
 ]
