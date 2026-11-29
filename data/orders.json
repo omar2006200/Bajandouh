@@ -76,7 +76,8 @@
     "updatedAt": "29/11/2026 06:18 PM",
     "approvalDate": "29/11/2026 06:18 PM",
     "id": "mx1zi0awdhqrv",
-    "createdAt": "29/11/2026 06:18 PM"
+    "createdAt": "29/11/2026 06:18 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1567",
@@ -95,7 +96,8 @@
     "updatedAt": "29/11/2026 06:20 PM",
     "approvalDate": "29/11/2026 06:20 PM",
     "id": "mx1zkirbvxymv",
-    "createdAt": "29/11/2026 06:20 PM"
+    "createdAt": "29/11/2026 06:20 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1568",
@@ -114,7 +116,8 @@
     "updatedAt": "29/11/2026 06:22 PM",
     "approvalDate": "29/11/2026 06:22 PM",
     "id": "mx1zmihmkan3c",
-    "createdAt": "29/11/2026 06:22 PM"
+    "createdAt": "29/11/2026 06:22 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1569",
@@ -133,7 +136,8 @@
     "updatedAt": "29/11/2026 06:27 PM",
     "approvalDate": "29/11/2026 06:27 PM",
     "id": "mx1ztq044qd5o",
-    "createdAt": "29/11/2026 06:27 PM"
+    "createdAt": "29/11/2026 06:27 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1570",
@@ -152,6 +156,26 @@
     "updatedAt": "29/11/2026 06:30 PM",
     "approvalDate": "29/11/2026 06:30 PM",
     "id": "mx1zxln3k8ag2",
-    "createdAt": "29/11/2026 06:30 PM"
+    "createdAt": "29/11/2026 06:30 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1571",
+    "branch": "الرئيسي",
+    "customerId": "c157",
+    "customerPhone": "774079226",
+    "customer": "ام محمد الكثيري",
+    "location": "شبام",
+    "status": "قيد التجهيز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون + مرايه في المحل",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "29/11/2026 08:00 PM",
+    "approvalDate": "",
+    "id": "mx234yzwxexo1",
+    "createdAt": "29/11/2026 08:00 PM"
   }
 ]
