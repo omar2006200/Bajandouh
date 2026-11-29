@@ -58,5 +58,24 @@
     "id": "mx1zajv1q1rzq",
     "createdAt": "29/11/2026 06:12 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "1566",
+    "branch": "الرئيسي",
+    "customerId": "mvsbqno5ubmoj",
+    "customerPhone": "718753294",
+    "customer": "رجب الحضرمي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "29/11/2026 06:18 PM",
+    "approvalDate": "29/11/2026 06:18 PM",
+    "id": "mx1zi0awdhqrv",
+    "createdAt": "29/11/2026 06:18 PM"
   }
 ]
