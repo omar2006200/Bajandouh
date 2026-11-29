@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx1hizcmpsn6k",
+    "action": "add-order",
+    "title": "طلب جديد: 1548",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "29/11/2026 09:55 AM",
+    "ts": 1795935332470,
+    "month": "2026-11"
+  },
+  {
+    "id": "mx1fp6a6z1jw3",
+    "action": "invoice-settings",
+    "title": "تحديث إعدادات الفاتورة",
+    "description": "",
+    "type": "info",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "29/11/2026 09:04 AM",
+    "ts": 1795932262158,
+    "month": "2026-11"
+  },
+  {
     "id": "mx1fkjag1hw1r",
     "action": "bulk-transfer",
     "title": "تحويل جماعي: 16",
