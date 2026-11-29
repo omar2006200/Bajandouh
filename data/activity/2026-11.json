@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx2568rjvnxux",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1540",
+    "description": "العميل: ام علي حلة - علي عبدالله صالح باتيس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 08:57 PM",
+    "ts": 1795975048927,
+    "month": "2026-11"
+  },
+  {
     "id": "mx23kkfjq86kb",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1555",
