@@ -77,5 +77,24 @@
     "approvalDate": "29/11/2026 06:18 PM",
     "id": "mx1zi0awdhqrv",
     "createdAt": "29/11/2026 06:18 PM"
+  },
+  {
+    "invoice": "1567",
+    "branch": "الرئيسي",
+    "customerId": "c125",
+    "customerPhone": "773322636",
+    "customer": "احمد حسين علي باعلوي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "29/11/2026 06:20 PM",
+    "approvalDate": "29/11/2026 06:20 PM",
+    "id": "mx1zkirbvxymv",
+    "createdAt": "29/11/2026 06:20 PM"
   }
 ]
