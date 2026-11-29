@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx1wanromxyn3",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1128",
+    "description": "العميل: فهمي حسن بادبيس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 04:48 PM",
+    "ts": 1795960138452,
+    "month": "2026-11"
+  },
+  {
     "id": "mx1wadfn3xqhb",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1449",
