@@ -135,5 +135,24 @@
     "approvalDate": "29/11/2026 10:55 AM",
     "id": "mx1jnmde1wytu",
     "createdAt": "29/11/2026 10:55 AM"
+  },
+  {
+    "invoice": "1558",
+    "branch": "الرئيسي",
+    "customerId": "mx1k0csx6iaap",
+    "customerPhone": "777342232-770812633",
+    "customer": "طلال عبد سالم قمزاوي",
+    "location": "المهرة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "29/11/2026 11:05 AM",
+    "approvalDate": "29/11/2026 11:05 AM",
+    "id": "mx1k0q16fegrl",
+    "createdAt": "29/11/2026 11:05 AM"
   }
 ]
