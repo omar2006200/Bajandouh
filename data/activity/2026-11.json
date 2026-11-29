@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx1m34yqx3mp5",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1515",
+    "description": "العميل: محمد احمد حسين باجامزه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 12:03 PM",
+    "ts": 1795942991330,
+    "month": "2026-11"
+  },
+  {
     "id": "mx1ltcp3thsds",
     "action": "bulk-transfer",
     "title": "تحويل جماعي: 1",
