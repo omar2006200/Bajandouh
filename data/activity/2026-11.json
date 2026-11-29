@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx23kkfjq86kb",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1555",
+    "description": "العميل: ام علي محمد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 08:12 PM",
+    "ts": 1795972357999,
+    "month": "2026-11"
+  },
+  {
+    "id": "mx23kir3ej0ts",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1492",
+    "description": "العميل: ام علي محمد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/11/2026 08:12 PM",
+    "ts": 1795972355823,
+    "month": "2026-11"
+  },
+  {
     "id": "mx23egbgzng37",
     "action": "add-order",
     "title": "طلب جديد: 1572",
