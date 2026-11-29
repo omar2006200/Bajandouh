@@ -28904,5 +28904,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "29/11/2026 07:30 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1553",
+    "branch": "الرئيسي",
+    "customerId": "c159",
+    "customerPhone": "",
+    "customer": "وهبي احمد سعيد عصعوص",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "29/11/2026 10:41 AM",
+    "approvalDate": "29/11/2026 10:39 AM",
+    "id": "mx1j3i1ynagx1",
+    "createdAt": "29/11/2026 10:39 AM",
+    "waSentCount": 0,
+    "transferredAt": "29/11/2026 04:49 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "29/11/2026 07:33 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "29/11/2026 07:33 PM",
+    "archivedBy": "المحل"
   }
 ]
