@@ -176,6 +176,26 @@
     "updatedAt": "29/11/2026 08:00 PM",
     "approvalDate": "29/11/2026 08:00 PM",
     "id": "mx234yzwxexo1",
-    "createdAt": "29/11/2026 08:00 PM"
+    "createdAt": "29/11/2026 08:00 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1572",
+    "branch": "الرئيسي",
+    "customerId": "mvzcgn16p8ot6",
+    "customerPhone": "783955810",
+    "customer": "خالد علي سعيد بارجاش",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "29/11/2026 08:07 PM",
+    "approvalDate": "29/11/2026 08:07 PM",
+    "id": "mx23egbf26aag",
+    "createdAt": "29/11/2026 08:07 PM"
   }
 ]
