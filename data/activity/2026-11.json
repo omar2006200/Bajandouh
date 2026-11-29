@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx1zajv1sozd4",
+    "action": "add-order",
+    "title": "طلب جديد: 1564",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "29/11/2026 06:12 PM",
+    "ts": 1795965172237,
+    "month": "2026-11"
+  },
+  {
     "id": "mx1zcnzxy3mvf",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1546",
