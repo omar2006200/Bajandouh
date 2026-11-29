@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx1yjtvcdd6hy",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام نور النهدي ايمان احمد سالمين بلعفير",
+    "type": "success",
+    "time": "29/11/2026 05:52 PM",
+    "ts": 1795963925496,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mwvrglsgnz3o9",
+    "orderInvoice": "1464"
+  },
+  {
     "id": "mx1yjl6o04j6d",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل عمر خالد سعيد بن عبدات",
