@@ -166,7 +166,7 @@
     "customerPhone": "774079226",
     "customer": "ام محمد الكثيري",
     "location": "شبام",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "مكتب",
     "driver": "مكتب الجعيدي",
     "driverPhone": "لايوجد",
@@ -174,7 +174,7 @@
     "customData": {},
     "lastEditBy": "عمر باحسين",
     "updatedAt": "29/11/2026 08:00 PM",
-    "approvalDate": "",
+    "approvalDate": "29/11/2026 08:00 PM",
     "id": "mx234yzwxexo1",
     "createdAt": "29/11/2026 08:00 PM"
   }
