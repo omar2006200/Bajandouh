@@ -3518,23 +3518,5 @@
     "category": "delivery",
     "orderId": "mwrjg1i3p58as",
     "orderInvoice": "1388"
-  },
-  {
-    "id": "mws53pt8vizbd",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام وليد الجفري احمد نبيل احمد خرد",
-    "type": "success",
-    "time": "22/11/2026 08:57 PM",
-    "ts": 1795370269292,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "المحل",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mws512tum67w4",
-    "orderInvoice": "1417"
   }
 ]
