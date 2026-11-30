@@ -29255,5 +29255,32 @@
     "receiptUpdatedBy": "عمر باحسين",
     "archivedAt": "30/11/2026 05:02 PM",
     "archivedBy": "عمر باحسين"
+  },
+  {
+    "invoice": "1565",
+    "branch": "الرئيسي",
+    "customerId": "muz9aoqbnvvrn",
+    "customerPhone": "776497405",
+    "customer": "ام ابراهيم  محمد باموسى",
+    "location": "فوة",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس ل ثلاجة حضرموت",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "29/11/2026 06:14 PM",
+    "approvalDate": "29/11/2026 06:14 PM",
+    "id": "mx1zc3vfsdo3w",
+    "createdAt": "29/11/2026 06:14 PM",
+    "transferredAt": "30/11/2026 10:57 AM",
+    "transferredBy": "اشرف",
+    "waSentCount": 0,
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "30/11/2026 05:03 PM",
+    "receiptUpdatedBy": "عمر باحسين",
+    "archivedAt": "30/11/2026 05:03 PM",
+    "archivedBy": "عمر باحسين"
   }
 ]
