@@ -8,7 +8,9 @@
     "ts": 1796025430053,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -22,7 +24,9 @@
     "ts": 1796025194784,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mx1i8149e9cd3",
     "orderInvoice": "1552"
@@ -36,7 +40,9 @@
     "ts": 1796023397678,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mx1hizcmzr2f9",
     "orderInvoice": "1549"
@@ -50,7 +56,9 @@
     "ts": 1796023371840,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mwq7lw62cv998",
     "orderInvoice": "1371"
@@ -64,7 +72,9 @@
     "ts": 1796023223622,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mx1kjj949y34w",
     "orderInvoice": "1559"
@@ -78,7 +88,9 @@
     "ts": 1796022884959,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mx1k0q16fegrl",
     "orderInvoice": "1558"
@@ -92,7 +104,9 @@
     "ts": 1796022876247,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mx1j5o6477ews",
     "orderInvoice": "1554"
@@ -106,7 +120,9 @@
     "ts": 1796022869047,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mx07n1kfwwkb9",
     "orderInvoice": "1524"
@@ -120,7 +136,9 @@
     "ts": 1795975048928,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mx0nrne4jrxaf",
     "orderInvoice": "1540"
