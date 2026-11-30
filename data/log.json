@@ -29579,5 +29579,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "30/11/2026 07:28 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1394",
+    "branch": "الرئيسي",
+    "customerId": "c132",
+    "customerPhone": "774680098",
+    "customer": "ام منيف",
+    "location": "الحامي",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/11/2026 11:33 AM",
+    "approvalDate": "22/11/2026 11:33 AM",
+    "id": "mwrkyjo48loki",
+    "createdAt": "22/11/2026 11:33 AM",
+    "transferredAt": "22/11/2026 11:52 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "30/11/2026 08:00 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "30/11/2026 08:00 PM",
+    "archivedBy": "المحل"
   }
 ]
