@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx3hfk89yeyqz",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1563",
+    "description": "العميل: ام صالح التميمي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "30/11/2026 07:28 PM",
+    "ts": 1796056105257,
+    "month": "2026-11"
+  },
+  {
     "id": "mx3h4b63dkebn",
     "action": "change-status",
     "title": "تغيير حالة: 1592",
