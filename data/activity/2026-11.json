@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx2z11k0jycil",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1552",
+    "description": "العميل: ام الهيثم شبوة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "30/11/2026 10:53 AM",
+    "ts": 1796025194784,
+    "month": "2026-11"
+  },
+  {
     "id": "mx2xyiwe2u8ol",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1549",
