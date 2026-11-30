@@ -312,5 +312,24 @@
     "approvalDate": "30/11/2026 09:42 AM",
     "id": "mx2whs4r86xom",
     "createdAt": "30/11/2026 09:42 AM"
+  },
+  {
+    "invoice": "1579",
+    "branch": "الرئيسي",
+    "customerId": "muyem2o1vs66l",
+    "customerPhone": "781318081",
+    "customer": "ام جابر جابر زايد هادي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "30/11/2026 09:43 AM",
+    "approvalDate": "30/11/2026 09:43 AM",
+    "id": "mx2wiwynz26fs",
+    "createdAt": "30/11/2026 09:43 AM"
   }
 ]
