@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx2xyiwe2u8ol",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1549",
+    "description": "العميل: فاطمة محمد عبدالله القثمي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "30/11/2026 10:23 AM",
+    "ts": 1796023397678,
+    "month": "2026-11"
+  },
+  {
     "id": "mx2xxyyo2gknv",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1371",
