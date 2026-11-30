@@ -29147,5 +29147,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "30/11/2026 10:20 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1371",
+    "branch": "الرئيسي",
+    "customerId": "mwq7lihz8azrr",
+    "customerPhone": "784854908",
+    "customer": "ليلى حمود حسان مدهش",
+    "location": "تعيز",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون + سلة",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "21/11/2026 12:32 PM",
+    "approvalDate": "21/11/2026 12:32 PM",
+    "id": "mwq7lw62cv998",
+    "createdAt": "21/11/2026 12:32 PM",
+    "transferredAt": "21/11/2026 04:43 PM",
+    "transferredBy": "اشرف",
+    "waSentCount": 0,
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "30/11/2026 10:22 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "30/11/2026 10:22 AM",
+    "archivedBy": "المحل"
   }
 ]
