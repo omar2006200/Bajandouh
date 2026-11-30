@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx2xxyyo2gknv",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1371",
+    "description": "العميل: ليلى حمود حسان مدهش",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "30/11/2026 10:22 AM",
+    "ts": 1796023371840,
+    "month": "2026-11"
+  },
+  {
     "id": "mx2xuslipz5e9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1559",
