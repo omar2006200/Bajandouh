@@ -196,6 +196,26 @@
     "updatedAt": "29/11/2026 08:07 PM",
     "approvalDate": "29/11/2026 08:07 PM",
     "id": "mx23egbf26aag",
-    "createdAt": "29/11/2026 08:07 PM"
+    "createdAt": "29/11/2026 08:07 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1573",
+    "branch": "الرئيسي",
+    "customerId": "mw0e3s9ulsr5r",
+    "customerPhone": "772074431",
+    "customer": "عمر سعيد المعاري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "30/11/2026 09:38 AM",
+    "approvalDate": "30/11/2026 09:38 AM",
+    "id": "mx2wdj1696z68",
+    "createdAt": "30/11/2026 09:38 AM"
   }
 ]
