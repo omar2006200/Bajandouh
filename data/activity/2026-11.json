@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx3c8qy2jr00q",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1565",
+    "description": "العميل: ام ابراهيم  محمد باموسى",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "30/11/2026 05:03 PM",
+    "ts": 1796047389290,
+    "month": "2026-11"
+  },
+  {
     "id": "mx3c8g9hr2unw",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1561",
