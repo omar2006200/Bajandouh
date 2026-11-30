@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx3ge6z2je1e3",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل عمر سعيد المعاري",
+    "type": "success",
+    "time": "30/11/2026 06:59 PM",
+    "ts": 1796054361806,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mx2wdj1696z68",
+    "orderInvoice": "1573"
+  },
+  {
     "id": "mx3ge0qf70c2s",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل متجر لبسي",
