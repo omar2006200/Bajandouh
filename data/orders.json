@@ -236,5 +236,24 @@
     "approvalDate": "30/11/2026 09:39 AM",
     "id": "mx2we3w04zw6o",
     "createdAt": "30/11/2026 09:39 AM"
+  },
+  {
+    "invoice": "1575",
+    "branch": "الرئيسي",
+    "customerId": "c132",
+    "customerPhone": "774680098",
+    "customer": "ام منيف",
+    "location": "الحامي",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "30/11/2026 09:40 AM",
+    "approvalDate": "30/11/2026 09:40 AM",
+    "id": "mx2wevj2o67xh",
+    "createdAt": "30/11/2026 09:40 AM"
   }
 ]
