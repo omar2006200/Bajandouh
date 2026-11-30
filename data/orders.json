@@ -16,7 +16,8 @@
     "updatedAt": "30/11/2026 05:19 PM",
     "approvalDate": "30/11/2026 05:19 PM",
     "id": "mx3cuec28qahx",
-    "createdAt": "30/11/2026 05:19 PM"
+    "createdAt": "30/11/2026 05:19 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1585",
@@ -35,7 +36,8 @@
     "updatedAt": "30/11/2026 05:38 PM",
     "approvalDate": "30/11/2026 05:38 PM",
     "id": "mx3di3n18hmsc",
-    "createdAt": "30/11/2026 05:38 PM"
+    "createdAt": "30/11/2026 05:38 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1586",
@@ -54,7 +56,8 @@
     "updatedAt": "30/11/2026 05:39 PM",
     "approvalDate": "30/11/2026 05:39 PM",
     "id": "mx3djqtt7dfrf",
-    "createdAt": "30/11/2026 05:39 PM"
+    "createdAt": "30/11/2026 05:39 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1587",
@@ -73,7 +76,8 @@
     "updatedAt": "30/11/2026 05:42 PM",
     "approvalDate": "30/11/2026 05:42 PM",
     "id": "mx3dnituewecc",
-    "createdAt": "30/11/2026 05:42 PM"
+    "createdAt": "30/11/2026 05:42 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1588",
@@ -92,7 +96,8 @@
     "updatedAt": "30/11/2026 05:43 PM",
     "approvalDate": "30/11/2026 05:43 PM",
     "id": "mx3doy01ubavc",
-    "createdAt": "30/11/2026 05:43 PM"
+    "createdAt": "30/11/2026 05:43 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1589",
@@ -111,6 +116,26 @@
     "updatedAt": "30/11/2026 05:45 PM",
     "approvalDate": "30/11/2026 05:45 PM",
     "id": "mx3drgs4fmnws",
-    "createdAt": "30/11/2026 05:45 PM"
+    "createdAt": "30/11/2026 05:45 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1590",
+    "branch": "الرئيسي",
+    "customerId": "mv23e3tktnke9",
+    "customerPhone": "739282096",
+    "customer": "ام مصطفى ماهر خان",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "30/11/2026 05:48 PM",
+    "approvalDate": "30/11/2026 05:48 PM",
+    "id": "mx3dvmqscupl0",
+    "createdAt": "30/11/2026 05:48 PM"
   }
 ]
