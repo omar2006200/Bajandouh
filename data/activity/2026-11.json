@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx2xuslipz5e9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1559",
+    "description": "العميل: ولاية ناجي محمد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "30/11/2026 10:20 AM",
+    "ts": 1796023223622,
+    "month": "2026-11"
+  },
+  {
     "id": "mx2xnja7jvwx7",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1558",
