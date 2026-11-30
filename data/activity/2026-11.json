@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx3c8g9hr2unw",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1561",
+    "description": "العميل: محمد ماجد سليمان الجعيدي - خالد بن حترش",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "30/11/2026 05:02 PM",
+    "ts": 1796047375445,
+    "month": "2026-11"
+  },
+  {
+    "id": "mx3c7hajcycjj",
+    "action": "login",
+    "title": "تسجيل دخول: عمر باحسين",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "30/11/2026 05:02 PM",
+    "ts": 1796047330123,
+    "month": "2026-11"
+  },
+  {
     "id": "mx2zjc6cdf1tn",
     "action": "add-order",
     "title": "طلب جديد: 1583",
