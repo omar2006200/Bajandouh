@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx3fe7u4midbq",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1550",
+    "description": "العميل: ابراهيم خالد عوض باحشوان باطرفي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "30/11/2026 06:31 PM",
+    "ts": 1796052683308,
+    "month": "2026-11"
+  },
+  {
     "id": "mx3einzk3vvza",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1544",
