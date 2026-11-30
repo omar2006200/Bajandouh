@@ -136,6 +136,26 @@
     "updatedAt": "30/11/2026 05:48 PM",
     "approvalDate": "30/11/2026 05:48 PM",
     "id": "mx3dvmqscupl0",
-    "createdAt": "30/11/2026 05:48 PM"
+    "createdAt": "30/11/2026 05:48 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1591",
+    "branch": "الرئيسي",
+    "customerId": "mx3h3b558nfe0",
+    "customerPhone": "7801184127",
+    "customer": "محمد عبيد صالح الحداد",
+    "location": "المكلا",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "30/11/2026 07:18 PM",
+    "approvalDate": "",
+    "id": "mx3h3eik9wrax",
+    "createdAt": "30/11/2026 07:18 PM"
   }
 ]
