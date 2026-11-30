@@ -140,7 +140,7 @@
     "waSentCount": 0
   },
   {
-    "invoice": "1591",
+    "invoice": "1592",
     "branch": "الرئيسي",
     "customerId": "mx3h3b558nfe0",
     "customerPhone": "7801184127",
@@ -150,10 +150,10 @@
     "receiptMethod": "المحل",
     "driver": "",
     "driverPhone": "",
-    "notes": "",
+    "notes": "كيس",
     "customData": {},
     "lastEditBy": "عمر باحسين",
-    "updatedAt": "30/11/2026 07:18 PM",
+    "updatedAt": "30/11/2026 07:19 PM",
     "approvalDate": "",
     "id": "mx3h3eik9wrax",
     "createdAt": "30/11/2026 07:18 PM"
