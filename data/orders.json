@@ -216,7 +216,8 @@
     "updatedAt": "30/11/2026 09:38 AM",
     "approvalDate": "30/11/2026 09:38 AM",
     "id": "mx2wdj1696z68",
-    "createdAt": "30/11/2026 09:38 AM"
+    "createdAt": "30/11/2026 09:38 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1574",
@@ -235,7 +236,8 @@
     "updatedAt": "30/11/2026 09:39 AM",
     "approvalDate": "30/11/2026 09:39 AM",
     "id": "mx2we3w04zw6o",
-    "createdAt": "30/11/2026 09:39 AM"
+    "createdAt": "30/11/2026 09:39 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1575",
@@ -254,7 +256,8 @@
     "updatedAt": "30/11/2026 09:40 AM",
     "approvalDate": "30/11/2026 09:40 AM",
     "id": "mx2wevj2o67xh",
-    "createdAt": "30/11/2026 09:40 AM"
+    "createdAt": "30/11/2026 09:40 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1576",
@@ -273,7 +276,8 @@
     "updatedAt": "30/11/2026 09:40 AM",
     "approvalDate": "30/11/2026 09:40 AM",
     "id": "mx2wg19bx7biu",
-    "createdAt": "30/11/2026 09:40 AM"
+    "createdAt": "30/11/2026 09:40 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1577",
@@ -292,7 +296,8 @@
     "updatedAt": "30/11/2026 09:41 AM",
     "approvalDate": "30/11/2026 09:41 AM",
     "id": "mx2wgvsbjdax1",
-    "createdAt": "30/11/2026 09:41 AM"
+    "createdAt": "30/11/2026 09:41 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1578",
@@ -311,7 +316,8 @@
     "updatedAt": "30/11/2026 09:42 AM",
     "approvalDate": "30/11/2026 09:42 AM",
     "id": "mx2whs4r86xom",
-    "createdAt": "30/11/2026 09:42 AM"
+    "createdAt": "30/11/2026 09:42 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1579",
@@ -330,7 +336,8 @@
     "updatedAt": "30/11/2026 09:43 AM",
     "approvalDate": "30/11/2026 09:43 AM",
     "id": "mx2wiwynz26fs",
-    "createdAt": "30/11/2026 09:43 AM"
+    "createdAt": "30/11/2026 09:43 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1580",
@@ -349,6 +356,26 @@
     "updatedAt": "30/11/2026 09:44 AM",
     "approvalDate": "30/11/2026 09:44 AM",
     "id": "mx2wkcza2l1c1",
-    "createdAt": "30/11/2026 09:44 AM"
+    "createdAt": "30/11/2026 09:44 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1581",
+    "branch": "الرئيسي",
+    "customerId": "mv24pdmdscrpj",
+    "customerPhone": "736912781",
+    "customer": "ياسر محمد اللطف العسكري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "30/11/2026 11:06 AM",
+    "approvalDate": "30/11/2026 11:06 AM",
+    "id": "mx2zhkotb0jo9",
+    "createdAt": "30/11/2026 11:06 AM"
   }
 ]
