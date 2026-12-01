@@ -1,14 +1,14 @@
 [
   {
-    "id": "mx4vvb2qnn15s",
-    "action": "add-order",
-    "title": "طلب جديد: 1614",
-    "description": "",
+    "id": "mx4vys9pfdwno",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1535",
+    "description": "العميل: ام اشرف نسرين فؤاد باعباد",
     "type": "success",
     "orderId": null,
-    "user": "عمر باحسين",
-    "time": "01/12/2026 07:00 PM",
-    "ts": 1796140820690,
+    "user": "المحل",
+    "time": "01/12/2026 07:03 PM",
+    "ts": 1796140982941,
     "month": "2026-12"
   },
   {
