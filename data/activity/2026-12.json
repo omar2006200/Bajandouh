@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx4ugj8ew7xx8",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1585",
+    "description": "العميل: خالد سالم فوة مريم خالد بن هامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "01/12/2026 06:20 PM",
+    "ts": 1796138451806,
+    "month": "2026-12"
+  },
+  {
     "id": "mx4ufuquwwtbt",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1597",
