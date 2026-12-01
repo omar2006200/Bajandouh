@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx4fw7zptnlcn",
+    "action": "add-order",
+    "title": "طلب جديد: 1594",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "01/12/2026 11:33 AM",
+    "ts": 1796113989493,
+    "month": "2026-12"
+  },
+  {
     "id": "mx4dutueuwbqs",
     "action": "return-single",
     "title": "إرجاع: 1593",
