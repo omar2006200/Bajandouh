@@ -1,14 +1,26 @@
 [
   {
-    "id": "mx4tszdjbm9rv",
-    "action": "add-order",
-    "title": "طلب جديد: 1610",
-    "description": "",
+    "id": "mx4tx1j5cw54i",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1579",
+    "description": "العميل: ام جابر جابر زايد هادي",
     "type": "success",
     "orderId": null,
-    "user": "عمر باحسين",
-    "time": "01/12/2026 06:02 PM",
-    "ts": 1796137352983,
+    "user": "المحل",
+    "time": "01/12/2026 06:05 PM",
+    "ts": 1796137542401,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx4twzcjgi4ep",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1543",
+    "description": "العميل: ام زايد الشافعي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "01/12/2026 06:05 PM",
+    "ts": 1796137539571,
     "month": "2026-12"
   },
   {
