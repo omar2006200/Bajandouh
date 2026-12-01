@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx4u7r1zkicur",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل متجر نون بيوتي",
+    "type": "success",
+    "time": "01/12/2026 06:14 PM",
+    "ts": 1796138042039,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mwlulclkicjm3",
+    "orderInvoice": "1323"
+  },
+  {
     "id": "mx4u47vk09u85",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ياسر محفوظ سالم باغفار",
@@ -3408,23 +3422,5 @@
     "category": "delivery",
     "orderId": "mwax7kyprp093",
     "orderInvoice": "1164"
-  },
-  {
-    "id": "mwuvxtmndkfb2",
-    "title": "إلغاء استلام",
-    "message": "تم إلغاء استلام الطلب للعميل ام محمد بابكير فاطمة عمر سالم باسيف",
-    "type": "warning",
-    "time": "24/11/2026 07:04 PM",
-    "ts": 1795536276287,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "المحل",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mwufsjq4ewhou",
-    "orderInvoice": "1442"
   }
 ]
