@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx4qi68xg6q6z",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1381",
+    "description": "العميل: ام احمد الحبشي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "01/12/2026 04:30 PM",
+    "ts": 1796131809825,
+    "month": "2026-12"
+  },
+  {
     "id": "mx4q6nsqhrsuv",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1574",
