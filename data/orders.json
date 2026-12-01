@@ -56,7 +56,8 @@
     "updatedAt": "01/12/2026 06:41 PM",
     "approvalDate": "01/12/2026 06:38 PM",
     "id": "mx4v3t67ods1q",
-    "createdAt": "01/12/2026 06:38 PM"
+    "createdAt": "01/12/2026 06:38 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1613",
@@ -75,7 +76,8 @@
     "updatedAt": "01/12/2026 06:41 PM",
     "approvalDate": "01/12/2026 06:41 PM",
     "id": "mx4v7idlwo4q8",
-    "createdAt": "01/12/2026 06:41 PM"
+    "createdAt": "01/12/2026 06:41 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1614",
@@ -94,6 +96,26 @@
     "updatedAt": "01/12/2026 07:00 PM",
     "approvalDate": "01/12/2026 07:00 PM",
     "id": "mx4vvb2qa13vz",
-    "createdAt": "01/12/2026 07:00 PM"
+    "createdAt": "01/12/2026 07:00 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1615",
+    "branch": "الرئيسي",
+    "customerId": "c95",
+    "customerPhone": "777103760",
+    "customer": "سالم علي بالحيلف الجوهي",
+    "location": "ريدة الجوهيين",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "01/12/2026 07:02 PM",
+    "approvalDate": "01/12/2026 07:02 PM",
+    "id": "mx4vy4m3j6jqh",
+    "createdAt": "01/12/2026 07:02 PM"
   }
 ]
