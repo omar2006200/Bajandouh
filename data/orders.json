@@ -36,6 +36,26 @@
     "updatedAt": "01/12/2026 06:02 PM",
     "approvalDate": "01/12/2026 06:02 PM",
     "id": "mx4tszdjutccn",
-    "createdAt": "01/12/2026 06:02 PM"
+    "createdAt": "01/12/2026 06:02 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1611",
+    "branch": "الرئيسي",
+    "customerId": "mw61cik10qskd",
+    "customerPhone": "737743364",
+    "customer": "ام راكان احلام عوض بامحمود",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "01/12/2026 06:38 PM",
+    "approvalDate": "01/12/2026 06:38 PM",
+    "id": "mx4v3t67ods1q",
+    "createdAt": "01/12/2026 06:38 PM"
   }
 ]
