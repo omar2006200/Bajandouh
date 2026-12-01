@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "invoice": "1593",
+    "branch": "الرئيسي",
+    "customerId": "mvidf2gs6l1zk",
+    "customerPhone": "739049852",
+    "customer": "فضل العوبثاني",
+    "location": "فوه",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "01/12/2026 10:36 AM",
+    "approvalDate": "01/12/2026 10:35 AM",
+    "id": "mx4dtvb52neyf",
+    "createdAt": "01/12/2026 10:35 AM",
+    "returnedAt": "01/12/2026 10:36 AM",
+    "returnedBy": "اشرف"
+  }
+]
