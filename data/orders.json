@@ -18,6 +18,26 @@
     "id": "mx4dtvb52neyf",
     "createdAt": "01/12/2026 10:35 AM",
     "returnedAt": "01/12/2026 10:36 AM",
-    "returnedBy": "اشرف"
+    "returnedBy": "اشرف",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1594",
+    "branch": "الرئيسي",
+    "customerId": "c188",
+    "customerPhone": "773465216",
+    "customer": "عمر ابراهيم سبيت صحاليل",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "01/12/2026 11:33 AM",
+    "approvalDate": "01/12/2026 11:33 AM",
+    "id": "mx4fw7zpbgb2q",
+    "createdAt": "01/12/2026 11:33 AM"
   }
 ]
