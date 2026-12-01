@@ -18,24 +18,5 @@
     "id": "mx4fw7zpbgb2q",
     "createdAt": "01/12/2026 11:33 AM",
     "waSentCount": 0
-  },
-  {
-    "invoice": "1609",
-    "branch": "الرئيسي",
-    "customerId": "mvs6kbjbap7tq",
-    "customerPhone": "772072483",
-    "customer": "ام ايوب باحمبص",
-    "location": "الشحر",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "01/12/2026 12:25 PM",
-    "approvalDate": "01/12/2026 12:25 PM",
-    "id": "mx4hrfhr9k7be",
-    "createdAt": "01/12/2026 12:25 PM"
   }
 ]
