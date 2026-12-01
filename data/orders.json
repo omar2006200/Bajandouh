@@ -194,5 +194,24 @@
     "approvalDate": "01/12/2026 11:43 AM",
     "id": "mx4g8syuoaq3s",
     "createdAt": "01/12/2026 11:42 AM"
+  },
+  {
+    "invoice": "1604",
+    "branch": "الرئيسي",
+    "customerId": "mvxzs1jx0z3oe",
+    "customerPhone": "771155253",
+    "customer": "علي احمد باشادي متجر سلة شوبنق",
+    "location": "سيئون",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "01/12/2026 11:44 AM",
+    "approvalDate": "01/12/2026 11:44 AM",
+    "id": "mx4gaazjsimf5",
+    "createdAt": "01/12/2026 11:44 AM"
   }
 ]
