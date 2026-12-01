@@ -197,5 +197,24 @@
     "approvalDate": "01/12/2026 07:12 PM",
     "id": "mx4watarf68hz",
     "createdAt": "01/12/2026 07:12 PM"
+  },
+  {
+    "invoice": "1620",
+    "branch": "الرئيسي",
+    "customerId": "mx4x3425ysry6",
+    "customerPhone": "784810852",
+    "customer": "ام نيرة",
+    "location": "شبوة - عزان",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "01/12/2026 07:34 PM",
+    "approvalDate": "01/12/2026 07:34 PM",
+    "id": "mx4x3cc6cr5tr",
+    "createdAt": "01/12/2026 07:34 PM"
   }
 ]
