@@ -29822,5 +29822,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "01/12/2026 04:31 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1609",
+    "branch": "الرئيسي",
+    "customerId": "mvs6kbjbap7tq",
+    "customerPhone": "772072483",
+    "customer": "ام ايوب باحمبص",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "01/12/2026 12:25 PM",
+    "approvalDate": "01/12/2026 12:25 PM",
+    "id": "mx4hrfhr9k7be",
+    "createdAt": "01/12/2026 12:25 PM",
+    "transferredAt": "01/12/2026 12:25 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "01/12/2026 04:39 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "01/12/2026 04:39 PM",
+    "archivedBy": "المحل"
   }
 ]
