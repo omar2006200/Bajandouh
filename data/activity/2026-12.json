@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx4ua0ynldfsn",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1507",
+    "description": "العميل: خالد عبدالله باعطيه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "01/12/2026 06:15 PM",
+    "ts": 1796138148191,
+    "month": "2026-12"
+  },
+  {
     "id": "mx4u7r1zncylq",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1323",
