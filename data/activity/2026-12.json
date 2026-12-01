@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx4dtvb5cngdk",
+    "action": "add-order",
+    "title": "طلب جديد: 1593",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "01/12/2026 10:35 AM",
+    "ts": 1796110520513,
+    "month": "2026-12"
+  },
+  {
     "id": "mx4c9kravxvld",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1577",
