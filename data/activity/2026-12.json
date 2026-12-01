@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx51p2nt1eops",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1580",
+    "description": "العميل: صالح عوض بابقي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "01/12/2026 09:43 PM",
+    "ts": 1796150607545,
+    "month": "2026-12"
+  },
+  {
     "id": "mx509bvn3q32z",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1588",
