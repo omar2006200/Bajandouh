@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mx4c9kravxvld",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1577",
+    "description": "العميل: ام كيان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "01/12/2026 09:51 AM",
+    "ts": 1796107894102,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx4c985tb66w2",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "01/12/2026 09:51 AM",
+    "ts": 1796107877777,
+    "month": "2026-12"
+  }
+]
