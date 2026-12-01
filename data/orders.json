@@ -175,5 +175,24 @@
     "approvalDate": "01/12/2026 11:42 AM",
     "id": "mx4g7puznjza4",
     "createdAt": "01/12/2026 11:42 AM"
+  },
+  {
+    "invoice": "1603",
+    "branch": "الرئيسي",
+    "customerId": "mv5izyowljmf4",
+    "customerPhone": "770631942",
+    "customer": "ام عبدالرحمن باوزير - محمد البطاطي",
+    "location": "غيل باوزير",
+    "status": "قيد التجهيز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالله باوزير",
+    "driverPhone": "771317281",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "01/12/2026 11:42 AM",
+    "approvalDate": "",
+    "id": "mx4g8syuoaq3s",
+    "createdAt": "01/12/2026 11:42 AM"
   }
 ]
