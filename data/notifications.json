@@ -3350,23 +3350,5 @@
     "category": "delivery",
     "orderId": "mwkcgsav7pro7",
     "orderInvoice": "1287"
-  },
-  {
-    "id": "mwwe5fqydg5kg",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ليلى حمود حسان مدهش",
-    "type": "success",
-    "time": "25/11/2026 08:22 PM",
-    "ts": 1795627330810,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mwui4f68lfmc8",
-    "orderInvoice": "1452"
   }
 ]
