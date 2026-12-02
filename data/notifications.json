@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx6ec4pzidode",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام يوسف علي هادي عبدالله رشيد شبوه",
+    "type": "success",
+    "time": "02/12/2026 08:25 PM",
+    "ts": 1796232304871,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mx4tszdjutccn",
+    "orderInvoice": "1611"
+  },
+  {
     "id": "mx6ebypwrhjof",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل مريم كمال محمد البغدادي",
