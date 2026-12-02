@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx6abdcurbd08",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1623",
+    "description": "العميل: ام رنا باعيسى منار عدنان بافنع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 06:32 PM",
+    "ts": 1796225550942,
+    "month": "2026-12"
+  },
+  {
     "id": "mx6a0pnzaj0sg",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1608",
