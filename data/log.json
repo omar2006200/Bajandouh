@@ -30524,5 +30524,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "02/12/2026 04:08 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1607",
+    "branch": "الرئيسي",
+    "customerId": "muuz3qr71nlkc",
+    "customerPhone": "771509934",
+    "customer": "ام يسلم-ديس المكلا نزهه فؤاد ابوبكر عباد-771509934",
+    "location": "الديس",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "01/12/2026 11:47 AM",
+    "approvalDate": "01/12/2026 11:47 AM",
+    "id": "mx4gf3fp0tmen",
+    "createdAt": "01/12/2026 11:47 AM",
+    "transferredAt": "01/12/2026 12:25 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "02/12/2026 04:20 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "02/12/2026 04:20 PM",
+    "archivedBy": "المحل"
   }
 ]
