@@ -30661,5 +30661,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "02/12/2026 05:07 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1622",
+    "branch": "الرئيسي",
+    "customerId": "c154",
+    "customerPhone": "",
+    "customer": "همسة فجر اماني سالم محمد باوزير",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/12/2026 10:16 AM",
+    "approvalDate": "02/12/2026 10:16 AM",
+    "id": "mx5sm1zdbsrng",
+    "createdAt": "02/12/2026 10:16 AM",
+    "transferredAt": "02/12/2026 11:27 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "02/12/2026 05:09 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "02/12/2026 05:09 PM",
+    "archivedBy": "المحل"
   }
 ]
