@@ -371,5 +371,24 @@
     "approvalDate": "02/12/2026 10:41 AM",
     "id": "mx5tia79x594n",
     "createdAt": "02/12/2026 10:41 AM"
+  },
+  {
+    "invoice": "1629",
+    "branch": "الرئيسي",
+    "customerId": "c61",
+    "customerPhone": "774284145",
+    "customer": "حامد محسن علي الذيباني",
+    "location": "سيؤن",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/12/2026 10:43 AM",
+    "approvalDate": "02/12/2026 10:43 AM",
+    "id": "mx5tk00kteawo",
+    "createdAt": "02/12/2026 10:43 AM"
   }
 ]
