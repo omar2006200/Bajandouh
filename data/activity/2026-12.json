@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx6ctwtzr6ccu",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1600",
+    "description": "العميل: عمر خالد سعيد بن عبدات",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 07:42 PM",
+    "ts": 1796229775223,
+    "month": "2026-12"
+  },
+  {
     "id": "mx6cp2n21pmrz",
     "action": "add-order",
     "title": "طلب جديد: 1637",
