@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx5w5kdajufni",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1538",
+    "description": "العميل: ام علي حسين بادبيان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 11:56 AM",
+    "ts": 1796201765470,
+    "month": "2026-12"
+  },
+  {
     "id": "mx5v8h0q876zm",
     "action": "add-order",
     "title": "طلب جديد: 1632",
