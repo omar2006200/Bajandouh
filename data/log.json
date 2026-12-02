@@ -30580,5 +30580,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "02/12/2026 04:50 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1596",
+    "branch": "الرئيسي",
+    "customerId": "c188",
+    "customerPhone": "773465216",
+    "customer": "عمر ابراهيم سبيت صحاليل",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كرتون +سله",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/12/2026 11:22 AM",
+    "approvalDate": "01/12/2026 11:33 AM",
+    "id": "mx4fw7zpbgb2q",
+    "createdAt": "01/12/2026 11:33 AM",
+    "waSentCount": 0,
+    "transferredAt": "02/12/2026 11:27 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "02/12/2026 05:07 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "02/12/2026 05:07 PM",
+    "archivedBy": "المحل"
   }
 ]
