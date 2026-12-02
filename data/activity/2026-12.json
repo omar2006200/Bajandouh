@@ -1,5 +1,41 @@
 [
   {
+    "id": "mx5rjr6exyb3k",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1584",
+    "description": "العميل: ام عبيد عمر باموسى - الغليلة -774588012",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 09:47 AM",
+    "ts": 1796194029398,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx5rjlrzbfqj9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1603",
+    "description": "العميل: ام عبدالرحمن باوزير - محمد البطاطي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 09:47 AM",
+    "ts": 1796194022399,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx5rjheno2zv5",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1564",
+    "description": "العميل: ام محمد عبدالرحمن محمد باشامخة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 09:46 AM",
+    "ts": 1796194016735,
+    "month": "2026-12"
+  },
+  {
     "id": "mx5rc9to414me",
     "action": "add-order",
     "title": "طلب جديد: 1621",
