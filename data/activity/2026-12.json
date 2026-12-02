@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx5q4qqb4xagk",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1595",
+    "description": "العميل: عيسى عبدالله بن قفلة",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "02/12/2026 09:07 AM",
+    "ts": 1796191649362,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx5q4h0rw3qb3",
+    "action": "login",
+    "title": "تسجيل دخول: اشرف",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "02/12/2026 09:07 AM",
+    "ts": 1796191636779,
+    "month": "2026-12"
+  },
+  {
     "id": "mx51p2nt1eops",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1580",
