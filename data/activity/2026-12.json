@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx5qw08ifa6jv",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1541",
+    "description": "العميل: هناء محمد عبدالله عوض الجمحي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 09:28 AM",
+    "ts": 1796192921394,
+    "month": "2026-12"
+  },
+  {
     "id": "mx5q4qqb4xagk",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1595",
