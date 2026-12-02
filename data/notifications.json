@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx6ebypwrhjof",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل مريم كمال محمد البغدادي",
+    "type": "success",
+    "time": "02/12/2026 08:24 PM",
+    "ts": 1796232297092,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mx4g67pjw2wss",
+    "orderInvoice": "1601"
+  },
+  {
     "id": "mx6ebre7a12x3",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل علي احمد باشادي متجر سلة شوبنق",
@@ -3332,23 +3346,5 @@
     "category": "delivery",
     "orderId": "mww8sghp6lkuj",
     "orderInvoice": "1487"
-  },
-  {
-    "id": "mwxln5kv23h63",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام يحيى بفلح",
-    "type": "success",
-    "time": "26/11/2026 04:39 PM",
-    "ts": 1795700380927,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "1",
-      "المحل",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mwxat0mcx64y2",
-    "orderInvoice": "1506"
   }
 ]
