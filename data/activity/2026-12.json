@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx6a0pnzaj0sg",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1608",
+    "description": "العميل: مجدي ابوبكر بن قاسم باعشن",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 06:24 PM",
+    "ts": 1796225053679,
+    "month": "2026-12"
+  },
+  {
     "id": "mx69l1rk7zhom",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1628",
