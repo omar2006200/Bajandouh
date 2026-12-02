@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx69l1rk7zhom",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1628",
+    "description": "العميل: ندى سالمين بن هميم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 06:12 PM",
+    "ts": 1796224322864,
+    "month": "2026-12"
+  },
+  {
     "id": "mx698btelb3de",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1586",
