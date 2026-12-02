@@ -30715,5 +30715,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "02/12/2026 05:56 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1586",
+    "branch": "الرئيسي",
+    "customerId": "muzl8ygf4is6x",
+    "customerPhone": "733372948",
+    "customer": "متجر شيماء - شيماء عبدالكريم باقحوم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "30/11/2026 05:39 PM",
+    "approvalDate": "30/11/2026 05:39 PM",
+    "id": "mx3djqtt7dfrf",
+    "createdAt": "30/11/2026 05:39 PM",
+    "waSentCount": 0,
+    "transferredAt": "01/12/2026 12:25 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "02/12/2026 06:02 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "02/12/2026 06:02 PM",
+    "archivedBy": "المحل"
   }
 ]
