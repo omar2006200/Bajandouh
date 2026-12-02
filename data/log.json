@@ -30769,5 +30769,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "02/12/2026 06:12 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1608",
+    "branch": "الرئيسي",
+    "customerId": "muv0z27fgrcui",
+    "customerPhone": "785169876",
+    "customer": "مجدي ابوبكر بن قاسم باعشن",
+    "location": "الشرج",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "01/12/2026 12:20 PM",
+    "approvalDate": "01/12/2026 12:20 PM",
+    "id": "mx4hkjammqoca",
+    "createdAt": "01/12/2026 12:20 PM",
+    "transferredAt": "01/12/2026 12:25 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "02/12/2026 06:24 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "02/12/2026 06:24 PM",
+    "archivedBy": "المحل"
   }
 ]
