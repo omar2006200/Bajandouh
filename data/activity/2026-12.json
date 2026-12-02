@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx67cetob8ny1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1622",
+    "description": "العميل: همسة فجر اماني سالم محمد باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 05:09 PM",
+    "ts": 1796220560652,
+    "month": "2026-12"
+  },
+  {
     "id": "mx679uepvb1k2",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1617",
