@@ -276,5 +276,24 @@
     "approvalDate": "02/12/2026 10:33 AM",
     "id": "mx5t794vned6v",
     "createdAt": "02/12/2026 10:33 AM"
+  },
+  {
+    "invoice": "1624",
+    "branch": "الرئيسي",
+    "customerId": "mvjnxbxthljf2",
+    "customerPhone": "773547462",
+    "customer": "جوري بازياد لطفي عبدالله عمر بالطيف",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/12/2026 10:35 AM",
+    "approvalDate": "02/12/2026 10:35 AM",
+    "id": "mx5t9jf1n5vef",
+    "createdAt": "02/12/2026 10:35 AM"
   }
 ]
