@@ -137,5 +137,24 @@
     "approvalDate": "02/12/2026 08:36 PM",
     "id": "mx6er9hw24p80",
     "createdAt": "02/12/2026 08:36 PM"
+  },
+  {
+    "invoice": "1642",
+    "branch": "الرئيسي",
+    "customerId": "mvt87rr3fn8l8",
+    "customerPhone": "773734521",
+    "customer": "فائزة علي سالم الشبيبي",
+    "location": "المكلا",
+    "status": "قيد التجهيز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالله باوزير",
+    "driverPhone": "771317281",
+    "notes": "",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "02/12/2026 08:39 PM",
+    "approvalDate": "",
+    "id": "mx6euwxd40wen",
+    "createdAt": "02/12/2026 08:39 PM"
   }
 ]
