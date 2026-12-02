@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx66otccq4czg",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1594",
+    "description": "العميل: فضل العوبثاني",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 04:50 PM",
+    "ts": 1796219459724,
+    "month": "2026-12"
+  },
+  {
     "id": "mx65lv1jlt0am",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1607",
