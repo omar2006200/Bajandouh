@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx65lv1jlt0am",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1607",
+    "description": "العميل: ام يسلم-ديس المكلا نزهه فؤاد ابوبكر عباد-771509934",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 04:20 PM",
+    "ts": 1796217642343,
+    "month": "2026-12"
+  },
+  {
     "id": "mx656h8xgnupi",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1567",
