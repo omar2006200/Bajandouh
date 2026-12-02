@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx698btelb3de",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1586",
+    "description": "العميل: متجر شيماء - شيماء عبدالكريم باقحوم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/12/2026 06:02 PM",
+    "ts": 1796223729362,
+    "month": "2026-12"
+  },
+  {
     "id": "mx690rbfzlua6",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1631",
