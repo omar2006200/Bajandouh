@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx75s34gjr26g",
+    "title": "نقل طلبات",
+    "message": "تم نقل 1 طلب إلى قسم \"التي تم نقلها\"",
+    "type": "info",
+    "time": "03/12/2026 09:13 AM",
+    "ts": 1796278398928,
+    "createdBy": "اشرف",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": null,
+    "orderInvoice": null
+  },
+  {
     "id": "mx6edqvs49ylg",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل عبدالله محمد عمر البيتي",
@@ -3326,23 +3340,5 @@
     "category": "delivery",
     "orderId": "mwlvxndg2veya",
     "orderInvoice": "1327"
-  },
-  {
-    "id": "mwxly07sd7nr7",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل متجر كرز - احمد باشعيب",
-    "type": "success",
-    "time": "26/11/2026 04:48 PM",
-    "ts": 1795700887192,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mwkytefnen61a",
-    "orderInvoice": "1314"
   }
 ]
