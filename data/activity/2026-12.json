@@ -1,14 +1,26 @@
 [
   {
-    "id": "mx7tnj5321l89",
-    "action": "change-status",
-    "title": "تغيير حالة: 1655",
-    "description": "قيد التجهيز → جاهز",
-    "type": "info",
+    "id": "mx7tnwwg4y632",
+    "action": "add-order",
+    "title": "طلب جديد: 1656",
+    "description": "",
+    "type": "success",
     "orderId": null,
     "user": "اشرف",
     "time": "03/12/2026 08:21 PM",
-    "ts": 1796318497191,
+    "ts": 1796318515024,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx7tmdjr0hc8u",
+    "action": "edit-order",
+    "title": "تعديل: 1655",
+    "description": "",
+    "type": "warning",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "03/12/2026 08:20 PM",
+    "ts": 1796318443287,
     "month": "2026-12"
   },
   {
