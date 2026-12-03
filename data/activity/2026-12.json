@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx7ach1pamlcu",
+    "action": "delete-order",
+    "title": "حذف: 1648",
+    "description": "",
+    "type": "danger",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "03/12/2026 11:21 AM",
+    "ts": 1796286068557,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7aa31xr46c7",
     "action": "edit-order",
     "title": "تعديل: 1637",
