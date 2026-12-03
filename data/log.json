@@ -31120,5 +31120,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "03/12/2026 09:32 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1615",
+    "branch": "الرئيسي",
+    "customerId": "c95",
+    "customerPhone": "777103760",
+    "customer": "سالم علي بالحيلف الجوهي",
+    "location": "ريدة الجوهيين",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون +سله+ كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/12/2026 11:23 AM",
+    "approvalDate": "01/12/2026 07:02 PM",
+    "id": "mx4vy4m3j6jqh",
+    "createdAt": "01/12/2026 07:02 PM",
+    "waSentCount": 0,
+    "transferredAt": "02/12/2026 11:27 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "03/12/2026 11:40 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "03/12/2026 11:40 AM",
+    "archivedBy": "المحل"
   }
 ]
