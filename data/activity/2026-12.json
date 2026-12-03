@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx7or8e54rwvl",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1592",
+    "description": "العميل: محمد عبيد صالح الحداد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 06:04 PM",
+    "ts": 1796310271805,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7obxz88qjy6",
     "action": "bulk-transfer",
     "title": "تحويل جماعي: 14",
