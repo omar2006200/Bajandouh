@@ -88,14 +88,15 @@
     "location": "المكلا",
     "status": "جاهز",
     "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "",
     "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "03/12/2026 08:20 PM",
-    "approvalDate": "03/12/2026 08:20 PM",
+    "lastEditBy": "اشرف",
+    "updatedAt": "03/12/2026 08:21 PM",
+    "approvalDate": "03/12/2026 08:21 PM",
     "id": "mx7tlvoom8163",
-    "createdAt": "03/12/2026 08:20 PM"
+    "createdAt": "03/12/2026 08:20 PM",
+    "waSentCount": 0
   }
 ]
