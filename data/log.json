@@ -31093,5 +31093,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "02/12/2026 08:26 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1620",
+    "branch": "الرئيسي",
+    "customerId": "mx4x3425ysry6",
+    "customerPhone": "784810852",
+    "customer": "ام نيرة",
+    "location": "شبوة - عزان",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "01/12/2026 07:34 PM",
+    "approvalDate": "01/12/2026 07:34 PM",
+    "id": "mx4x3cc6cr5tr",
+    "createdAt": "01/12/2026 07:34 PM",
+    "waSentCount": 0,
+    "transferredAt": "02/12/2026 11:27 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "03/12/2026 09:32 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "03/12/2026 09:32 AM",
+    "archivedBy": "المحل"
   }
 ]
