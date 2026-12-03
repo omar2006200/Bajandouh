@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx7rfoscf203o",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1649",
+    "description": "العميل: ام عبداللطيف باقحوم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 07:19 PM",
+    "ts": 1796314772028,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7rba4xw537x",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1639",
