@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx7nwtx0uz0ul",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1602",
+    "description": "العميل: ام سدن فاطمة الرباكي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 05:40 PM",
+    "ts": 1796308853363,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx7nw2kduky6w",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 05:40 PM",
+    "ts": 1796308817917,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7czche4l59a",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1616",
