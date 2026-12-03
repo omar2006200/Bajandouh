@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx7rb0m1t0ztg",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1637",
+    "description": "العميل: ام احمد شهاب مهاء عبدالله محمد بامثقال",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 07:15 PM",
+    "ts": 1796314554073,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7raugzkflr6",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1638",
