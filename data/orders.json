@@ -36,6 +36,26 @@
     "updatedAt": "03/12/2026 08:17 PM",
     "approvalDate": "03/12/2026 08:17 PM",
     "id": "mx7tinnt81w4f",
-    "createdAt": "03/12/2026 08:17 PM"
+    "createdAt": "03/12/2026 08:17 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1653",
+    "branch": "الرئيسي",
+    "customerId": "c164",
+    "customerPhone": "7",
+    "customer": "ام مروان حميد انور عمر عبدالله بن فرج",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كي",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "03/12/2026 08:18 PM",
+    "approvalDate": "03/12/2026 08:18 PM",
+    "id": "mx7tk3y0aonva",
+    "createdAt": "03/12/2026 08:18 PM"
   }
 ]
