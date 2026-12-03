@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx7rba4xw537x",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1639",
+    "description": "العميل: فايز مقرم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 07:16 PM",
+    "ts": 1796314566417,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7rb0m1t0ztg",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1637",
