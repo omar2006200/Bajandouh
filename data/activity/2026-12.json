@@ -1,5 +1,17 @@
 [
   {
+    "id": "mx7vqp6m1wey2",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1650",
+    "description": "العميل: ام احمد وادي عمد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 09:20 PM",
+    "ts": 1796322004222,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7uma67hf2h4",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1636",
