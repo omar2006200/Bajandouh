@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx7b1fjfs4vfk",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1615",
+    "description": "العميل: سالم علي بالحيلف الجوهي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 11:40 AM",
+    "ts": 1796287233003,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx7b14ue1ydlz",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 11:40 AM",
+    "ts": 1796287219142,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7afzh4uri3s",
     "action": "add-order",
     "title": "طلب جديد: 1650",
