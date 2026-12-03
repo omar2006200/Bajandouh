@@ -1,5 +1,29 @@
 [
   {
+    "id": "mx7raugzkflr6",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1638",
+    "description": "العميل: ام عبدالله حيدر",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 07:15 PM",
+    "ts": 1796314546115,
+    "month": "2026-12"
+  },
+  {
+    "id": "mx7ran3veml2y",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1640",
+    "description": "العميل: سوزان محمد بلبحيث",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "03/12/2026 07:15 PM",
+    "ts": 1796314536571,
+    "month": "2026-12"
+  },
+  {
     "id": "mx7pq7vkn74q8",
     "action": "move-transferred",
     "title": "نقل 13 طلب",
