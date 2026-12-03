@@ -1,14 +1,14 @@
 [
   {
-    "id": "mx7tidypqtrza",
-    "action": "edit-order",
-    "title": "تعديل: 1651",
+    "id": "mx7tinnt54c37",
+    "action": "add-order",
+    "title": "طلب جديد: 1652",
     "description": "",
-    "type": "warning",
+    "type": "success",
     "orderId": null,
-    "user": "عمر باحسين",
+    "user": "اشرف",
     "time": "03/12/2026 08:17 PM",
-    "ts": 1796318257201,
+    "ts": 1796318269769,
     "month": "2026-12"
   },
   {
