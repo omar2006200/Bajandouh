@@ -80,26 +80,6 @@
     "waSentCount": 0
   },
   {
-    "invoice": "1639",
-    "branch": "الرئيسي",
-    "customerId": "mv43ualtbqqot",
-    "customerPhone": "781200525",
-    "customer": "فايز مقرم",
-    "location": "سيؤن",
-    "status": "جاهز",
-    "receiptMethod": "مكتب",
-    "driver": "مكتب الجعيدي",
-    "driverPhone": "لايوجد",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "02/12/2026 07:56 PM",
-    "approvalDate": "02/12/2026 07:56 PM",
-    "id": "mx6dbx3e635xh",
-    "createdAt": "02/12/2026 07:56 PM",
-    "waSentCount": 0
-  },
-  {
     "invoice": "1640",
     "branch": "الرئيسي",
     "customerId": "mwns8lio5upel",
@@ -136,7 +116,8 @@
     "updatedAt": "02/12/2026 08:36 PM",
     "approvalDate": "02/12/2026 08:36 PM",
     "id": "mx6er9hw24p80",
-    "createdAt": "02/12/2026 08:36 PM"
+    "createdAt": "02/12/2026 08:36 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1642",
@@ -155,6 +136,7 @@
     "updatedAt": "02/12/2026 08:40 PM",
     "approvalDate": "",
     "id": "mx6euwxd40wen",
-    "createdAt": "02/12/2026 08:39 PM"
+    "createdAt": "02/12/2026 08:39 PM",
+    "waSentCount": 0
   }
 ]
