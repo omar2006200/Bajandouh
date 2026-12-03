@@ -252,5 +252,24 @@
     "approvalDate": "03/12/2026 11:14 AM",
     "id": "mx7a3m31iyi3d",
     "createdAt": "03/12/2026 11:14 AM"
+  },
+  {
+    "invoice": "1650",
+    "branch": "الرئيسي",
+    "customerId": "muzb1m2l6f5h6",
+    "customerPhone": "713946473",
+    "customer": "ام احمد وادي عمد",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "03/12/2026 11:23 AM",
+    "approvalDate": "03/12/2026 11:23 AM",
+    "id": "mx7afzh45d2b0",
+    "createdAt": "03/12/2026 11:23 AM"
   }
 ]
