@@ -76,26 +76,25 @@
     "updatedAt": "03/12/2026 08:19 PM",
     "approvalDate": "03/12/2026 08:19 PM",
     "id": "mx7tks8183bfg",
-    "createdAt": "03/12/2026 08:19 PM",
-    "waSentCount": 0
+    "createdAt": "03/12/2026 08:19 PM"
   },
   {
     "invoice": "1655",
     "branch": "الرئيسي",
-    "customerId": "mvqw1uqz5oczt",
-    "customerPhone": "774220153",
-    "customer": "ام عبدالله المري",
+    "customerId": "mv24bsqz1r7u7",
+    "customerPhone": "781093911",
+    "customer": "متجر غيم مريم محفوظ عيظه بن سالم",
     "location": "المكلا",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "المحل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
     "customData": {},
-    "lastEditBy": "عمر باحسين",
+    "lastEditBy": "اشرف",
     "updatedAt": "03/12/2026 08:20 PM",
-    "approvalDate": "",
-    "id": "mx7tlvoom8163",
+    "approvalDate": "03/12/2026 08:20 PM",
+    "id": "mx7tm4glcf20g",
     "createdAt": "03/12/2026 08:20 PM"
   }
 ]
