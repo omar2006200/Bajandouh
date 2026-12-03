@@ -1,14 +1,14 @@
 [
   {
-    "id": "mx7tmdjr0hc8u",
-    "action": "edit-order",
-    "title": "تعديل: 1655",
-    "description": "",
-    "type": "warning",
+    "id": "mx7tnj5321l89",
+    "action": "change-status",
+    "title": "تغيير حالة: 1655",
+    "description": "قيد التجهيز → جاهز",
+    "type": "info",
     "orderId": null,
-    "user": "عمر باحسين",
-    "time": "03/12/2026 08:20 PM",
-    "ts": 1796318443287,
+    "user": "اشرف",
+    "time": "03/12/2026 08:21 PM",
+    "ts": 1796318497191,
     "month": "2026-12"
   },
   {
