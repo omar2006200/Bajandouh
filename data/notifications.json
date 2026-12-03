@@ -22,7 +22,9 @@
     "ts": 1796278398928,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "المحل"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -196,7 +198,9 @@
     "ts": 1796225643206,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "المحل"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -419,7 +423,8 @@
     "createdBy": "اشرف",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": "mx4w7feq9h0us",
@@ -435,7 +440,8 @@
     "createdBy": "اشرف",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": null,
@@ -867,7 +873,8 @@
     "createdBy": "اشرف",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": null,
@@ -1154,7 +1161,9 @@
     "ts": 1796047436631,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "المحل"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -1168,7 +1177,9 @@
     "ts": 1796047389291,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "المحل"
+    ],
     "category": "delivery",
     "orderId": "mx1zc3vfsdo3w",
     "orderInvoice": "1565"
@@ -1182,7 +1193,9 @@
     "ts": 1796047375445,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "المحل"
+    ],
     "category": "delivery",
     "orderId": "mx1ynjze67ucb",
     "orderInvoice": "1561"
@@ -1197,7 +1210,8 @@
     "createdBy": "اشرف",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": null,
@@ -1548,7 +1562,9 @@
     "ts": 1795960190901,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "المحل"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
