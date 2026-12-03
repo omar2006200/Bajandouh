@@ -235,25 +235,6 @@
     "createdAt": "03/12/2026 10:31 AM"
   },
   {
-    "invoice": "1648",
-    "branch": "الرئيسي",
-    "customerId": "c64",
-    "customerPhone": "7",
-    "customer": "ام احمد شهاب مهاء عبدالله محمد بامثقال",
-    "location": "",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس صغير",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "03/12/2026 11:04 AM",
-    "approvalDate": "03/12/2026 11:04 AM",
-    "id": "mx79qoyvn4wd4",
-    "createdAt": "03/12/2026 11:04 AM"
-  },
-  {
     "invoice": "1649",
     "branch": "الرئيسي",
     "customerId": "muya3jppx8fcn",
