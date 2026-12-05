@@ -355,5 +355,24 @@
     "approvalDate": "05/12/2026 11:43 AM",
     "id": "mxa60jp0lyeue",
     "createdAt": "05/12/2026 11:43 AM"
+  },
+  {
+    "invoice": "1669",
+    "branch": "الرئيسي",
+    "customerId": "c150",
+    "customerPhone": "716",
+    "customer": "ام وليد الجفري احمد نبيل احمد خرد",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "05/12/2026 11:54 AM",
+    "approvalDate": "05/12/2026 11:54 AM",
+    "id": "mxa6f5i41ypgh",
+    "createdAt": "05/12/2026 11:54 AM"
   }
 ]
