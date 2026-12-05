@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxa5nmggaecl1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1587",
+    "description": "العميل: ناصر احمد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "05/12/2026 11:33 AM",
+    "ts": 1796459589232,
+    "month": "2026-12"
+  },
+  {
     "id": "mxa5n0g6pluep",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1536",
