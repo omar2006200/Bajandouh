@@ -74,5 +74,24 @@
     "approvalDate": "05/12/2026 07:57 PM",
     "id": "mxano54op3zlo",
     "createdAt": "05/12/2026 07:57 PM"
+  },
+  {
+    "invoice": "1674",
+    "branch": "الرئيسي",
+    "customerId": "c186",
+    "customerPhone": "775104254",
+    "customer": "ام صالح جبران محمد صالح جبران",
+    "location": "الديس الشرقيه",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "05/12/2026 08:00 PM",
+    "approvalDate": "05/12/2026 08:00 PM",
+    "id": "mxanrv7yfumrv",
+    "createdAt": "05/12/2026 08:00 PM"
   }
 ]
