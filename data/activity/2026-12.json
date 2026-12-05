@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxa3iztwtoru6",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1641",
+    "description": "العميل: ام دعاء",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "05/12/2026 10:33 AM",
+    "ts": 1796456014052,
+    "month": "2026-12"
+  },
+  {
     "id": "mxa2oe6k7jc23",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1589",
