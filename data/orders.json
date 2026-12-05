@@ -131,5 +131,24 @@
     "approvalDate": "05/12/2026 08:04 PM",
     "id": "mxanxt7a3f0sy",
     "createdAt": "05/12/2026 08:04 PM"
+  },
+  {
+    "invoice": "1677",
+    "branch": "الرئيسي",
+    "customerId": "mxao0omzwqmf3",
+    "customerPhone": "7346722720",
+    "customer": "ام منار النهدي - فاطمة محمد بن الزوع",
+    "location": "الديس",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "05/12/2026 08:07 PM",
+    "approvalDate": "05/12/2026 08:07 PM",
+    "id": "mxao0xdqpg2ze",
+    "createdAt": "05/12/2026 08:07 PM"
   }
 ]
