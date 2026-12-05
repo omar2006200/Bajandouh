@@ -156,7 +156,8 @@
     "updatedAt": "05/12/2026 11:25 AM",
     "approvalDate": "05/12/2026 11:25 AM",
     "id": "mxa5dgcfis8vt",
-    "createdAt": "05/12/2026 11:25 AM"
+    "createdAt": "05/12/2026 11:25 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1659",
@@ -175,7 +176,8 @@
     "updatedAt": "05/12/2026 11:29 AM",
     "approvalDate": "05/12/2026 11:29 AM",
     "id": "mxa5hb9ut6a6d",
-    "createdAt": "05/12/2026 11:28 AM"
+    "createdAt": "05/12/2026 11:28 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1660",
@@ -194,6 +196,26 @@
     "updatedAt": "05/12/2026 11:29 AM",
     "approvalDate": "05/12/2026 11:29 AM",
     "id": "mxa5iph6rhvwm",
+    "createdAt": "05/12/2026 11:29 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1661",
+    "branch": "الرئيسي",
+    "customerId": "c169",
+    "customerPhone": "730626019",
+    "customer": "متجر نون بيوتي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "05/12/2026 11:29 AM",
+    "approvalDate": "05/12/2026 11:29 AM",
+    "id": "mxa5jj88gihly",
     "createdAt": "05/12/2026 11:29 AM"
   }
 ]
