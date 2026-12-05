@@ -1,14 +1,14 @@
 [
   {
-    "id": "mxa5jj884zdkl",
-    "action": "add-order",
-    "title": "طلب جديد: 1661",
-    "description": "",
+    "id": "mxa5n0g6pluep",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1536",
+    "description": "العميل: ام فهمي - عبدالرحيم ناصر عوض المحمدي",
     "type": "success",
     "orderId": null,
-    "user": "اشرف",
-    "time": "05/12/2026 11:29 AM",
-    "ts": 1796459398424,
+    "user": "المحل",
+    "time": "05/12/2026 11:32 AM",
+    "ts": 1796459560710,
     "month": "2026-12"
   },
   {
