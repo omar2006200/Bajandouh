@@ -316,7 +316,8 @@
     "updatedAt": "05/12/2026 11:34 AM",
     "approvalDate": "05/12/2026 11:34 AM",
     "id": "mxa5pqhptgkyw",
-    "createdAt": "05/12/2026 11:34 AM"
+    "createdAt": "05/12/2026 11:34 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1667",
@@ -335,7 +336,8 @@
     "updatedAt": "05/12/2026 11:36 AM",
     "approvalDate": "05/12/2026 11:36 AM",
     "id": "mxa5saoc9udk6",
-    "createdAt": "05/12/2026 11:36 AM"
+    "createdAt": "05/12/2026 11:36 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1668",
@@ -354,7 +356,8 @@
     "updatedAt": "05/12/2026 11:43 AM",
     "approvalDate": "05/12/2026 11:43 AM",
     "id": "mxa60jp0lyeue",
-    "createdAt": "05/12/2026 11:43 AM"
+    "createdAt": "05/12/2026 11:43 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1669",
@@ -363,16 +366,17 @@
     "customerPhone": "716",
     "customer": "ام وليد الجفري احمد نبيل احمد خرد",
     "location": "",
-    "status": "جاهز",
+    "status": "قيد التجهيز",
     "receiptMethod": "المحل",
     "driver": "عبدالرحمن باجندوح",
     "driverPhone": "733853185",
     "notes": "كيس",
     "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "05/12/2026 11:54 AM",
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "05/12/2026 05:42 PM",
     "approvalDate": "05/12/2026 11:54 AM",
     "id": "mxa6f5i41ypgh",
-    "createdAt": "05/12/2026 11:54 AM"
+    "createdAt": "05/12/2026 11:54 AM",
+    "waSentCount": 0
   }
 ]
