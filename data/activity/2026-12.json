@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxanvw3jupjno",
+    "action": "add-customer",
+    "title": "إضافة: ام مالك بن عقيل",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "05/12/2026 08:03 PM",
+    "ts": 1796490208063,
+    "month": "2026-12"
+  },
+  {
     "id": "mxanrv7y546gj",
     "action": "add-order",
     "title": "طلب جديد: 1674",
