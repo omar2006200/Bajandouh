@@ -31768,5 +31768,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "05/12/2026 11:33 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1626",
+    "branch": "الرئيسي",
+    "customerId": "c59",
+    "customerPhone": "73",
+    "customer": "ام محمد بابكير فاطمة عمر سالم باسيف",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس 2",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/12/2026 10:40 AM",
+    "approvalDate": "02/12/2026 10:36 AM",
+    "id": "mx5tbkmuf3oed",
+    "createdAt": "02/12/2026 10:36 AM",
+    "transferredAt": "02/12/2026 11:27 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "05/12/2026 11:34 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "05/12/2026 11:34 AM",
+    "archivedBy": "المحل"
   }
 ]
