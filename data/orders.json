@@ -256,6 +256,26 @@
     "updatedAt": "05/12/2026 11:31 AM",
     "approvalDate": "05/12/2026 11:31 AM",
     "id": "mxa5ltuxm71t4",
-    "createdAt": "05/12/2026 11:31 AM"
+    "createdAt": "05/12/2026 11:31 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1664",
+    "branch": "الرئيسي",
+    "customerId": "mxa5nanjednj8",
+    "customerPhone": "739377455",
+    "customer": "ام يسلم باداوود",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "05/12/2026 11:33 AM",
+    "approvalDate": "05/12/2026 11:33 AM",
+    "id": "mxa5nigrpm9oq",
+    "createdAt": "05/12/2026 11:33 AM"
   }
 ]
