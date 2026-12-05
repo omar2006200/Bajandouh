@@ -619,28 +619,5 @@
     "transferredAt": "05/12/2026 05:43 PM",
     "transferredBy": "عمر باحسين",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "1669",
-    "branch": "الرئيسي",
-    "customerId": "c150",
-    "customerPhone": "716",
-    "customer": "ام وليد الجفري احمد نبيل احمد خرد",
-    "location": "",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "05/12/2026 05:45 PM",
-    "approvalDate": "05/12/2026 11:54 AM",
-    "id": "mxa6f5i41ypgh",
-    "createdAt": "05/12/2026 11:54 AM",
-    "waSentCount": 0,
-    "transferredAt": "05/12/2026 08:42 PM",
-    "transferredBy": "عمر باحسين",
-    "receiptStatus": "لا"
   }
 ]
