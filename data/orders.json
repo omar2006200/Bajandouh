@@ -317,5 +317,24 @@
     "approvalDate": "05/12/2026 11:34 AM",
     "id": "mxa5pqhptgkyw",
     "createdAt": "05/12/2026 11:34 AM"
+  },
+  {
+    "invoice": "1667",
+    "branch": "الرئيسي",
+    "customerId": "mvqcntyox8fbf",
+    "customerPhone": "773639789",
+    "customer": "ام عبدالرحمن",
+    "location": "دوعن",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "05/12/2026 11:36 AM",
+    "approvalDate": "05/12/2026 11:36 AM",
+    "id": "mxa5saoc9udk6",
+    "createdAt": "05/12/2026 11:36 AM"
   }
 ]
