@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxa5mgtt9rdbl",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ورده الكثيري",
+    "type": "success",
+    "time": "05/12/2026 11:32 AM",
+    "ts": 1796459535281,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mwxa4woezw00w",
+    "orderInvoice": "1503"
+  },
+  {
     "id": "mxa5m8s2dh4v1",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل متجر ايلا",
