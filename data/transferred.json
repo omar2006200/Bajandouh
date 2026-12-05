@@ -619,5 +619,30 @@
     "transferredAt": "05/12/2026 05:43 PM",
     "transferredBy": "عمر باحسين",
     "receiptStatus": "لا"
+  },
+  {
+    "invoice": "1341",
+    "branch": "الرئيسي",
+    "customerId": "c75",
+    "customerPhone": "730504139",
+    "customer": "ام يوسف سهيل خديجه عوض عمر برعيه",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/11/2026 11:04 AM",
+    "approvalDate": "19/11/2026 11:04 AM",
+    "id": "mwn9kkm5gp2j6",
+    "createdAt": "19/11/2026 11:04 AM",
+    "transferredAt": "19/11/2026 12:10 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "لا",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "05/12/2026 07:31 PM",
+    "receiptUpdatedBy": "عمر باحسين"
   }
 ]
