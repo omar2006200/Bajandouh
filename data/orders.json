@@ -197,5 +197,24 @@
     "approvalDate": "05/12/2026 08:09 PM",
     "id": "mxao497jqtibg",
     "createdAt": "05/12/2026 08:09 PM"
+  },
+  {
+    "invoice": "1680",
+    "branch": "الرئيسي",
+    "customerId": "c145",
+    "customerPhone": "737567524",
+    "customer": "ام ابراهيم بن ثابت",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "05/12/2026 08:11 PM",
+    "approvalDate": "05/12/2026 08:11 PM",
+    "id": "mxao5stuqq3bz",
+    "createdAt": "05/12/2026 08:11 PM"
   }
 ]
