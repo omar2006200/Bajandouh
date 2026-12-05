@@ -665,28 +665,5 @@
     "transferredAt": "05/12/2026 05:43 PM",
     "transferredBy": "عمر باحسين",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "1668",
-    "branch": "الرئيسي",
-    "customerId": "mvm0k90ilntga",
-    "customerPhone": "781230054",
-    "customer": "نور عبده سالم النوبان متجر دفرنت",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "05/12/2026 11:43 AM",
-    "approvalDate": "05/12/2026 11:43 AM",
-    "id": "mxa60jp0lyeue",
-    "createdAt": "05/12/2026 11:43 AM",
-    "waSentCount": 0,
-    "transferredAt": "05/12/2026 05:43 PM",
-    "transferredBy": "عمر باحسين",
-    "receiptStatus": "لا"
   }
 ]
