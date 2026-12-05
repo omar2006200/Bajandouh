@@ -157,5 +157,24 @@
     "approvalDate": "05/12/2026 11:25 AM",
     "id": "mxa5dgcfis8vt",
     "createdAt": "05/12/2026 11:25 AM"
+  },
+  {
+    "invoice": "1659",
+    "branch": "الرئيسي",
+    "customerId": "mx05uqppf4or1",
+    "customerPhone": "770529657",
+    "customer": "لطيفة احمد",
+    "location": "غيل باوزير",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتونين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "05/12/2026 11:28 AM",
+    "approvalDate": "",
+    "id": "mxa5hb9ut6a6d",
+    "createdAt": "05/12/2026 11:28 AM"
   }
 ]
