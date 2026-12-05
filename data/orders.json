@@ -216,6 +216,26 @@
     "updatedAt": "05/12/2026 11:29 AM",
     "approvalDate": "05/12/2026 11:29 AM",
     "id": "mxa5jj88gihly",
-    "createdAt": "05/12/2026 11:29 AM"
+    "createdAt": "05/12/2026 11:29 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1662",
+    "branch": "الرئيسي",
+    "customerId": "c102",
+    "customerPhone": "70",
+    "customer": "ام سياف الحداد صابرين صالح باهميم",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "05/12/2026 11:30 AM",
+    "approvalDate": "05/12/2026 11:30 AM",
+    "id": "mxa5kkm4vi3rp",
+    "createdAt": "05/12/2026 11:30 AM"
   }
 ]
