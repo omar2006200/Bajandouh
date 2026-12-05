@@ -3301,23 +3301,5 @@
     "category": "delivery",
     "orderId": "mwrl894um3dm1",
     "orderInvoice": "1396"
-  },
-  {
-    "id": "mwxmgma6bvzsy",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل سالم سعدلله بلعلا",
-    "type": "success",
-    "time": "26/11/2026 05:02 PM",
-    "ts": 1795701755598,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mwrji3aqjbh0m",
-    "orderInvoice": "1389"
   }
 ]
