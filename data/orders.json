@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "invoice": "1670",
+    "branch": "الرئيسي",
+    "customerId": "c85",
+    "customerPhone": "7",
+    "customer": "ام الهيثم هيثم هادي مبارك الحيقي",
+    "location": "شحير",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "05/12/2026 07:33 PM",
+    "approvalDate": "05/12/2026 07:33 PM",
+    "id": "mxamtujbexzlq",
+    "createdAt": "05/12/2026 07:33 PM"
+  }
+]
