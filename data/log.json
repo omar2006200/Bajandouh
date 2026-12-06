@@ -565,5 +565,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "06/12/2026 08:02 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1691",
+    "branch": "الرئيسي",
+    "customerId": "muxvvw0b19oob",
+    "customerPhone": "774104028",
+    "customer": "ام شداد حمزة عمر عبدالله بارشيد",
+    "location": "المساكن - بقالة بارشيد",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 11:26 AM",
+    "approvalDate": "06/12/2026 11:25 AM",
+    "id": "mxbktmafhldtp",
+    "createdAt": "06/12/2026 11:25 AM",
+    "transferredAt": "06/12/2026 11:53 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "06/12/2026 08:19 PM",
+    "receiptUpdatedBy": "اشرف",
+    "archivedAt": "06/12/2026 08:19 PM",
+    "archivedBy": "اشرف"
   }
 ]
