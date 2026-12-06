@@ -38,7 +38,8 @@
     "updatedAt": "06/12/2026 08:09 PM",
     "approvalDate": "06/12/2026 08:09 PM",
     "id": "mxc3iz6bo19w7",
-    "createdAt": "06/12/2026 08:09 PM"
+    "createdAt": "06/12/2026 08:09 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1697",
@@ -57,7 +58,8 @@
     "updatedAt": "06/12/2026 08:10 PM",
     "approvalDate": "",
     "id": "mxc3l0ksyty8e",
-    "createdAt": "06/12/2026 08:10 PM"
+    "createdAt": "06/12/2026 08:10 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1698",
@@ -76,7 +78,8 @@
     "updatedAt": "06/12/2026 08:11 PM",
     "approvalDate": "06/12/2026 08:11 PM",
     "id": "mxc3mbrgr831m",
-    "createdAt": "06/12/2026 08:11 PM"
+    "createdAt": "06/12/2026 08:11 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1699",
@@ -95,7 +98,8 @@
     "updatedAt": "06/12/2026 08:12 PM",
     "approvalDate": "06/12/2026 08:12 PM",
     "id": "mxc3ngwzklqgg",
-    "createdAt": "06/12/2026 08:12 PM"
+    "createdAt": "06/12/2026 08:12 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1700",
@@ -114,7 +118,8 @@
     "updatedAt": "06/12/2026 08:13 PM",
     "approvalDate": "06/12/2026 08:13 PM",
     "id": "mxc3olhnb1d3q",
-    "createdAt": "06/12/2026 08:13 PM"
+    "createdAt": "06/12/2026 08:13 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1701",
@@ -133,6 +138,26 @@
     "updatedAt": "06/12/2026 08:14 PM",
     "approvalDate": "06/12/2026 08:14 PM",
     "id": "mxc3polf92uiw",
-    "createdAt": "06/12/2026 08:14 PM"
+    "createdAt": "06/12/2026 08:14 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1705",
+    "branch": "الرئيسي",
+    "customerId": "mxc59b1m3udvh",
+    "customerPhone": "778453615",
+    "customer": "ام مناسك ياسر احمد العسل",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 08:57 PM",
+    "approvalDate": "06/12/2026 08:57 PM",
+    "id": "mxc59i4fjai0w",
+    "createdAt": "06/12/2026 08:57 PM"
   }
 ]
