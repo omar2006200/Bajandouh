@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxbliuvm3u1m6",
+    "action": "add-customer",
+    "title": "إضافة: ام سعيد العبيدي",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "06/12/2026 11:45 AM",
+    "ts": 1796546706898,
+    "month": "2026-12"
+  },
+  {
     "id": "mxblf19els3gi",
     "action": "print-ready",
     "title": "طباعة 23",
