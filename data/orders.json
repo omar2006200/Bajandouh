@@ -96,5 +96,24 @@
     "approvalDate": "06/12/2026 08:12 PM",
     "id": "mxc3ngwzklqgg",
     "createdAt": "06/12/2026 08:12 PM"
+  },
+  {
+    "invoice": "1700",
+    "branch": "الرئيسي",
+    "customerId": "c48",
+    "customerPhone": "",
+    "customer": "ام ايثار مرام سعيد عبداللطيف بوعيران",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 08:13 PM",
+    "approvalDate": "06/12/2026 08:13 PM",
+    "id": "mxc3olhnb1d3q",
+    "createdAt": "06/12/2026 08:13 PM"
   }
 ]
