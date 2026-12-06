@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxbieezheikn2",
+    "action": "add-order",
+    "title": "طلب جديد: 1686",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "06/12/2026 10:17 AM",
+    "ts": 1796541460829,
+    "month": "2026-12"
+  },
+  {
     "id": "mxbi6g1q9tz88",
     "action": "edit-order",
     "title": "تعديل: 1685",
