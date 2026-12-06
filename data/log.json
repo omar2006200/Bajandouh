@@ -106,5 +106,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "06/12/2026 04:31 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1689",
+    "branch": "الرئيسي",
+    "customerId": "c130",
+    "customerPhone": "",
+    "customer": "السعر المناسب فاطمه عاشور احمد عبدالش",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 11:23 AM",
+    "approvalDate": "06/12/2026 11:23 AM",
+    "id": "mxbkqlq89lywj",
+    "createdAt": "06/12/2026 11:23 AM",
+    "transferredAt": "06/12/2026 11:53 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "06/12/2026 04:36 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "06/12/2026 04:36 PM",
+    "archivedBy": "المحل"
   }
 ]
