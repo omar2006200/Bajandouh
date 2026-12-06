@@ -336,5 +336,24 @@
     "approvalDate": "06/12/2026 10:17 AM",
     "id": "mxbieezhs9sic",
     "createdAt": "06/12/2026 10:17 AM"
+  },
+  {
+    "invoice": "1687",
+    "branch": "الرئيسي",
+    "customerId": "c53",
+    "customerPhone": "735622324",
+    "customer": "ام بركة العكبري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 10:23 AM",
+    "approvalDate": "06/12/2026 10:23 AM",
+    "id": "mxbilp0gmb4os",
+    "createdAt": "06/12/2026 10:23 AM"
   }
 ]
