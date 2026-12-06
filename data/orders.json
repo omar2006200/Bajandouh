@@ -39,5 +39,24 @@
     "approvalDate": "06/12/2026 08:09 PM",
     "id": "mxc3iz6bo19w7",
     "createdAt": "06/12/2026 08:09 PM"
+  },
+  {
+    "invoice": "1697",
+    "branch": "الرئيسي",
+    "customerId": "mvp21ugb5q8kg",
+    "customerPhone": "777019533",
+    "customer": "عبدالرحمن العمودي",
+    "location": "الغيضة",
+    "status": "قيد التجهيز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون ناقص",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 08:10 PM",
+    "approvalDate": "",
+    "id": "mxc3l0ksyty8e",
+    "createdAt": "06/12/2026 08:10 PM"
   }
 ]
