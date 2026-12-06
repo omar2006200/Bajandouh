@@ -25,5 +25,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "06/12/2026 08:39 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1645",
+    "branch": "الرئيسي",
+    "customerId": "muwxs0t663yqg",
+    "customerPhone": "774588012",
+    "customer": "ام عبيد عمر باموسى - الغليلة -774588012",
+    "location": "المكلا - الغليلة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "03/12/2026 10:30 AM",
+    "approvalDate": "03/12/2026 10:30 AM",
+    "id": "mx78iwfxqa8qa",
+    "createdAt": "03/12/2026 10:30 AM",
+    "waSentCount": 0,
+    "transferredAt": "03/12/2026 06:31 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "06/12/2026 09:32 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "06/12/2026 09:32 AM",
+    "archivedBy": "المحل"
   }
 ]
