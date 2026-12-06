@@ -727,5 +727,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "06/12/2026 09:02 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1679",
+    "branch": "الرئيسي",
+    "customerId": "c152",
+    "customerPhone": "737130164",
+    "customer": "فاطمة باوزير علي عبود قحدان باوزير",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "05/12/2026 08:09 PM",
+    "approvalDate": "05/12/2026 08:09 PM",
+    "id": "mxao497jqtibg",
+    "createdAt": "05/12/2026 08:09 PM",
+    "waSentCount": 0,
+    "transferredAt": "06/12/2026 11:53 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "06/12/2026 09:33 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "06/12/2026 09:33 PM",
+    "archivedBy": "المحل"
   }
 ]
