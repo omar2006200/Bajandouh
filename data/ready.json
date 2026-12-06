@@ -1,27 +1,5 @@
 [
   {
-    "invoice": "1635",
-    "branch": "الرئيسي",
-    "customerId": "muzb431vh29ow",
-    "customerPhone": "772864318",
-    "customer": "ام جود الشحر هاله حفيظ خميس باسواد",
-    "location": "الشحر",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "سامي حيدر",
-    "driverPhone": "772974809",
-    "notes": "كرتون + سكوتر",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "02/12/2026 07:32 PM",
-    "approvalDate": "02/12/2026 06:36 PM",
-    "id": "mx6agqkta1vom",
-    "createdAt": "02/12/2026 06:36 PM",
-    "waSentCount": 0,
-    "transferredAt": "03/12/2026 05:52 PM",
-    "transferredBy": "اشرف"
-  },
-  {
     "invoice": "1670",
     "branch": "الرئيسي",
     "customerId": "c85",
