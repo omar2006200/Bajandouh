@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxc3auryn37b7",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1678",
+    "description": "العميل: عمار خالد عوض باحشوان متجر الوتين",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "06/12/2026 08:02 PM",
+    "ts": 1796576566606,
+    "month": "2026-12"
+  },
+  {
     "id": "mxc2e2tz0pe0e",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1654",
