@@ -349,5 +349,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "06/12/2026 06:10 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1521",
+    "branch": "الرئيسي",
+    "customerId": "mx05xj3roao26",
+    "customerPhone": "774103631",
+    "customer": "اماني رمضان خميس النمر",
+    "location": "الريدة الشرقية",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "الاستلاااااام بيكون  في المحل",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "28/11/2026 11:43 AM",
+    "approvalDate": "28/11/2026 11:43 AM",
+    "id": "mx05y124xy5hw",
+    "createdAt": "28/11/2026 11:43 AM",
+    "waSentCount": 0,
+    "transferredAt": "28/11/2026 05:00 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "06/12/2026 06:31 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "06/12/2026 06:31 PM",
+    "archivedBy": "المحل"
   }
 ]
