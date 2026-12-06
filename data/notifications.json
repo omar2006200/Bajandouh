@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxc3aury6x0cr",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل عمار خالد عوض باحشوان متجر الوتين",
+    "type": "success",
+    "time": "06/12/2026 08:02 PM",
+    "ts": 1796576566606,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxao3g8coirlt",
+    "orderInvoice": "1678"
+  },
+  {
     "id": "mxc2e2tz0u7j7",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام اليمامه",
@@ -3335,23 +3349,5 @@
     "category": "delivery",
     "orderId": "mwtjbds3mnwok",
     "orderInvoice": "1431"
-  },
-  {
-    "id": "mwxqrki9nw6r7",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل متجر نور الكثيري",
-    "type": "success",
-    "time": "26/11/2026 07:03 PM",
-    "ts": 1795708984977,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mwi2n93wp6ug2",
-    "orderInvoice": "1259"
   }
 ]
