@@ -538,5 +538,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "06/12/2026 07:37 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1678",
+    "branch": "الرئيسي",
+    "customerId": "c76",
+    "customerPhone": "",
+    "customer": "عمار خالد عوض باحشوان متجر الوتين",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس + سلة",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "05/12/2026 08:09 PM",
+    "approvalDate": "05/12/2026 08:09 PM",
+    "id": "mxao3g8coirlt",
+    "createdAt": "05/12/2026 08:09 PM",
+    "waSentCount": 0,
+    "transferredAt": "06/12/2026 11:53 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "06/12/2026 08:02 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "06/12/2026 08:02 PM",
+    "archivedBy": "المحل"
   }
 ]
