@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxbyedk3o5xeq",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام سياف الحداد صابرين صالح باهميم",
+    "type": "success",
+    "time": "06/12/2026 05:45 PM",
+    "ts": 1796568332835,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxa5kkm4vi3rp",
+    "orderInvoice": "1662"
+  },
+  {
     "id": "mxbx3xojcf919",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام ابراهيم بن ثابت",
@@ -3371,23 +3385,5 @@
     "category": "delivery",
     "orderId": "mwluiku6ivvkx",
     "orderInvoice": "1320"
-  },
-  {
-    "id": "mwxqph54j4zjn",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل متجر عهد سوز عهدشاكر سعيد باشماخ",
-    "type": "success",
-    "time": "26/11/2026 07:01 PM",
-    "ts": 1795708887304,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mwluftqa5l1r3",
-    "orderInvoice": "1319"
   }
 ]
