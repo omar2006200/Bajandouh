@@ -20,5 +20,24 @@
     "waSentCount": 0,
     "returnedAt": "06/12/2026 11:42 AM",
     "returnedBy": "اشرف"
+  },
+  {
+    "invoice": "1696",
+    "branch": "الرئيسي",
+    "customerId": "c63",
+    "customerPhone": "772587204",
+    "customer": "ام محمد باجري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 08:09 PM",
+    "approvalDate": "06/12/2026 08:09 PM",
+    "id": "mxc3iz6bo19w7",
+    "createdAt": "06/12/2026 08:09 PM"
   }
 ]
