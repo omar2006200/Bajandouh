@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxbwa2rev4aop",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1656",
+    "description": "العميل: عمر سعيد المعاري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "06/12/2026 04:46 PM",
+    "ts": 1796564772986,
+    "month": "2026-12"
+  },
+  {
     "id": "mxbvy5x0dy2f5",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1689",
