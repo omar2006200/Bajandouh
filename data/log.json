@@ -52,5 +52,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "06/12/2026 09:32 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1642",
+    "branch": "الرئيسي",
+    "customerId": "mvt87rr3fn8l8",
+    "customerPhone": "773734521",
+    "customer": "فائزة علي سالم الشبيبي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالله باوزير",
+    "driverPhone": "771317281",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "03/12/2026 09:13 AM",
+    "approvalDate": "03/12/2026 09:13 AM",
+    "id": "mx6euwxd40wen",
+    "createdAt": "02/12/2026 08:39 PM",
+    "waSentCount": 0,
+    "transferredAt": "03/12/2026 06:31 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "06/12/2026 09:35 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "06/12/2026 09:35 AM",
+    "archivedBy": "المحل"
   }
 ]
