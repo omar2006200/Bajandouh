@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxbwul0dntqts",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1674",
+    "description": "العميل: ام صالح جبران محمد صالح جبران",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "06/12/2026 05:02 PM",
+    "ts": 1796565729757,
+    "month": "2026-12"
+  },
+  {
     "id": "mxbwf7wozs8q9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1671",
