@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxc03exic49ib",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1661",
+    "description": "العميل: متجر نون بيوتي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "06/12/2026 06:33 PM",
+    "ts": 1796571180630,
+    "month": "2026-12"
+  },
+  {
     "id": "mxc01n3i16rgk",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1521",
