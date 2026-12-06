@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxc6jkhzvrr9x",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1679",
+    "description": "العميل: فاطمة باوزير علي عبود قحدان باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "06/12/2026 09:33 PM",
+    "ts": 1796582012039,
+    "month": "2026-12"
+  },
+  {
     "id": "mxc5f1bt3spbj",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1676",
