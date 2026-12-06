@@ -355,5 +355,24 @@
     "approvalDate": "06/12/2026 10:23 AM",
     "id": "mxbilp0gmb4os",
     "createdAt": "06/12/2026 10:23 AM"
+  },
+  {
+    "invoice": "1688",
+    "branch": "الرئيسي",
+    "customerId": "mxbkpe61jbt4n",
+    "customerPhone": "701886381",
+    "customer": "ام سعيد قندوس",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 11:22 AM",
+    "approvalDate": "06/12/2026 11:22 AM",
+    "id": "mxbkpkuv7n076",
+    "createdAt": "06/12/2026 11:22 AM"
   }
 ]
