@@ -511,5 +511,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "06/12/2026 07:31 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1654",
+    "branch": "الرئيسي",
+    "customerId": "mwkxjug7dh7ws",
+    "customerPhone": "713113154",
+    "customer": "ام اليمامه",
+    "location": "شبوه",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "الى مومباي",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "03/12/2026 08:19 PM",
+    "approvalDate": "03/12/2026 08:19 PM",
+    "id": "mx7tks8183bfg",
+    "createdAt": "03/12/2026 08:19 PM",
+    "waSentCount": 0,
+    "transferredAt": "05/12/2026 05:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "06/12/2026 07:37 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "06/12/2026 07:37 PM",
+    "archivedBy": "المحل"
   }
 ]
