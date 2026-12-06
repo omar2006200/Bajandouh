@@ -317,5 +317,24 @@
     "approvalDate": "06/12/2026 10:11 AM",
     "id": "mxbi6504jk4hq",
     "createdAt": "06/12/2026 10:11 AM"
+  },
+  {
+    "invoice": "1686",
+    "branch": "الرئيسي",
+    "customerId": "mvqeoll8d28id",
+    "customerPhone": "772414909",
+    "customer": "مريم جمعان سالم ودعان",
+    "location": "القطن",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس صغير",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 10:17 AM",
+    "approvalDate": "06/12/2026 10:17 AM",
+    "id": "mxbieezhs9sic",
+    "createdAt": "06/12/2026 10:17 AM"
   }
 ]
