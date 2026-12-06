@@ -412,5 +412,24 @@
     "approvalDate": "06/12/2026 11:23 AM",
     "id": "mxbkrg1r6vljm",
     "createdAt": "06/12/2026 11:23 AM"
+  },
+  {
+    "invoice": "1691",
+    "branch": "الرئيسي",
+    "customerId": "muxvvw0b19oob",
+    "customerPhone": "774104028",
+    "customer": "ام شداد حمزة عمر عبدالله بارشيد",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 11:25 AM",
+    "approvalDate": "06/12/2026 11:25 AM",
+    "id": "mxbktmafhldtp",
+    "createdAt": "06/12/2026 11:25 AM"
   }
 ]
