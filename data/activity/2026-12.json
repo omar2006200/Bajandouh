@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxbkpe61lvb8t",
+    "action": "add-customer",
+    "title": "إضافة: ام سعيد قندوس",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "06/12/2026 11:22 AM",
+    "ts": 1796545332217,
+    "month": "2026-12"
+  },
+  {
     "id": "mxbilp0g6nv5r",
     "action": "add-order",
     "title": "طلب جديد: 1687",
