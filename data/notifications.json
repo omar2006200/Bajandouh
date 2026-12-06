@@ -8,7 +8,9 @@
     "ts": 1796565868978,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mxbltkc61bkme",
     "orderInvoice": "1694"
@@ -22,7 +24,9 @@
     "ts": 1796565729757,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mxanrv7yfumrv",
     "orderInvoice": "1674"
@@ -36,7 +40,9 @@
     "ts": 1796565012936,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mxamycsu4p6ri",
     "orderInvoice": "1671"
@@ -50,7 +56,9 @@
     "ts": 1796564772986,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mx7tnwwgmsgvf",
     "orderInvoice": "1656"
@@ -64,7 +72,9 @@
     "ts": 1796564217204,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mxbkqlq89lywj",
     "orderInvoice": "1689"
@@ -78,7 +88,9 @@
     "ts": 1796563861526,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mxa5nigrpm9oq",
     "orderInvoice": "1664"
@@ -106,7 +118,9 @@
     "ts": 1796538901638,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mx6euwxd40wen",
     "orderInvoice": "1642"
@@ -120,7 +134,9 @@
     "ts": 1796538725712,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mx78iwfxqa8qa",
     "orderInvoice": "1645"
@@ -134,7 +150,9 @@
     "ts": 1796535573454,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mxa5odb1c4fas",
     "orderInvoice": "1665"
@@ -148,7 +166,9 @@
     "ts": 1796492610274,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mxa6f5i41ypgh",
     "orderInvoice": "1669"
@@ -162,7 +182,9 @@
     "ts": 1796492597213,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mxa5ltuxm71t4",
     "orderInvoice": "1663"
@@ -176,7 +198,9 @@
     "ts": 1796492571810,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -190,7 +214,9 @@
     "ts": 1796488288249,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": "mwn9kkm5gp2j6",
     "orderInvoice": "1341"
@@ -205,7 +231,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mxa5hb9ut6a6d",
@@ -221,7 +248,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mxa5dgcfis8vt",
@@ -237,7 +265,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mxa60jp0lyeue",
@@ -253,7 +282,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx7thiho2p9do",
@@ -268,7 +298,9 @@
     "ts": 1796481813007,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "اشرف"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -283,7 +315,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx780qcqx234r",
@@ -299,7 +332,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5u2taxvxw69",
@@ -315,7 +349,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5tbkmuf3oed",
@@ -331,7 +366,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx3dvmqscupl0",
@@ -347,7 +383,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx23egbf26aag",
@@ -363,7 +400,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx3dnituewecc",
@@ -379,7 +417,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nmtlvck6x2",
@@ -395,7 +434,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwxa4woezw00w",
@@ -411,7 +451,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwvrdqzmzl33a",
@@ -427,7 +468,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx6er9hw24p80",
@@ -443,7 +485,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx3drgs4fmnws",
@@ -459,7 +502,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx7afzh45d2b0",
@@ -475,7 +519,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx6cfx8fb26u9",
@@ -491,7 +536,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwxr8qxhpkjt6",
@@ -507,7 +553,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx7a3m31iyi3d",
@@ -523,7 +570,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx6dbx3e635xh",
@@ -539,7 +587,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx6cp2n22auxn",
@@ -555,7 +604,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx6d8xpy51m4c",
@@ -571,7 +621,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx6de2ovweovx",
@@ -603,7 +654,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2zjc6cuewh8",
@@ -619,7 +671,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwuy0a9v0hvss",
@@ -635,7 +688,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1zxln3k8ag2",
@@ -651,7 +705,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx3h3eik9wrax",
@@ -667,7 +722,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5t9jf1n5vef",
@@ -683,7 +739,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4g7puznjza4",
@@ -699,7 +756,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4w0ud8b1uwt",
@@ -715,7 +773,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4vy4m3j6jqh",
@@ -731,7 +790,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4x3cc6cr5tr",
@@ -764,7 +824,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4vvb2qa13vz",
@@ -780,7 +841,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4g0z6ro5bka",
@@ -796,7 +858,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4watarf68hz",
@@ -812,7 +875,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5tk00kteawo",
@@ -828,7 +892,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4tszdjutccn",
@@ -844,7 +909,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4g67pjw2wss",
@@ -860,7 +926,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4gaazjsimf5",
@@ -876,7 +943,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4v7idlwo4q8",
@@ -892,7 +960,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4v3t67ods1q",
@@ -908,7 +977,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4g3v4adtcqq",
@@ -924,7 +994,8 @@
     "createdBy": "عمر باحسين",
     "deletedBy": [],
     "readBy": [
-      "المحل"
+      "المحل",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": null,
@@ -940,7 +1011,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5t794vned6v",
@@ -956,7 +1028,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4hkjammqoca",
@@ -972,7 +1045,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5tia79x594n",
@@ -988,7 +1062,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx3djqtt7dfrf",
@@ -1004,7 +1079,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5uqsr0t2xub",
@@ -1020,7 +1096,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5sm1zdbsrng",
@@ -1036,7 +1113,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4w54fy09dc6",
@@ -1052,7 +1130,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx5rc9to3q4mw",
@@ -1068,7 +1147,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4fw7zpbgb2q",
@@ -1084,7 +1164,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4dtvb52neyf",
@@ -1100,7 +1181,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4gf3fp0tmen",
@@ -1116,7 +1198,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1zkirbvxymv",
@@ -1132,7 +1215,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nphtu6yxl4",
@@ -1182,7 +1266,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx3cuec28qahx",
@@ -1198,7 +1283,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4g8syuoaq3s",
@@ -1214,7 +1300,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1zajv1q1rzq",
@@ -1230,7 +1317,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nsyovcqw5b",
@@ -1246,7 +1334,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4fwmm0r8uqt",
@@ -1262,7 +1351,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2wkcza2l1c1",
@@ -1278,7 +1368,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx3doy01ubavc",
@@ -1294,7 +1385,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1zmihmkan3c",
@@ -1310,7 +1402,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx06kiuizsz0v",
@@ -1326,7 +1419,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2whs4r86xom",
@@ -1342,7 +1436,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nl498k3jsc",
@@ -1358,7 +1453,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx3di3n18hmsc",
@@ -1374,7 +1470,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4fyy81kxqgv",
@@ -1390,7 +1487,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwxpngzndx55a",
@@ -1406,7 +1504,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwlulclkicjm3",
@@ -1422,7 +1521,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4ge1h884u2i",
@@ -1438,7 +1538,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2wiwynz26fs",
@@ -1454,7 +1555,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nv6ilqzzjb",
@@ -1470,7 +1572,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4gck6smlzvp",
@@ -1486,7 +1589,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4g2f6anqedh",
@@ -1502,7 +1606,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1zi0awdhqrv",
@@ -1518,7 +1623,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1z1gcfsmrou",
@@ -1534,7 +1640,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx4hrfhr9k7be",
@@ -1550,7 +1657,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx234yzwxexo1",
@@ -1566,7 +1674,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwqnsbr9flm9b",
@@ -1582,7 +1691,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2we3w04zw6o",
@@ -1615,7 +1725,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx05pglbvf7pv",
@@ -1631,7 +1742,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2zhkotb0jo9",
@@ -1647,7 +1759,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2wgvsbjdax1",
@@ -1663,7 +1776,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1ztq044qd5o",
@@ -1679,7 +1793,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2wevj2o67xh",
@@ -1695,7 +1810,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwrkyjo48loki",
@@ -1711,7 +1827,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1z424sqnrc2",
@@ -1727,7 +1844,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nqni4zc17t",
@@ -1743,7 +1861,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2wdj1696z68",
@@ -1759,7 +1878,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwwbyu3opkm0c",
@@ -1775,7 +1895,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2wg19bx7biu",
@@ -1791,7 +1912,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1iai31g285u",
@@ -1807,7 +1929,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nwrzpcnvlg",
@@ -1823,7 +1946,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx2zieobuqs0t",
@@ -1839,7 +1963,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwtjdd4zyimts",
@@ -1855,7 +1980,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1lt5e4drvwb",
@@ -1871,7 +1997,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mws1cn3ua8mqy",
@@ -1887,7 +2014,8 @@
     "createdBy": "عمر باحسين",
     "deletedBy": [],
     "readBy": [
-      "المحل"
+      "المحل",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": null,
@@ -1903,7 +2031,8 @@
     "createdBy": "عمر باحسين",
     "deletedBy": [],
     "readBy": [
-      "المحل"
+      "المحل",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1zc3vfsdo3w",
@@ -1919,7 +2048,8 @@
     "createdBy": "عمر باحسين",
     "deletedBy": [],
     "readBy": [
-      "المحل"
+      "المحل",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1ynjze67ucb",
@@ -1952,7 +2082,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1i8149e9cd3",
@@ -1968,7 +2099,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1hizcmzr2f9",
@@ -1984,7 +2116,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwq7lw62cv998",
@@ -2000,7 +2133,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1kjj949y34w",
@@ -2016,7 +2150,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1k0q16fegrl",
@@ -2032,7 +2167,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1j5o6477ews",
@@ -2048,7 +2184,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx07n1kfwwkb9",
@@ -2064,7 +2201,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nrne4jrxaf",
@@ -2080,7 +2218,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1jnmde1wytu",
@@ -2096,7 +2235,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwwcc0xgujrh2",
@@ -2112,7 +2252,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nu68ulkr0h",
@@ -2128,7 +2269,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx1j3i1ynagx1",
@@ -2144,7 +2286,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0ny5oyl8j0v",
@@ -2160,7 +2303,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mws3asw17wlxh",
@@ -2176,7 +2320,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nzxc75o46l",
@@ -2192,7 +2337,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwvrglsgnz3o9",
@@ -2208,7 +2354,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nhta3m93m4",
@@ -2224,7 +2371,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx04ztp0zk95n",
@@ -2240,7 +2388,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0ng8a9dpb1j",
@@ -2256,7 +2405,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0hvpemrym63",
@@ -2272,7 +2422,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0nk7uia6cqa",
@@ -2288,7 +2439,8 @@
     "createdBy": "عمر باحسين",
     "deletedBy": [],
     "readBy": [
-      "المحل"
+      "المحل",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": null,
@@ -2304,7 +2456,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mw906wj5i0k63",
@@ -2320,7 +2473,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwuhnw6cxmwxs",
@@ -2336,7 +2490,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mww6viib9ao5w",
@@ -2352,7 +2507,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx056xbqf91yu",
@@ -2368,7 +2524,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx04fi6s7vz48",
@@ -2384,7 +2541,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx07q2rk27ztq",
@@ -2400,7 +2558,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx0hhr1uprtb1",
@@ -2416,7 +2575,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwvvl9nnquc4h",
@@ -2432,7 +2592,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx05vimg6392h",
@@ -2448,7 +2609,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwuw6rjsgxt9r",
@@ -2464,7 +2626,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx05cw9pwcer9",
@@ -2480,7 +2643,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwq75g4zyrhh2",
@@ -2496,7 +2660,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mwvrjl0k5ho8o",
@@ -2512,7 +2677,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "اشرف"
     ],
     "category": "delivery",
     "orderId": "mx04dx77i92v2",
