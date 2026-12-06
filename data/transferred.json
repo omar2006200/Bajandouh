@@ -690,28 +690,6 @@
     "waSentCount": 0
   },
   {
-    "invoice": "1702",
-    "branch": "الرئيسي",
-    "customerId": "mvc4cjjmlvqnk",
-    "customerPhone": "735989038",
-    "customer": "محمد ماجد سليمان الجعيدي - خالد بن حترش",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "06/12/2026 08:16 PM",
-    "approvalDate": "06/12/2026 08:16 PM",
-    "id": "mxc3si0zupb8s",
-    "createdAt": "06/12/2026 08:16 PM",
-    "transferredAt": "06/12/2026 08:19 PM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا"
-  },
-  {
     "invoice": "1704",
     "branch": "الرئيسي",
     "customerId": "mv24huqjstxph",
