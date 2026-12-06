@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxbww3ueken7z",
+    "action": "delete-order",
+    "title": "حذف: 1695",
+    "description": "",
+    "type": "danger",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "06/12/2026 05:03 PM",
+    "ts": 1796565800822,
+    "month": "2026-12"
+  },
+  {
     "id": "mxbwvlz3cvm1f",
     "action": "add-order",
     "title": "طلب جديد: 1695",
