@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxbgvkau4yxnq",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1642",
+    "description": "العميل: فائزة علي سالم الشبيبي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "06/12/2026 09:35 AM",
+    "ts": 1796538901638,
+    "month": "2026-12"
+  },
+  {
     "id": "mxbgrsk0116dl",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1645",
