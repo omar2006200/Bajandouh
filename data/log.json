@@ -1134,5 +1134,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "07/12/2026 09:08 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1711",
+    "branch": "الرئيسي",
+    "customerId": "c14",
+    "customerPhone": "775503921",
+    "customer": "جمعان عوض حيتر",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "مهدي برعود",
+    "driverPhone": "772778249",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 11:34 AM",
+    "approvalDate": "07/12/2026 11:32 AM",
+    "id": "mxd0iideb2o9h",
+    "createdAt": "07/12/2026 11:32 AM",
+    "waSentCount": 0,
+    "transferredAt": "07/12/2026 05:17 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "07/12/2026 09:10 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "07/12/2026 09:10 PM",
+    "archivedBy": "المحل"
   }
 ]
