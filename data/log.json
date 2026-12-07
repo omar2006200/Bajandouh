@@ -835,5 +835,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "07/12/2026 10:29 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1667",
+    "branch": "الرئيسي",
+    "customerId": "mvqcntyox8fbf",
+    "customerPhone": "773639789",
+    "customer": "ام عبدالرحمن",
+    "location": "دوعن",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "05/12/2026 06:11 PM",
+    "approvalDate": "05/12/2026 11:36 AM",
+    "id": "mxa5saoc9udk6",
+    "createdAt": "05/12/2026 11:36 AM",
+    "waSentCount": 0,
+    "transferredAt": "05/12/2026 05:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "07/12/2026 11:36 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "07/12/2026 11:36 AM",
+    "archivedBy": "المحل"
   }
 ]
