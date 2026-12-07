@@ -1215,5 +1215,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "07/12/2026 09:43 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1707",
+    "branch": "الرئيسي",
+    "customerId": "mvj9qgdlsc6lo",
+    "customerPhone": "770677507",
+    "customer": "علوي البرك الحمودي",
+    "location": "حضرموت - سيئون",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 11:25 AM",
+    "approvalDate": "07/12/2026 11:25 AM",
+    "id": "mxd09vicbmf83",
+    "createdAt": "07/12/2026 11:25 AM",
+    "waSentCount": 0,
+    "transferredAt": "07/12/2026 05:17 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "07/12/2026 09:44 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "07/12/2026 09:44 PM",
+    "archivedBy": "المحل"
   }
 ]
