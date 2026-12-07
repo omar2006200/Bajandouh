@@ -319,5 +319,24 @@
     "approvalDate": "07/12/2026 11:35 AM",
     "id": "mxd0mscfjv7ws",
     "createdAt": "07/12/2026 11:35 AM"
+  },
+  {
+    "invoice": "1714",
+    "branch": "الرئيسي",
+    "customerId": "mv6dzccxktucb",
+    "customerPhone": "770766717",
+    "customer": "ام بشرى شحير عبدالله مبارك عبدالله الحيقي",
+    "location": "شحير - المكلا",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 11:36 AM",
+    "approvalDate": "",
+    "id": "mxd0nuv3irqcv",
+    "createdAt": "07/12/2026 11:36 AM"
   }
 ]
