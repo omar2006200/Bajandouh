@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxdmdtbgmr4ql",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1707",
+    "description": "العميل: علوي البرك الحمودي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 09:44 PM",
+    "ts": 1796669083564,
+    "month": "2026-12"
+  },
+  {
     "id": "mxdmbwfwccvhv",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1709",
