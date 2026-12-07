@@ -38,5 +38,24 @@
     "id": "mxdebf46xuw8n",
     "createdAt": "07/12/2026 05:58 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "1718",
+    "branch": "الرئيسي",
+    "customerId": "mv3yziol6yorm",
+    "customerPhone": "775272282",
+    "customer": "ريفان",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "07/12/2026 06:17 PM",
+    "approvalDate": "07/12/2026 06:17 PM",
+    "id": "mxdezw2xi8d5r",
+    "createdAt": "07/12/2026 06:17 PM"
   }
 ]
