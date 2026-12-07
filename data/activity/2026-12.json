@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxdeb74dks4yv",
+    "action": "add-customer",
+    "title": "إضافة: ام ابراهيم العكبري",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "07/12/2026 05:58 PM",
+    "ts": 1796655524557,
+    "month": "2026-12"
+  },
+  {
     "id": "mxde5lxokqcfe",
     "action": "add-order",
     "title": "طلب جديد: 1718",
