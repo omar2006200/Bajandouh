@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxders299mdtn",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1710",
+    "description": "العميل: ام عبداللطيف باقحوم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 06:11 PM",
+    "ts": 1796656298193,
+    "month": "2026-12"
+  },
+  {
     "id": "mxdebf47tw6nc",
     "action": "add-order",
     "title": "طلب جديد: 1719",
