@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxcx6h77hf5rr",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1250",
+    "description": "العميل: موده محمد سونيا محمد صالح",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 09:59 AM",
+    "ts": 1796626750867,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxcx2cxhfggmq",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 09:55 AM",
+    "ts": 1796626558709,
+    "month": "2026-12"
+  },
+  {
     "id": "mxc6jkhzvrr9x",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1679",
