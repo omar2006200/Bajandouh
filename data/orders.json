@@ -178,7 +178,8 @@
     "updatedAt": "07/12/2026 11:24 AM",
     "approvalDate": "07/12/2026 11:24 AM",
     "id": "mxd08qeu0p3o8",
-    "createdAt": "07/12/2026 11:24 AM"
+    "createdAt": "07/12/2026 11:24 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1707",
@@ -197,7 +198,8 @@
     "updatedAt": "07/12/2026 11:25 AM",
     "approvalDate": "07/12/2026 11:25 AM",
     "id": "mxd09vicbmf83",
-    "createdAt": "07/12/2026 11:25 AM"
+    "createdAt": "07/12/2026 11:25 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1708",
@@ -216,7 +218,8 @@
     "updatedAt": "07/12/2026 11:27 AM",
     "approvalDate": "07/12/2026 11:27 AM",
     "id": "mxd0bomldo2vl",
-    "createdAt": "07/12/2026 11:27 AM"
+    "createdAt": "07/12/2026 11:27 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1709",
@@ -235,7 +238,8 @@
     "updatedAt": "07/12/2026 11:29 AM",
     "approvalDate": "07/12/2026 11:29 AM",
     "id": "mxd0eqx8z9xwu",
-    "createdAt": "07/12/2026 11:29 AM"
+    "createdAt": "07/12/2026 11:29 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1710",
@@ -254,7 +258,8 @@
     "updatedAt": "07/12/2026 11:31 AM",
     "approvalDate": "07/12/2026 11:31 AM",
     "id": "mxd0homrk3cyo",
-    "createdAt": "07/12/2026 11:31 AM"
+    "createdAt": "07/12/2026 11:31 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1711",
@@ -273,7 +278,8 @@
     "updatedAt": "07/12/2026 11:34 AM",
     "approvalDate": "07/12/2026 11:32 AM",
     "id": "mxd0iideb2o9h",
-    "createdAt": "07/12/2026 11:32 AM"
+    "createdAt": "07/12/2026 11:32 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1712",
@@ -292,6 +298,26 @@
     "updatedAt": "07/12/2026 11:33 AM",
     "approvalDate": "07/12/2026 11:33 AM",
     "id": "mxd0k0calwgm6",
-    "createdAt": "07/12/2026 11:33 AM"
+    "createdAt": "07/12/2026 11:33 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1713",
+    "branch": "الرئيسي",
+    "customerId": "mv2oam9b7qpeu",
+    "customerPhone": "781889518",
+    "customer": "عمر خالد سعيد بن عبدات",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 11:35 AM",
+    "approvalDate": "07/12/2026 11:35 AM",
+    "id": "mxd0mscfjv7ws",
+    "createdAt": "07/12/2026 11:35 AM"
   }
 ]
