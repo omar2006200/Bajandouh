@@ -889,5 +889,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "07/12/2026 04:29 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1688",
+    "branch": "الرئيسي",
+    "customerId": "mxbkpe61jbt4n",
+    "customerPhone": "701886381",
+    "customer": "ام سعيد قندوس",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 11:22 AM",
+    "approvalDate": "06/12/2026 11:22 AM",
+    "id": "mxbkpkuv7n076",
+    "createdAt": "06/12/2026 11:22 AM",
+    "transferredAt": "06/12/2026 11:53 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "07/12/2026 04:40 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "07/12/2026 04:40 PM",
+    "archivedBy": "المحل"
   }
 ]
