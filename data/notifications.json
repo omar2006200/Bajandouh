@@ -1,17 +1,17 @@
 [
   {
-    "id": "mxdbevqoc0rq7",
-    "title": "نقل طلبات",
-    "message": "تم نقل 20 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "07/12/2026 04:37 PM",
-    "ts": 1796650657584,
-    "createdBy": "اشرف",
+    "id": "mxdbj6p8hps1w",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام سعيد قندوس",
+    "type": "success",
+    "time": "07/12/2026 04:40 PM",
+    "ts": 1796650858412,
+    "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [],
     "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
+    "orderId": "mxbkpkuv7n076",
+    "orderInvoice": "1688"
   },
   {
     "id": "mxdb3wv39slf8",
