@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxdl5d91xc7v1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1711",
+    "description": "العميل: جمعان عوض حيتر",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 09:10 PM",
+    "ts": 1796667009877,
+    "month": "2026-12"
+  },
+  {
     "id": "mxdl385qi7y8z",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1706",
