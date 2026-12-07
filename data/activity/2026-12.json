@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxcy9fxfh8c94",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1685",
+    "description": "العميل: ام اشرف نسرين فؤاد باعباد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 10:29 AM",
+    "ts": 1796628568803,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxcy69vhlozmi",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 10:27 AM",
+    "ts": 1796628420989,
+    "month": "2026-12"
+  },
+  {
     "id": "mxcx8ny2xxram",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1647",
