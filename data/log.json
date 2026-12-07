@@ -916,5 +916,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "07/12/2026 04:40 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1687",
+    "branch": "الرئيسي",
+    "customerId": "c53",
+    "customerPhone": "735622324",
+    "customer": "ام بركة العكبري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 10:23 AM",
+    "approvalDate": "06/12/2026 10:23 AM",
+    "id": "mxbilp0gmb4os",
+    "createdAt": "06/12/2026 10:23 AM",
+    "transferredAt": "06/12/2026 11:53 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "07/12/2026 04:48 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "07/12/2026 04:48 PM",
+    "archivedBy": "المحل"
   }
 ]
