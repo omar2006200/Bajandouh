@@ -1693,14 +1693,63 @@ const Storage = (() => {
     if (cacheKey) SHAs[cacheKey] = json.sha;
     const etag = res.headers.get('ETag');
     if (etag && cacheKey) ETags[cacheKey] = etag;
-    const raw = decodeBase64(json.content);
-    if (isMetaPath(path)) { try { return { notModified: false, data: JSON.parse(raw) }; } catch { return { notModified: false, data: null }; } }
+    // GitHub Contents API may omit `content` for files larger than 1 MB.
+    // Read the Git blob endpoint in that case instead of treating the file as empty.
+    let raw = '';
+    if (typeof json.content === 'string' && json.content.trim()) {
+      raw = decodeBase64(json.content);
+    } else if (Number(json.size) > 0) {
+      // Prefer the Git Blob API (authenticated and reliable for private repos).
+      if (json.git_url) {
+        try {
+          const blobRes = await fetch(json.git_url, { headers: headers(false) });
+          updateRateLimit(blobRes.headers);
+          if (blobRes.status === 401) throw new Error(MSG.authFail);
+          if (blobRes.status === 403) throw new Error(MSG.rateExceeded);
+          if (blobRes.ok) {
+            const blob = await blobRes.json();
+            if (blob.encoding === 'base64' && typeof blob.content === 'string' && blob.content.trim()) {
+              raw = decodeBase64(blob.content);
+            }
+          }
+        } catch (e) {
+          if (e?.message === MSG.authFail || e?.message === MSG.rateExceeded) throw e;
+          // Try the raw download URL below if the blob endpoint is unavailable.
+        }
+      }
+      // Fallback for GitHub responses where the blob payload is unavailable.
+      if (!raw && json.download_url) {
+        let rawRes;
+        try {
+          rawRes = await fetch(json.download_url, {
+            headers: {
+              'Authorization': `Bearer ${getStoredKey()}`,
+              'Accept': 'application/vnd.github.raw'
+            }
+          });
+        } catch { throw new Error(MSG.connFail); }
+        if (!rawRes.ok) throw new Error(MSG.readFail);
+        raw = await rawRes.text();
+      }
+      if (!raw) throw new Error(MSG.readFail);
+    } else {
+      throw new Error(MSG.readFail);
+    }
+
+    raw = raw.replace(/^\\uFEFF/, '');
+    if (!raw.trim()) throw new Error(MSG.readFail);
+    if (isMetaPath(path)) {
+      try { return { notModified: false, data: JSON.parse(raw) }; }
+      catch { throw new Error(MSG.parseFail); }
+    }
     if (isEncrypted(raw)) {
       const dec = decryptText(raw);
       if (dec === null) throw new Error(MSG.readFail);
-      try { return { notModified: false, data: JSON.parse(dec) }; } catch { throw new Error(MSG.parseFail); }
+      try { return { notModified: false, data: JSON.parse(dec) }; }
+      catch { throw new Error(MSG.parseFail); }
     }
-    try { return { notModified: false, data: JSON.parse(raw), wasPlain: true }; } catch { return { notModified: false, data: null }; }
+    try { return { notModified: false, data: JSON.parse(raw), wasPlain: true }; }
+    catch { throw new Error(MSG.parseFail); }
   }
 
   async function loadData(path, cacheKey = null) {
@@ -2465,7 +2514,9 @@ function postProcessData() {
   cache.transferred = (cache.transferred || []).filter(o => o && o.id && o.invoice);
   cache.log = (cache.log || []).filter(o => o && o.id && o.invoice).map(o => ({
     ...o,
-    receiptStatus: (o.receiptStatus === RECEIPT_RECEIVED || o.receiptStatus === RECEIPT_NOT_RECEIVED) ? o.receiptStatus : RECEIPT_NOT_RECEIVED
+    // Old archived records predate receiptStatus; keep them in the archive.
+    // Only an explicit "لا" is eligible for migration back to transferred.
+    receiptStatus: (o.receiptStatus === RECEIPT_NOT_RECEIVED) ? RECEIPT_NOT_RECEIVED : RECEIPT_RECEIVED
   }));
   cache.customers = (cache.customers || []).filter(c => c && c.id && c.name);
   cache.notifications = (Array.isArray(cache.notifications) ? cache.notifications : [])
@@ -2524,8 +2575,9 @@ async function readAll(keysToRead = null) {
   for (const k of keys) { if (k === 'activity') continue; const f = KEY_TO_FILE[k]; if (f) filesToLoad.add(f); }
   const fileResults = {};
   await Promise.all(Array.from(filesToLoad).map(async f => {
-    try { fileResults[f] = await Storage.loadData(DATA_FILES[f], f); }
-    catch (e) { fileResults[f] = { notModified: false, data: null, notFound: true }; }
+    // A failed request is not the same as a missing file. Propagate errors so
+    // login/sync cannot silently replace a real remote dataset with empty arrays.
+    fileResults[f] = await Storage.loadData(DATA_FILES[f], f);
   }));
   const sr = fileResults.settings;
   let settingsLoaded = false;
