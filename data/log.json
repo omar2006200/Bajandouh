@@ -943,5 +943,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "07/12/2026 04:48 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1698",
+    "branch": "الرئيسي",
+    "customerId": "mv3yziol6yorm",
+    "customerPhone": "775272282",
+    "customer": "ريفان",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون + كيس صغير كسر",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 11:26 AM",
+    "approvalDate": "06/12/2026 08:11 PM",
+    "id": "mxc3mbrgr831m",
+    "createdAt": "06/12/2026 08:11 PM",
+    "waSentCount": 0,
+    "transferredAt": "07/12/2026 05:17 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "07/12/2026 05:51 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "07/12/2026 05:51 PM",
+    "archivedBy": "المحل"
   }
 ]
