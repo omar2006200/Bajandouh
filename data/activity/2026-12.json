@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxde1td5hk4iz",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1698",
+    "description": "العميل: ريفان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 05:51 PM",
+    "ts": 1796655086825,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxde0hgodo9n4",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 05:50 PM",
+    "ts": 1796655024744,
+    "month": "2026-12"
+  },
+  {
     "id": "mxdcua7sum93t",
     "action": "move-transferred",
     "title": "نقل 20 طلب",
