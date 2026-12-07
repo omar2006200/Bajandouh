@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxdttb0v0qihf",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1250",
+    "description": "العميل: موده محمد سونيا محمد صالح",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "08/12/2026 01:12 AM",
+    "ts": 1796681563663,
+    "month": "2026-12"
+  },
+  {
     "id": "mxdtqga4xzlxs",
     "action": "receipt-revert",
     "title": "إلغاء استلام: 1250",
