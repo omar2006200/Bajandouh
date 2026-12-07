@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxdmbwfwccvhv",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1709",
+    "description": "العميل: ام فاطمة متجر استايلي ارقى",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 09:43 PM",
+    "ts": 1796668994300,
+    "month": "2026-12"
+  },
+  {
     "id": "mxdmblx1vvw99",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1697",
