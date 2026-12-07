@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxdmdtbgfqrw5",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل علوي البرك الحمودي",
+    "type": "success",
+    "time": "07/12/2026 09:44 PM",
+    "ts": 1796669083564,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxd09vicbmf83",
+    "orderInvoice": "1707"
+  },
+  {
     "id": "mxdmbwfxyynpz",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام فاطمة متجر استايلي ارقى",
@@ -3320,22 +3334,5 @@
     "category": "delivery",
     "orderId": "mx0he0wqv1vvu",
     "orderInvoice": "1528"
-  },
-  {
-    "id": "mx0jygw4aqi5l",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام الا نور عوض سعيد بن نويصر",
-    "type": "success",
-    "time": "28/11/2026 06:15 PM",
-    "ts": 1795878948100,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mx05i9uonnhtr",
-    "orderInvoice": "1517"
   }
 ]
