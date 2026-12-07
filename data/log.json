@@ -1242,5 +1242,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "07/12/2026 09:44 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1686",
+    "branch": "الرئيسي",
+    "customerId": "mvqeoll8d28id",
+    "customerPhone": "772414909",
+    "customer": "مريم جمعان سالم ودعان",
+    "location": "القطن",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس صغير",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 10:17 AM",
+    "approvalDate": "06/12/2026 10:17 AM",
+    "id": "mxbieezhs9sic",
+    "createdAt": "06/12/2026 10:17 AM",
+    "transferredAt": "06/12/2026 11:53 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "07/12/2026 09:45 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "07/12/2026 09:45 PM",
+    "archivedBy": "المحل"
   }
 ]
