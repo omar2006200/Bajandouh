@@ -158,6 +158,26 @@
     "updatedAt": "06/12/2026 08:57 PM",
     "approvalDate": "06/12/2026 08:57 PM",
     "id": "mxc59i4fjai0w",
-    "createdAt": "06/12/2026 08:57 PM"
+    "createdAt": "06/12/2026 08:57 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1706",
+    "branch": "الرئيسي",
+    "customerId": "c159",
+    "customerPhone": "",
+    "customer": "وهبي احمد سعيد عصعوص",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 11:24 AM",
+    "approvalDate": "07/12/2026 11:24 AM",
+    "id": "mxd08qeu0p3o8",
+    "createdAt": "07/12/2026 11:24 AM"
   }
 ]
