@@ -16,10 +16,11 @@
     "updatedAt": "07/12/2026 05:54 PM",
     "approvalDate": "07/12/2026 05:54 PM",
     "id": "mxde5lxox16q1",
-    "createdAt": "07/12/2026 05:54 PM"
+    "createdAt": "07/12/2026 05:54 PM",
+    "waSentCount": 0
   },
   {
-    "invoice": "1719",
+    "invoice": "1720",
     "branch": "الرئيسي",
     "customerId": "mxdeb74df8btv",
     "customerPhone": "774607161",
@@ -31,10 +32,11 @@
     "driverPhone": "733853185",
     "notes": "كيس",
     "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "07/12/2026 05:58 PM",
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "07/12/2026 06:17 PM",
     "approvalDate": "07/12/2026 05:58 PM",
     "id": "mxdebf46xuw8n",
-    "createdAt": "07/12/2026 05:58 PM"
+    "createdAt": "07/12/2026 05:58 PM",
+    "waSentCount": 0
   }
 ]
