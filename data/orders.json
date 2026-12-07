@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "invoice": "1718",
+    "branch": "الرئيسي",
+    "customerId": "mwgld3ielbnee",
+    "customerPhone": "773960759",
+    "customer": "ام خالد الجابري - سعيد شكري سعيد الجابري",
+    "location": "شبام",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 05:54 PM",
+    "approvalDate": "07/12/2026 05:54 PM",
+    "id": "mxde5lxox16q1",
+    "createdAt": "07/12/2026 05:54 PM"
+  }
+]
