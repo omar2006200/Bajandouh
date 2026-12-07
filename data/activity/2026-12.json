@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxdj4wnod292f",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1693",
+    "description": "العميل: سميه محمد الكثيري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 08:13 PM",
+    "ts": 1796663629140,
+    "month": "2026-12"
+  },
+  {
     "id": "mxdgsip19nds8",
     "action": "add-order",
     "title": "طلب جديد: 1729",
