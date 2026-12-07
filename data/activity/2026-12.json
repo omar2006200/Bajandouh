@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxcx8ny2xxram",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1647",
+    "description": "العميل: سالم سعدلله بلعلا",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "07/12/2026 10:00 AM",
+    "ts": 1796626852922,
+    "month": "2026-12"
+  },
+  {
     "id": "mxcx6h77hf5rr",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1250",
