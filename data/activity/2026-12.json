@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxdgpe4c8llea",
+    "action": "add-customer",
+    "title": "إضافة: فهد يوسف سعد الحداد",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "07/12/2026 07:05 PM",
+    "ts": 1796659546044,
+    "month": "2026-12"
+  },
+  {
     "id": "mxdfss0ymxblw",
     "action": "add-order",
     "title": "طلب جديد: 1727",
