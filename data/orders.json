@@ -179,5 +179,24 @@
     "approvalDate": "07/12/2026 11:24 AM",
     "id": "mxd08qeu0p3o8",
     "createdAt": "07/12/2026 11:24 AM"
+  },
+  {
+    "invoice": "1707",
+    "branch": "الرئيسي",
+    "customerId": "mvj9qgdlsc6lo",
+    "customerPhone": "770677507",
+    "customer": "علوي البرك الحمودي",
+    "location": "حضرموت - سيئون",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 11:25 AM",
+    "approvalDate": "07/12/2026 11:25 AM",
+    "id": "mxd09vicbmf83",
+    "createdAt": "07/12/2026 11:25 AM"
   }
 ]
