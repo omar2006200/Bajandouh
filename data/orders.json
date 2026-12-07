@@ -209,5 +209,24 @@
     "approvalDate": "07/12/2026 07:06 PM",
     "id": "mxdgpv4vi7zti",
     "createdAt": "07/12/2026 07:06 PM"
+  },
+  {
+    "invoice": "1729",
+    "branch": "الرئيسي",
+    "customerId": "c90",
+    "customerPhone": "",
+    "customer": "ام عبدالله بن عمرو صفاء حسين محسن الع",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "07/12/2026 07:08 PM",
+    "approvalDate": "07/12/2026 07:08 PM",
+    "id": "mxdgsip1rvm22",
+    "createdAt": "07/12/2026 07:08 PM"
   }
 ]
