@@ -1,14 +1,14 @@
 [
   {
-    "id": "mxd0nbohfyaoh",
-    "action": "receipt-received",
-    "title": "تأكيد استلام: 1667",
-    "description": "العميل: ام عبدالرحمن",
+    "id": "mxd0k0ca22gyr",
+    "action": "add-order",
+    "title": "طلب جديد: 1712",
+    "description": "",
     "type": "success",
     "orderId": null,
-    "user": "المحل",
-    "time": "07/12/2026 11:36 AM",
-    "ts": 1796632575713,
+    "user": "اشرف",
+    "time": "07/12/2026 11:33 AM",
+    "ts": 1796632421050,
     "month": "2026-12"
   },
   {
