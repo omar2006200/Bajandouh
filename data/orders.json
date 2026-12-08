@@ -96,5 +96,24 @@
     "approvalDate": "08/12/2026 07:40 PM",
     "id": "mxexdh83xbiqr",
     "createdAt": "08/12/2026 07:40 PM"
+  },
+  {
+    "invoice": "1744",
+    "branch": "الرئيسي",
+    "customerId": "mxexf1ihk2whd",
+    "customerPhone": "735551179",
+    "customer": "احمد خرد",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 07:41 PM",
+    "approvalDate": "08/12/2026 07:41 PM",
+    "id": "mxexf8hdmsgxc",
+    "createdAt": "08/12/2026 07:41 PM"
   }
 ]
