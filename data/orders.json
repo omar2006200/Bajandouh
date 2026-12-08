@@ -295,5 +295,24 @@
     "approvalDate": "08/12/2026 10:41 AM",
     "id": "mxee59ca2xdsf",
     "createdAt": "08/12/2026 10:41 AM"
+  },
+  {
+    "invoice": "1733",
+    "branch": "الرئيسي",
+    "customerId": "c107",
+    "customerPhone": "733293096",
+    "customer": "ابراهيم سالم القثمي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 10:42 AM",
+    "approvalDate": "08/12/2026 10:42 AM",
+    "id": "mxee6csrh8fvs",
+    "createdAt": "08/12/2026 10:42 AM"
   }
 ]
