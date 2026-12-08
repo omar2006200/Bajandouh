@@ -33606,5 +33606,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "08/12/2026 06:23 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1735",
+    "branch": "الرئيسي",
+    "customerId": "mv234etgobxui",
+    "customerPhone": "775690518",
+    "customer": "محسن احمد باعبدالله ام رحاب",
+    "location": "بويش",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 10:43 AM",
+    "approvalDate": "08/12/2026 10:43 AM",
+    "id": "mxee7aqnjwpnu",
+    "createdAt": "08/12/2026 10:43 AM",
+    "waSentCount": 0,
+    "transferredAt": "08/12/2026 11:37 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "08/12/2026 07:31 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "08/12/2026 07:31 PM",
+    "archivedBy": "المحل"
   }
 ]
