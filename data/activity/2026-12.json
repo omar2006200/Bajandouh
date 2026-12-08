@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxexf1ihhorlq",
+    "action": "add-customer",
+    "title": "إضافة: احمد خرد",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "08/12/2026 07:41 PM",
+    "ts": 1796748082793,
+    "month": "2026-12"
+  },
+  {
     "id": "mxexdh83grzie",
     "action": "add-order",
     "title": "طلب جديد: 1743",
