@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxefif89tcm98",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1716",
+    "description": "العميل: عمار ياسر بدر الكثيري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 11:20 AM",
+    "ts": 1796718007449,
+    "month": "2026-12"
+  },
+  {
     "id": "mxeffy02oumu9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1712",
