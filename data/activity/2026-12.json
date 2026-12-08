@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxecbl4zf4v3e",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1690",
+    "description": "العميل: ام عبدالحليم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 09:50 AM",
+    "ts": 1796712649667,
+    "month": "2026-12"
+  },
+  {
     "id": "mxebia3vqrkzp",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1708",
