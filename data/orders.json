@@ -115,5 +115,24 @@
     "approvalDate": "08/12/2026 07:41 PM",
     "id": "mxexf8hdmsgxc",
     "createdAt": "08/12/2026 07:41 PM"
+  },
+  {
+    "invoice": "1745",
+    "branch": "الرئيسي",
+    "customerId": "mvica72brm4w5",
+    "customerPhone": "775054800",
+    "customer": "عبدالملك محمد احمد الجهراني",
+    "location": "تعز",
+    "status": "قيد التجهيز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 08:09 PM",
+    "approvalDate": "",
+    "id": "mxeyevkh77k7v",
+    "createdAt": "08/12/2026 08:09 PM"
   }
 ]
