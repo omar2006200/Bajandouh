@@ -849,28 +849,5 @@
     "transferredAt": "08/12/2026 11:37 AM",
     "transferredBy": "اشرف",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "1739",
-    "branch": "الرئيسي",
-    "customerId": "c136",
-    "customerPhone": "730437764",
-    "customer": "ام حسن التميمي",
-    "location": "",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "08/12/2026 11:29 AM",
-    "approvalDate": "08/12/2026 11:29 AM",
-    "id": "mxefv0jc0d3cz",
-    "createdAt": "08/12/2026 11:29 AM",
-    "transferredAt": "08/12/2026 11:37 AM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا",
-    "waSentCount": 0
   }
 ]
