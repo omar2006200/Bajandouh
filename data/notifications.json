@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxeruiucbzl2g",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام حسن التميمي",
+    "type": "success",
+    "time": "08/12/2026 05:05 PM",
+    "ts": 1796738727396,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxefv0jc0d3cz",
+    "orderInvoice": "1739"
+  },
+  {
     "id": "mxeru8mb8tpju",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل متجر ام سالم الحداد",
