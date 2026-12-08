@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxezdt8q0vpss",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1696",
+    "description": "العميل: ام محمد باجري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 08:36 PM",
+    "ts": 1796751384650,
+    "month": "2026-12"
+  },
+  {
     "id": "mxeyu0ppra3m3",
     "action": "add-order",
     "title": "طلب جديد: 1751",
