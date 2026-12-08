@@ -33660,5 +33660,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "08/12/2026 08:36 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1727",
+    "branch": "الرئيسي",
+    "customerId": "c130",
+    "customerPhone": "",
+    "customer": "السعر المناسب فاطمه عاشور احمد عبدالش",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "07/12/2026 06:40 PM",
+    "approvalDate": "07/12/2026 06:40 PM",
+    "id": "mxdfss0y116w7",
+    "createdAt": "07/12/2026 06:40 PM",
+    "waSentCount": 0,
+    "transferredAt": "08/12/2026 11:37 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "08/12/2026 08:36 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "08/12/2026 08:36 PM",
+    "archivedBy": "المحل"
   }
 ]
