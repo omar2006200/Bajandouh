@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxex1wpkgffhz",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1735",
+    "description": "العميل: محسن احمد باعبدالله ام رحاب",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 07:31 PM",
+    "ts": 1796747470040,
+    "month": "2026-12"
+  },
+  {
     "id": "mxewx24xh163s",
     "action": "add-order",
     "title": "طلب جديد: 1741",
