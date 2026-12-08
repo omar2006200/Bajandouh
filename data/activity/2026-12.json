@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxewrwkz7dxm6",
+    "action": "add-order",
+    "title": "طلب جديد: 1740",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "08/12/2026 07:23 PM",
+    "ts": 1796747003315,
+    "month": "2026-12"
+  },
+  {
     "id": "mxeun37878et5",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1705",
