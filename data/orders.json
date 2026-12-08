@@ -314,5 +314,24 @@
     "approvalDate": "08/12/2026 10:42 AM",
     "id": "mxee6csrh8fvs",
     "createdAt": "08/12/2026 10:42 AM"
+  },
+  {
+    "invoice": "1734",
+    "branch": "الرئيسي",
+    "customerId": "mv234etgobxui",
+    "customerPhone": "775690518",
+    "customer": "محسن احمد باعبدالله ام رحاب",
+    "location": "بويش",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 10:43 AM",
+    "approvalDate": "08/12/2026 10:43 AM",
+    "id": "mxee7aqnjwpnu",
+    "createdAt": "08/12/2026 10:43 AM"
   }
 ]
