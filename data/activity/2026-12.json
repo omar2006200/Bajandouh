@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxeru8mbl262v",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1646",
+    "description": "العميل: متجر ام سالم الحداد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 05:05 PM",
+    "ts": 1796738714147,
+    "month": "2026-12"
+  },
+  {
     "id": "mxertz50521hd",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1732",
