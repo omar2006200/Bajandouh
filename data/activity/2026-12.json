@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxehznodc3pcd",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1717",
+    "description": "العميل: متجر ميم ستور مريم حسين سالم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 12:29 PM",
+    "ts": 1796722170781,
+    "month": "2026-12"
+  },
+  {
     "id": "mxeg4w3xy2xky",
     "action": "move-transferred",
     "title": "نقل 19 طلب",
