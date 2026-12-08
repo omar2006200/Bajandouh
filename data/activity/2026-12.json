@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxeffy02oumu9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1712",
+    "description": "العميل: ابرار باعفي امينة باسلوم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 11:18 AM",
+    "ts": 1796717891810,
+    "month": "2026-12"
+  },
+  {
     "id": "mxeedd1vubly8",
     "action": "add-order",
     "title": "طلب جديد: 1738",
