@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxeqcxp7dqq3k",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1657",
+    "description": "العميل: متجر غيم مريم محفوظ عيظه بن سالم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 04:23 PM",
+    "ts": 1796736227227,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxeqccbx06u4s",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 04:23 PM",
+    "ts": 1796736199533,
+    "month": "2026-12"
+  },
+  {
     "id": "mxeio1iwqnepz",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1713",
