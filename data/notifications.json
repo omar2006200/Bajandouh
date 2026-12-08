@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxefp48broals",
+    "title": "نقل طلبات",
+    "message": "تم نقل 1 طلب إلى قسم \"التي تم نقلها\"",
+    "type": "info",
+    "time": "08/12/2026 11:25 AM",
+    "ts": 1796718319787,
+    "createdBy": "اشرف",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": null,
+    "orderInvoice": null
+  },
+  {
     "id": "mxefif89y8fch",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل عمار ياسر بدر الكثيري",
@@ -3521,23 +3535,5 @@
     "category": "delivery",
     "orderId": "mwvvl9nnquc4h",
     "orderInvoice": "1476"
-  },
-  {
-    "id": "mx1kvng1p7cgk",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل لطيفة احمد",
-    "type": "success",
-    "time": "29/11/2026 11:29 AM",
-    "ts": 1795940962417,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mx05vimg6392h",
-    "orderInvoice": "1520"
   }
 ]
