@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxezehgautge9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1727",
+    "description": "العميل: السعر المناسب فاطمه عاشور احمد عبدالش",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 08:36 PM",
+    "ts": 1796751416026,
+    "month": "2026-12"
+  },
+  {
     "id": "mxezdt8q0vpss",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1696",
