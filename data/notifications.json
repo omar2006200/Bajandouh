@@ -1,5 +1,33 @@
 [
   {
+    "id": "mxf0mwbo3ut0h",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام الهيثم هيثم هادي مبارك الحيقي",
+    "type": "success",
+    "time": "08/12/2026 09:11 PM",
+    "ts": 1796753488164,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxamtujbexzlq",
+    "orderInvoice": "1670"
+  },
+  {
+    "id": "mxf0mt2c3h6o5",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام الهيثم هيثم هادي مبارك الحيقي",
+    "type": "success",
+    "time": "08/12/2026 09:11 PM",
+    "ts": 1796753483940,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxdfmrl4kft8f",
+    "orderInvoice": "1725"
+  },
+  {
     "id": "mxf05192dm8tr",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل مجدي ابوبكر بن قاسم باعشن",
@@ -3471,23 +3499,5 @@
     "category": "delivery",
     "orderId": "mx0nzxc75o46l",
     "orderInvoice": "1546"
-  },
-  {
-    "id": "mx1yjtvcdd6hy",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام نور النهدي ايمان احمد سالمين بلعفير",
-    "type": "success",
-    "time": "29/11/2026 05:52 PM",
-    "ts": 1795963925496,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mwvrglsgnz3o9",
-    "orderInvoice": "1464"
   }
 ]
