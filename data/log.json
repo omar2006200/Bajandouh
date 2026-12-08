@@ -33579,5 +33579,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "08/12/2026 05:05 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1705",
+    "branch": "الرئيسي",
+    "customerId": "mxc59b1m3udvh",
+    "customerPhone": "778453615",
+    "customer": "ام مناسك ياسر احمد العسل",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 08:57 PM",
+    "approvalDate": "06/12/2026 08:57 PM",
+    "id": "mxc59i4fjai0w",
+    "createdAt": "06/12/2026 08:57 PM",
+    "waSentCount": 0,
+    "transferredAt": "07/12/2026 05:17 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "08/12/2026 06:23 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "08/12/2026 06:23 PM",
+    "archivedBy": "المحل"
   }
 ]
