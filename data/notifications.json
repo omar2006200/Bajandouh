@@ -3509,23 +3509,5 @@
     "category": "delivery",
     "orderId": "mx0nk7uia6cqa",
     "orderInvoice": "1534"
-  },
-  {
-    "id": "mx1wbs8l4jbvy",
-    "title": "نقل طلبات",
-    "message": "تم نقل 26 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "29/11/2026 04:49 PM",
-    "ts": 1795960190901,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "المحل",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
