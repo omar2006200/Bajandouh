@@ -33444,5 +33444,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "08/12/2026 12:48 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1657",
+    "branch": "الرئيسي",
+    "customerId": "mv24bsqz1r7u7",
+    "customerPhone": "781093911",
+    "customer": "متجر غيم مريم محفوظ عيظه بن سالم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "03/12/2026 08:23 PM",
+    "approvalDate": "03/12/2026 08:23 PM",
+    "id": "mx7tprw75wa5f",
+    "createdAt": "03/12/2026 08:23 PM",
+    "waSentCount": 0,
+    "transferredAt": "05/12/2026 05:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "08/12/2026 04:23 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "08/12/2026 04:23 PM",
+    "archivedBy": "المحل"
   }
 ]
