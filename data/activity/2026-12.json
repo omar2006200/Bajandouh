@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxefpdb5jea0o",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1718",
+    "description": "العميل: ريفان",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "08/12/2026 11:25 AM",
+    "ts": 1796718331553,
+    "month": "2026-12"
+  },
+  {
     "id": "mxefp48al45ov",
     "action": "move-transferred",
     "title": "نقل 1 طلب",
