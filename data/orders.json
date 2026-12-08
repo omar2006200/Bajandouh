@@ -77,5 +77,24 @@
     "approvalDate": "08/12/2026 07:33 PM",
     "id": "mxex4lstw6l22",
     "createdAt": "08/12/2026 07:33 PM"
+  },
+  {
+    "invoice": "1743",
+    "branch": "الرئيسي",
+    "customerId": "c155",
+    "customerPhone": "",
+    "customer": "ياسر محفوظ سالم باغفار",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 07:40 PM",
+    "approvalDate": "08/12/2026 07:40 PM",
+    "id": "mxexdh83xbiqr",
+    "createdAt": "08/12/2026 07:40 PM"
   }
 ]
