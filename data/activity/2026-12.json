@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxeruoi3q2ioy",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1720",
+    "description": "العميل: ام ابراهيم العكبري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 05:05 PM",
+    "ts": 1796738734731,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxeruiubwx308",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1739",
+    "description": "العميل: ام حسن التميمي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "08/12/2026 05:05 PM",
+    "ts": 1796738727395,
+    "month": "2026-12"
+  },
+  {
     "id": "mxeru8mbl262v",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1646",
