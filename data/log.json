@@ -33255,5 +33255,32 @@
     "receiptUpdatedBy": "عمر باحسين",
     "archivedAt": "08/12/2026 01:12 AM",
     "archivedBy": "عمر باحسين"
+  },
+  {
+    "invoice": "1708",
+    "branch": "الرئيسي",
+    "customerId": "muwxs0t663yqg",
+    "customerPhone": "774588012",
+    "customer": "ام عبيد عمر باموسى - الغليلة -774588012",
+    "location": "المكلا - الغليلة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "07/12/2026 11:27 AM",
+    "approvalDate": "07/12/2026 11:27 AM",
+    "id": "mxd0bomldo2vl",
+    "createdAt": "07/12/2026 11:27 AM",
+    "waSentCount": 0,
+    "transferredAt": "07/12/2026 05:17 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "08/12/2026 09:28 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "08/12/2026 09:28 AM",
+    "archivedBy": "المحل"
   }
 ]
