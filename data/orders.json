@@ -371,5 +371,24 @@
     "approvalDate": "08/12/2026 10:46 AM",
     "id": "mxeebccxre4fh",
     "createdAt": "08/12/2026 10:46 AM"
+  },
+  {
+    "invoice": "1738",
+    "branch": "الرئيسي",
+    "customerId": "c84",
+    "customerPhone": "",
+    "customer": "وجدان الجيلاني مروىمحمد حسين شبوه",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب باحاج",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 10:48 AM",
+    "approvalDate": "08/12/2026 10:48 AM",
+    "id": "mxeedd1vv0mc3",
+    "createdAt": "08/12/2026 10:48 AM"
   }
 ]
