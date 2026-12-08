@@ -3477,23 +3477,5 @@
     "category": "delivery",
     "orderId": "mx0ny5oyl8j0v",
     "orderInvoice": "1545"
-  },
-  {
-    "id": "mx1zejdwe8jno",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل متجر روى",
-    "type": "success",
-    "time": "29/11/2026 06:15 PM",
-    "ts": 1795965358244,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mws3asw17wlxh",
-    "orderInvoice": "1413"
   }
 ]
