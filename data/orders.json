@@ -36,7 +36,8 @@
     "updatedAt": "08/12/2026 07:23 PM",
     "approvalDate": "08/12/2026 07:23 PM",
     "id": "mxewrwkyuycq0",
-    "createdAt": "08/12/2026 07:23 PM"
+    "createdAt": "08/12/2026 07:23 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1741",
@@ -55,6 +56,26 @@
     "updatedAt": "08/12/2026 07:27 PM",
     "approvalDate": "08/12/2026 07:27 PM",
     "id": "mxewx24xkwmw3",
-    "createdAt": "08/12/2026 07:27 PM"
+    "createdAt": "08/12/2026 07:27 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1742",
+    "branch": "الرئيسي",
+    "customerId": "mvo77g73um4f0",
+    "customerPhone": "774185522",
+    "customer": "معتز حيدر",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 07:33 PM",
+    "approvalDate": "08/12/2026 07:33 PM",
+    "id": "mxex4lstw6l22",
+    "createdAt": "08/12/2026 07:33 PM"
   }
 ]
