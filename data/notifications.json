@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxfvnjg9f67ct",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل يوسف مطيع بن ماضي",
+    "type": "success",
+    "time": "09/12/2026 11:39 AM",
+    "ts": 1796805586233,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxd0pw7jbrcgh",
+    "orderInvoice": "1715"
+  },
+  {
     "id": "mxftcb7v0x9oe",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل متجر ام محمد اناقة بيتك /771173302",
@@ -3455,23 +3469,5 @@
     "category": "delivery",
     "orderId": "mx0nu68ulkr0h",
     "orderInvoice": "1542"
-  },
-  {
-    "id": "mx225pdyrt6q1",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل وهبي احمد سعيد عصعوص",
-    "type": "success",
-    "time": "29/11/2026 07:33 PM",
-    "ts": 1795969984966,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mx1j3i1ynagx1",
-    "orderInvoice": "1553"
   }
 ]
