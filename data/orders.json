@@ -276,7 +276,8 @@
     "updatedAt": "09/12/2026 09:26 AM",
     "approvalDate": "09/12/2026 09:26 AM",
     "id": "mxfqvs55tgje3",
-    "createdAt": "09/12/2026 09:26 AM"
+    "createdAt": "09/12/2026 09:26 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1753",
@@ -295,7 +296,8 @@
     "updatedAt": "09/12/2026 10:24 AM",
     "approvalDate": "09/12/2026 10:24 AM",
     "id": "mxfsyxap7tem7",
-    "createdAt": "09/12/2026 10:24 AM"
+    "createdAt": "09/12/2026 10:24 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1754",
@@ -314,7 +316,8 @@
     "updatedAt": "09/12/2026 10:25 AM",
     "approvalDate": "09/12/2026 10:25 AM",
     "id": "mxft0e9ynk589",
-    "createdAt": "09/12/2026 10:25 AM"
+    "createdAt": "09/12/2026 10:25 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1755",
@@ -333,7 +336,8 @@
     "updatedAt": "09/12/2026 10:29 AM",
     "approvalDate": "09/12/2026 10:29 AM",
     "id": "mxft4rpr9aaqo",
-    "createdAt": "09/12/2026 10:29 AM"
+    "createdAt": "09/12/2026 10:29 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1756",
@@ -352,7 +356,8 @@
     "updatedAt": "09/12/2026 10:30 AM",
     "approvalDate": "09/12/2026 10:30 AM",
     "id": "mxft6mj9ap6hn",
-    "createdAt": "09/12/2026 10:30 AM"
+    "createdAt": "09/12/2026 10:30 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1757",
@@ -371,7 +376,8 @@
     "updatedAt": "09/12/2026 10:31 AM",
     "approvalDate": "09/12/2026 10:31 AM",
     "id": "mxft7njl24vsg",
-    "createdAt": "09/12/2026 10:31 AM"
+    "createdAt": "09/12/2026 10:31 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1758",
@@ -390,6 +396,26 @@
     "updatedAt": "09/12/2026 10:32 AM",
     "approvalDate": "09/12/2026 10:32 AM",
     "id": "mxft8og7ghgr4",
-    "createdAt": "09/12/2026 10:32 AM"
+    "createdAt": "09/12/2026 10:32 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1759",
+    "branch": "الرئيسي",
+    "customerId": "mxfvahfgrrmks",
+    "customerPhone": "774941837",
+    "customer": "ياسر مبارك الوعل",
+    "location": "الديس الشرقية",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس صغير",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "09/12/2026 11:30 AM",
+    "approvalDate": "09/12/2026 11:30 AM",
+    "id": "mxfvbr06uus10",
+    "createdAt": "09/12/2026 11:30 AM"
   }
 ]
