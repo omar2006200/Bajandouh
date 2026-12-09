@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxfvahfh7pqi6",
+    "action": "add-customer",
+    "title": "إضافة: ياسر مبارك الوعل",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "09/12/2026 11:29 AM",
+    "ts": 1796804977085,
+    "month": "2026-12"
+  },
+  {
     "id": "mxftcb7vuqaye",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1683",
