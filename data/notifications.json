@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxgha3rk022nq",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل عمر الحضرمي محاسب مفروشات العمودي",
+    "type": "success",
+    "time": "09/12/2026 09:45 PM",
+    "ts": 1796841910928,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxdfr9ye290kr",
+    "orderInvoice": "1726"
+  },
+  {
     "id": "mxgh9rviigqof",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام سالم العبكري",
@@ -3466,23 +3480,5 @@
     "category": "delivery",
     "orderId": "mx2wg19bx7biu",
     "orderInvoice": "1576"
-  },
-  {
-    "id": "mx3fe7u4usn1m",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ابراهيم خالد عوض باحشوان باطرفي",
-    "type": "success",
-    "time": "30/11/2026 06:31 PM",
-    "ts": 1796052683308,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mx1iai31g285u",
-    "orderInvoice": "1550"
   }
 ]
