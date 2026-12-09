@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxgdi3v2d53r5",
+    "action": "add-customer",
+    "title": "إضافة: ام كرم عبدالله فهمي بوسبعه",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "09/12/2026 07:59 PM",
+    "ts": 1796835565838,
+    "month": "2026-12"
+  },
+  {
     "id": "mxgdcgjhz21n4",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1758",
