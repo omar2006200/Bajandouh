@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxgdvtpask7bg",
+    "action": "add-customer",
+    "title": "إضافة: زينب عبده مبارك علاو",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "09/12/2026 08:10 PM",
+    "ts": 1796836205854,
+    "month": "2026-12"
+  },
+  {
     "id": "mxgdtoqbseug9",
     "action": "add-order",
     "title": "طلب جديد: 1768",
