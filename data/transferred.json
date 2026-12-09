@@ -780,28 +780,5 @@
     "transferredAt": "09/12/2026 01:26 PM",
     "transferredBy": "1",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "1759",
-    "branch": "الرئيسي",
-    "customerId": "mxfvahfgrrmks",
-    "customerPhone": "774941837",
-    "customer": "ياسر مبارك الوعل",
-    "location": "الديس الشرقية",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "كيس صغير",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "09/12/2026 11:30 AM",
-    "approvalDate": "09/12/2026 11:30 AM",
-    "id": "mxfvbr06uus10",
-    "createdAt": "09/12/2026 11:30 AM",
-    "waSentCount": 0,
-    "transferredAt": "09/12/2026 01:26 PM",
-    "transferredBy": "1",
-    "receiptStatus": "لا"
   }
 ]
