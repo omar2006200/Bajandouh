@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxgg0nyjqvsi5",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل عمر ابراهيم سبيت صحاليل",
+    "type": "success",
+    "time": "09/12/2026 09:09 PM",
+    "ts": 1796839790923,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxeymu7aw7yzo",
+    "orderInvoice": "1747"
+  },
+  {
     "id": "mxgg0ge3o2l3o",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل معتز حيدر",
@@ -3504,23 +3518,5 @@
     "category": "delivery",
     "orderId": "mws1cn3ua8mqy",
     "orderInvoice": "1407"
-  },
-  {
-    "id": "mx3c9rh3zzf0y",
-    "title": "نقل طلبات",
-    "message": "تم نقل 21 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "30/11/2026 05:03 PM",
-    "ts": 1796047436631,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "المحل",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
