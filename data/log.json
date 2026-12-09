@@ -33876,5 +33876,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "09/12/2026 04:31 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1754",
+    "branch": "الرئيسي",
+    "customerId": "c37",
+    "customerPhone": "776270487",
+    "customer": "ام ورده بن سميدع",
+    "location": "روكب",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس + حق مرعي بن سميدع فوقه رداد ابواب",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "09/12/2026 10:25 AM",
+    "approvalDate": "09/12/2026 10:25 AM",
+    "id": "mxft0e9ynk589",
+    "createdAt": "09/12/2026 10:25 AM",
+    "waSentCount": 0,
+    "transferredAt": "09/12/2026 01:26 PM",
+    "transferredBy": "1",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "09/12/2026 05:42 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "09/12/2026 05:42 PM",
+    "archivedBy": "المحل"
   }
 ]
