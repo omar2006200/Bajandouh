@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxg8p81i9apeq",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1733",
+    "description": "العميل: ام ريان احمد محمد بارشيد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 05:44 PM",
+    "ts": 1796827499766,
+    "month": "2026-12"
+  },
+  {
     "id": "mxg8mdzq5sex4",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1750",
