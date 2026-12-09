@@ -152,5 +152,24 @@
     "approvalDate": "09/12/2026 08:06 PM",
     "id": "mxgdrmp91hthz",
     "createdAt": "09/12/2026 08:06 PM"
+  },
+  {
+    "invoice": "1768",
+    "branch": "الرئيسي",
+    "customerId": "muyeep9h2h6t0",
+    "customerPhone": "770323960",
+    "customer": "اماني سالم طالب باعشن",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "09/12/2026 08:08 PM",
+    "approvalDate": "09/12/2026 08:08 PM",
+    "id": "mxgdtoqbl88o6",
+    "createdAt": "09/12/2026 08:08 PM"
   }
 ]
