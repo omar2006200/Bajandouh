@@ -95,5 +95,24 @@
     "approvalDate": "09/12/2026 08:02 PM",
     "id": "mxgdma91kr5tv",
     "createdAt": "09/12/2026 08:02 PM"
+  },
+  {
+    "invoice": "1765",
+    "branch": "الرئيسي",
+    "customerId": "muv0z27fgrcui",
+    "customerPhone": "785169876",
+    "customer": "مجدي ابوبكر بن قاسم باعشن",
+    "location": "الشرج",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "09/12/2026 08:04 PM",
+    "approvalDate": "09/12/2026 08:04 PM",
+    "id": "mxgdoiy06yeie",
+    "createdAt": "09/12/2026 08:04 PM"
   }
 ]
