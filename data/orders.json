@@ -38,5 +38,24 @@
     "id": "mxeyevkh77k7v",
     "createdAt": "08/12/2026 08:09 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "1762",
+    "branch": "الرئيسي",
+    "customerId": "mxgdi3v2tfanp",
+    "customerPhone": "782346486",
+    "customer": "ام كرم عبدالله فهمي بوسبعه",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "09/12/2026 07:59 PM",
+    "approvalDate": "09/12/2026 07:59 PM",
+    "id": "mxgdiehd0xwfk",
+    "createdAt": "09/12/2026 07:59 PM"
   }
 ]
