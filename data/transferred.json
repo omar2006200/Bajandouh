@@ -619,28 +619,5 @@
     "transferredAt": "09/12/2026 01:26 PM",
     "transferredBy": "1",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "1757",
-    "branch": "الرئيسي",
-    "customerId": "mvc3bg45pwbzb",
-    "customerPhone": "777957998",
-    "customer": "محمد سالم باسنان",
-    "location": "المكلا - المتضررين",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "09/12/2026 10:31 AM",
-    "approvalDate": "09/12/2026 10:31 AM",
-    "id": "mxft7njl24vsg",
-    "createdAt": "09/12/2026 10:31 AM",
-    "waSentCount": 0,
-    "transferredAt": "09/12/2026 01:26 PM",
-    "transferredBy": "1",
-    "receiptStatus": "لا"
   }
 ]
