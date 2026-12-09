@@ -3492,23 +3492,5 @@
     "category": "delivery",
     "orderId": "mx2zieobuqs0t",
     "orderInvoice": "1582"
-  },
-  {
-    "id": "mx3dvnsr2g98a",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام سالم دعكيك",
-    "type": "success",
-    "time": "30/11/2026 05:48 PM",
-    "ts": 1796050137915,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mwtjdd4zyimts",
-    "orderInvoice": "1433"
   }
 ]
