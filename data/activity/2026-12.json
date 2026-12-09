@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxgha3rks8x93",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1726",
+    "description": "العميل: عمر الحضرمي محاسب مفروشات العمودي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 09:45 PM",
+    "ts": 1796841910928,
+    "month": "2026-12"
+  },
+  {
     "id": "mxgh9rvir96q8",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1751",
