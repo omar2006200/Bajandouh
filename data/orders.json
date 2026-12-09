@@ -190,5 +190,24 @@
     "approvalDate": "09/12/2026 08:10 PM",
     "id": "mxgdw11v72l5d",
     "createdAt": "09/12/2026 08:10 PM"
+  },
+  {
+    "invoice": "1770",
+    "branch": "الرئيسي",
+    "customerId": "mwbwajtobudp5",
+    "customerPhone": "784712687",
+    "customer": "حمد عوض باشماخ",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس + فاتورة ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "09/12/2026 08:12 PM",
+    "approvalDate": "09/12/2026 08:12 PM",
+    "id": "mxgdzcdes2bq7",
+    "createdAt": "09/12/2026 08:12 PM"
   }
 ]
