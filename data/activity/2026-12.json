@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxfvnjg9kwf3w",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1715",
+    "description": "العميل: يوسف مطيع بن ماضي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 11:39 AM",
+    "ts": 1796805586232,
+    "month": "2026-12"
+  },
+  {
     "id": "mxfvbr06qt18l",
     "action": "add-order",
     "title": "طلب جديد: 1759",
