@@ -1,14 +1,26 @@
 [
   {
-    "id": "mxft8og7kh0bi",
-    "action": "add-order",
-    "title": "طلب جديد: 1758",
-    "description": "",
+    "id": "mxftcb7vuqaye",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1683",
+    "description": "العميل: متجر ام محمد اناقة بيتك /771173302",
     "type": "success",
     "orderId": null,
-    "user": "اشرف",
-    "time": "09/12/2026 10:32 AM",
-    "ts": 1796801533639,
+    "user": "المحل",
+    "time": "09/12/2026 10:35 AM",
+    "ts": 1796801703115,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxftbrp4pynl9",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 10:34 AM",
+    "ts": 1796801677816,
     "month": "2026-12"
   },
   {
