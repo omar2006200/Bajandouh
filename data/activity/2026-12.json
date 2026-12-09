@@ -1,5 +1,77 @@
 [
   {
+    "id": "mxgg0ucj6u5wm",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1743",
+    "description": "العميل: ياسر محفوظ سالم باغفار",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 09:09 PM",
+    "ts": 1796839799203,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxgg0pqz6c442",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1746",
+    "description": "العميل: عمر ابراهيم سبيت صحاليل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 09:09 PM",
+    "ts": 1796839793243,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxgg0nyj7b0rb",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1747",
+    "description": "العميل: عمر ابراهيم سبيت صحاليل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 09:09 PM",
+    "ts": 1796839790923,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxgg0ge3u845l",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1742",
+    "description": "العميل: معتز حيدر",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 09:09 PM",
+    "ts": 1796839781115,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxgg03i3ucrz9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1748",
+    "description": "العميل: ام مروى",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 09:09 PM",
+    "ts": 1796839764411,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxgfzyijwwjmm",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1744",
+    "description": "العميل: احمد خرد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 09:09 PM",
+    "ts": 1796839757947,
+    "month": "2026-12"
+  },
+  {
     "id": "mxgelr8ohkqzi",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1759",
