@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxgal41ji7ic4",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1721",
+    "description": "العميل: راضي صالح",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 06:37 PM",
+    "ts": 1796830667191,
+    "month": "2026-12"
+  },
+  {
     "id": "mxga0km96sdss",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1724",
