@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxgelr8ohkqzi",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1759",
+    "description": "العميل: ياسر مبارك الوعل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "09/12/2026 08:30 PM",
+    "ts": 1796837415720,
+    "month": "2026-12"
+  },
+  {
     "id": "mxge3spizmy71",
     "action": "add-order",
     "title": "طلب جديد: 1772",
