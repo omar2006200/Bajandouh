@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxhs5wqj2wlr0",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1763",
+    "description": "العميل: عبدالله محمد عمر البيتي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 07:37 PM",
+    "ts": 1796920657147,
+    "month": "2026-12"
+  },
+  {
     "id": "mxhrzzy5mzoiz",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1778",
