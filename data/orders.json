@@ -547,5 +547,24 @@
     "approvalDate": "10/12/2026 11:27 AM",
     "id": "mxhao6qpt7ocx",
     "createdAt": "10/12/2026 11:27 AM"
+  },
+  {
+    "invoice": "1788",
+    "branch": "الرئيسي",
+    "customerId": "mvica72brm4w5",
+    "customerPhone": "775054800",
+    "customer": "عبدالملك محمد احمد الجهراني",
+    "location": "تعز",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "اضافة",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 11:29 AM",
+    "approvalDate": "10/12/2026 11:29 AM",
+    "id": "mxhaqnubc4ppg",
+    "createdAt": "10/12/2026 11:29 AM"
   }
 ]
