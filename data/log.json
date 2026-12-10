@@ -34713,5 +34713,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "10/12/2026 07:33 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1763",
+    "branch": "الرئيسي",
+    "customerId": "c23",
+    "customerPhone": "776072272",
+    "customer": "عبدالله محمد عمر البيتي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس لمركز الفؤاد",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "09/12/2026 08:01 PM",
+    "approvalDate": "09/12/2026 08:01 PM",
+    "id": "mxgdkqev8ac95",
+    "createdAt": "09/12/2026 08:01 PM",
+    "waSentCount": 0,
+    "transferredAt": "10/12/2026 04:55 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "10/12/2026 07:37 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "10/12/2026 07:37 PM",
+    "archivedBy": "المحل"
   }
 ]
