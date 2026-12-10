@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxht3jgyuttbd",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1762",
+    "description": "العميل: ام كرم عبدالله فهمي بوسبعه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 08:03 PM",
+    "ts": 1796922226258,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxht3dnusjpt9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1765",
+    "description": "العميل: مجدي ابوبكر بن قاسم باعشن",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 08:03 PM",
+    "ts": 1796922218730,
+    "month": "2026-12"
+  },
+  {
     "id": "mxhsexvkcfwpy",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1770",
