@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxhmdumvghqqf",
+    "title": "نقل طلبات",
+    "message": "تم نقل 31 طلب إلى قسم \"التي تم نقلها\"",
+    "type": "info",
+    "time": "10/12/2026 04:55 PM",
+    "ts": 1796910949975,
+    "createdBy": "عمر باحسين",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": null,
+    "orderInvoice": null
+  },
+  {
     "id": "mxh8oplh6ekac",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل احمد علي ابوبكر باشراحيل",
@@ -3499,23 +3513,5 @@
     "category": "delivery",
     "orderId": "mx2wdj1696z68",
     "orderInvoice": "1573"
-  },
-  {
-    "id": "mx3ge0qf70c2s",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل متجر لبسي",
-    "type": "success",
-    "time": "30/11/2026 06:59 PM",
-    "ts": 1796054353719,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mwwbyu3opkm0c",
-    "orderInvoice": "1491"
   }
 ]
