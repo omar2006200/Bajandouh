@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxhuc49iujprq",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1769",
+    "description": "العميل: زينب عبده مبارك علاو",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 08:38 PM",
+    "ts": 1796924306070,
+    "month": "2026-12"
+  },
+  {
     "id": "mxhtgfzyo6qws",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1767",
