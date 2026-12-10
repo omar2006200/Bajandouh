@@ -336,6 +336,26 @@
     "updatedAt": "10/12/2026 10:30 AM",
     "approvalDate": "10/12/2026 10:30 AM",
     "id": "mxh8lu5uii42n",
-    "createdAt": "10/12/2026 10:30 AM"
+    "createdAt": "10/12/2026 10:30 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1777",
+    "branch": "الرئيسي",
+    "customerId": "mxh8v5aainbny",
+    "customerPhone": "780831751",
+    "customer": "نور طارق الموسطي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 10:37 AM",
+    "approvalDate": "10/12/2026 10:37 AM",
+    "id": "mxh8vbzi9lhkm",
+    "createdAt": "10/12/2026 10:37 AM"
   }
 ]
