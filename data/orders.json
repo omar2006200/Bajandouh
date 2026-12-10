@@ -277,5 +277,24 @@
     "approvalDate": "10/12/2026 10:03 AM",
     "id": "mxh7n6k4o0ywv",
     "createdAt": "10/12/2026 10:03 AM"
+  },
+  {
+    "invoice": "1774",
+    "branch": "الرئيسي",
+    "customerId": "c185",
+    "customerPhone": "776754009",
+    "customer": "ام دعاء",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 10:21 AM",
+    "approvalDate": "10/12/2026 10:21 AM",
+    "id": "mxh8a8k9kkrcm",
+    "createdAt": "10/12/2026 10:21 AM"
   }
 ]
