@@ -1,14 +1,14 @@
 [
   {
-    "id": "mxh8oplh91dfs",
-    "action": "receipt-received",
-    "title": "تأكيد استلام: 1632",
-    "description": "العميل: احمد علي ابوبكر باشراحيل",
+    "id": "mxh8lu5v4mz9k",
+    "action": "add-order",
+    "title": "طلب جديد: 1776",
+    "description": "",
     "type": "success",
     "orderId": null,
-    "user": "المحل",
-    "time": "10/12/2026 10:32 AM",
-    "ts": 1796887942037,
+    "user": "اشرف",
+    "time": "10/12/2026 10:30 AM",
+    "ts": 1796887807987,
     "month": "2026-12"
   },
   {
