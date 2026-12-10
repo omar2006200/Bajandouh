@@ -414,5 +414,24 @@
     "approvalDate": "10/12/2026 10:45 AM",
     "id": "mxh95kpir8kf3",
     "createdAt": "10/12/2026 10:45 AM"
+  },
+  {
+    "invoice": "1781",
+    "branch": "الرئيسي",
+    "customerId": "mwtjil4i8khg0",
+    "customerPhone": "771422899",
+    "customer": "اماني عمر  مبارك بن عويد",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 10:46 AM",
+    "approvalDate": "10/12/2026 10:46 AM",
+    "id": "mxh96nkgab48d",
+    "createdAt": "10/12/2026 10:46 AM"
   }
 ]
