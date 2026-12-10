@@ -26,15 +26,15 @@
     "customerPhone": "775054800",
     "customer": "عبدالملك محمد احمد الجهراني",
     "location": "تعز",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "موصل",
     "driver": "عبدالرحمن باجندوح",
     "driverPhone": "733853185",
     "notes": "كرتون",
     "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "08/12/2026 08:09 PM",
-    "approvalDate": "",
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "10/12/2026 04:55 PM",
+    "approvalDate": "10/12/2026 04:55 PM",
     "id": "mxeyevkh77k7v",
     "createdAt": "08/12/2026 08:09 PM",
     "waSentCount": 0
@@ -356,7 +356,8 @@
     "updatedAt": "10/12/2026 10:37 AM",
     "approvalDate": "10/12/2026 10:37 AM",
     "id": "mxh8vbzi9lhkm",
-    "createdAt": "10/12/2026 10:37 AM"
+    "createdAt": "10/12/2026 10:37 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1778",
@@ -375,7 +376,8 @@
     "updatedAt": "10/12/2026 10:43 AM",
     "approvalDate": "10/12/2026 10:43 AM",
     "id": "mxh92okgffeyr",
-    "createdAt": "10/12/2026 10:43 AM"
+    "createdAt": "10/12/2026 10:43 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1779",
@@ -394,7 +396,8 @@
     "updatedAt": "10/12/2026 10:44 AM",
     "approvalDate": "10/12/2026 10:44 AM",
     "id": "mxh94dyu5tax0",
-    "createdAt": "10/12/2026 10:44 AM"
+    "createdAt": "10/12/2026 10:44 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1780",
@@ -413,7 +416,8 @@
     "updatedAt": "10/12/2026 10:45 AM",
     "approvalDate": "10/12/2026 10:45 AM",
     "id": "mxh95kpir8kf3",
-    "createdAt": "10/12/2026 10:45 AM"
+    "createdAt": "10/12/2026 10:45 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1781",
@@ -432,7 +436,8 @@
     "updatedAt": "10/12/2026 10:46 AM",
     "approvalDate": "10/12/2026 10:46 AM",
     "id": "mxh96nkgab48d",
-    "createdAt": "10/12/2026 10:46 AM"
+    "createdAt": "10/12/2026 10:46 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1782",
@@ -451,7 +456,8 @@
     "updatedAt": "10/12/2026 10:47 AM",
     "approvalDate": "10/12/2026 10:47 AM",
     "id": "mxh97p5c6mqk0",
-    "createdAt": "10/12/2026 10:47 AM"
+    "createdAt": "10/12/2026 10:47 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1783",
@@ -470,7 +476,8 @@
     "updatedAt": "10/12/2026 10:48 AM",
     "approvalDate": "10/12/2026 10:48 AM",
     "id": "mxh99tqaji0e1",
-    "createdAt": "10/12/2026 10:48 AM"
+    "createdAt": "10/12/2026 10:48 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1784",
@@ -489,7 +496,8 @@
     "updatedAt": "10/12/2026 10:56 AM",
     "approvalDate": "10/12/2026 10:56 AM",
     "id": "mxh9jcsawmd5p",
-    "createdAt": "10/12/2026 10:56 AM"
+    "createdAt": "10/12/2026 10:56 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1785",
@@ -508,7 +516,8 @@
     "updatedAt": "10/12/2026 10:56 AM",
     "approvalDate": "10/12/2026 10:56 AM",
     "id": "mxh9k15e2nkm9",
-    "createdAt": "10/12/2026 10:56 AM"
+    "createdAt": "10/12/2026 10:56 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1786",
@@ -527,7 +536,8 @@
     "updatedAt": "10/12/2026 11:20 AM",
     "approvalDate": "10/12/2026 11:20 AM",
     "id": "mxhaf22dcw9of",
-    "createdAt": "10/12/2026 11:20 AM"
+    "createdAt": "10/12/2026 11:20 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1787",
@@ -546,7 +556,8 @@
     "updatedAt": "10/12/2026 11:27 AM",
     "approvalDate": "10/12/2026 11:27 AM",
     "id": "mxhao6qpt7ocx",
-    "createdAt": "10/12/2026 11:27 AM"
+    "createdAt": "10/12/2026 11:27 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1788",
@@ -565,7 +576,8 @@
     "updatedAt": "10/12/2026 11:29 AM",
     "approvalDate": "10/12/2026 11:29 AM",
     "id": "mxhaqnubc4ppg",
-    "createdAt": "10/12/2026 11:29 AM"
+    "createdAt": "10/12/2026 11:29 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1789",
@@ -584,7 +596,8 @@
     "updatedAt": "10/12/2026 11:38 AM",
     "approvalDate": "10/12/2026 11:38 AM",
     "id": "mxhb1n4l8ml9d",
-    "createdAt": "10/12/2026 11:38 AM"
+    "createdAt": "10/12/2026 11:38 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1790",
@@ -603,7 +616,8 @@
     "updatedAt": "10/12/2026 11:40 AM",
     "approvalDate": "10/12/2026 11:40 AM",
     "id": "mxhb45y3hy1ob",
-    "createdAt": "10/12/2026 11:40 AM"
+    "createdAt": "10/12/2026 11:40 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1791",
@@ -622,6 +636,7 @@
     "updatedAt": "10/12/2026 12:08 PM",
     "approvalDate": "10/12/2026 12:08 PM",
     "id": "mxhc4ifyx6y4k",
-    "createdAt": "10/12/2026 12:08 PM"
+    "createdAt": "10/12/2026 12:08 PM",
+    "waSentCount": 0
   }
 ]
