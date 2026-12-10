@@ -509,5 +509,24 @@
     "approvalDate": "10/12/2026 10:56 AM",
     "id": "mxh9k15e2nkm9",
     "createdAt": "10/12/2026 10:56 AM"
+  },
+  {
+    "invoice": "1786",
+    "branch": "الرئيسي",
+    "customerId": "mvchh9nuxmsw0",
+    "customerPhone": "779378187",
+    "customer": "مريم العمودي",
+    "location": "المهره",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون + ملمين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 11:20 AM",
+    "approvalDate": "10/12/2026 11:20 AM",
+    "id": "mxhaf22dcw9of",
+    "createdAt": "10/12/2026 11:20 AM"
   }
 ]
