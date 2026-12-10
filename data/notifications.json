@@ -1,19 +1,5 @@
 [
   {
-    "id": "mxhsexvky5huq",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل حمد عوض باشماخ",
-    "type": "success",
-    "time": "10/12/2026 07:44 PM",
-    "ts": 1796921078528,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [],
-    "category": "delivery",
-    "orderId": "mxgdzcdes2bq7",
-    "orderInvoice": "1770"
-  },
-  {
     "id": "mxhseuyor110y",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل حمد عوض باشماخ",
@@ -22,7 +8,9 @@
     "ts": 1796921074752,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxa5pqhptgkyw",
     "orderInvoice": "1666"
@@ -36,7 +24,9 @@
     "ts": 1796920837313,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxhao6qpt7ocx",
     "orderInvoice": "1787"
@@ -50,7 +40,9 @@
     "ts": 1796920815808,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxhs8xt4rzud5",
     "orderInvoice": "1797"
@@ -64,7 +56,9 @@
     "ts": 1796920809730,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -78,7 +72,9 @@
     "ts": 1796920657147,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxgdkqev8ac95",
     "orderInvoice": "1763"
@@ -92,7 +88,9 @@
     "ts": 1796920381373,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxh92okgffeyr",
     "orderInvoice": "1778"
@@ -106,7 +104,9 @@
     "ts": 1796917084424,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxeyevkh77k7v",
     "orderInvoice": "1745"
@@ -120,7 +120,9 @@
     "ts": 1796916954377,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxhaqnubc4ppg",
     "orderInvoice": "1788"
@@ -134,7 +136,9 @@
     "ts": 1796916941161,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxhc4ifyx6y4k",
     "orderInvoice": "1791"
@@ -148,7 +152,9 @@
     "ts": 1796916512851,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxewrwkyuycq0",
     "orderInvoice": "1740"
@@ -162,7 +168,9 @@
     "ts": 1796915272732,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxh9jcsawmd5p",
     "orderInvoice": "1784"
@@ -3453,5 +3461,23 @@
     "category": "delivery",
     "orderId": "mx0nv6ilqzzjb",
     "orderInvoice": "1543"
+  },
+  {
+    "id": "mx4tcovq059yu",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل محمد يحيى علي الكلدي",
+    "type": "success",
+    "time": "01/12/2026 05:49 PM",
+    "ts": 1796136592886,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [
+      "عمر باحسين",
+      "اشرف",
+      "1"
+    ],
+    "category": "delivery",
+    "orderId": "mx4gck6smlzvp",
+    "orderInvoice": "1605"
   }
 ]
