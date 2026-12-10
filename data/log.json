@@ -34956,5 +34956,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "10/12/2026 08:38 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1764",
+    "branch": "الرئيسي",
+    "customerId": "mv5c6bun59pld",
+    "customerPhone": "734205481",
+    "customer": "متجر فيوكه",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "09/12/2026 08:02 PM",
+    "approvalDate": "09/12/2026 08:02 PM",
+    "id": "mxgdma91kr5tv",
+    "createdAt": "09/12/2026 08:02 PM",
+    "waSentCount": 0,
+    "transferredAt": "10/12/2026 04:55 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "10/12/2026 08:52 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "10/12/2026 08:52 PM",
+    "archivedBy": "المحل"
   }
 ]
