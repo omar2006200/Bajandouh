@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxhq1c089di6a",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1745",
+    "description": "العميل: عبدالملك محمد احمد الجهراني",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 06:38 PM",
+    "ts": 1796917084424,
+    "month": "2026-12"
+  },
+  {
     "id": "mxhpyjntetzah",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1788",
