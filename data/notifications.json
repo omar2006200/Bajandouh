@@ -3453,23 +3453,5 @@
     "category": "delivery",
     "orderId": "mx0nv6ilqzzjb",
     "orderInvoice": "1543"
-  },
-  {
-    "id": "mx4tcovq059yu",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل محمد يحيى علي الكلدي",
-    "type": "success",
-    "time": "01/12/2026 05:49 PM",
-    "ts": 1796136592886,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mx4gck6smlzvp",
-    "orderInvoice": "1605"
   }
 ]
