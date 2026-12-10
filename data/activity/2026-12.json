@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxh99jv9sshbm",
+    "action": "add-customer",
+    "title": "إضافة: ام لين الوريش",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "10/12/2026 10:48 AM",
+    "ts": 1796888914389,
+    "month": "2026-12"
+  },
+  {
     "id": "mxh97p5c577pt",
     "action": "add-order",
     "title": "طلب جديد: 1782",
