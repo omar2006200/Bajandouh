@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxhw6gn836ol9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1737",
+    "description": "العميل: صالح عوض بابقي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 09:30 PM",
+    "ts": 1796927401412,
+    "month": "2026-12"
+  },
+  {
     "id": "mxhuubrk10uh4",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1764",
