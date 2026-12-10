@@ -276,7 +276,8 @@
     "updatedAt": "10/12/2026 10:03 AM",
     "approvalDate": "10/12/2026 10:03 AM",
     "id": "mxh7n6k4o0ywv",
-    "createdAt": "10/12/2026 10:03 AM"
+    "createdAt": "10/12/2026 10:03 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1774",
@@ -295,7 +296,8 @@
     "updatedAt": "10/12/2026 10:21 AM",
     "approvalDate": "10/12/2026 10:21 AM",
     "id": "mxh8a8k9kkrcm",
-    "createdAt": "10/12/2026 10:21 AM"
+    "createdAt": "10/12/2026 10:21 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1775",
@@ -314,6 +316,26 @@
     "updatedAt": "10/12/2026 10:24 AM",
     "approvalDate": "10/12/2026 10:24 AM",
     "id": "mxh8ektfvnuki",
-    "createdAt": "10/12/2026 10:24 AM"
+    "createdAt": "10/12/2026 10:24 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1776",
+    "branch": "الرئيسي",
+    "customerId": "mwkc597ero5gq",
+    "customerPhone": "700018788",
+    "customer": "ام انوسا مراد بامخرمة",
+    "location": "غيل باوزير",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس + فاتورة ملمين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 10:30 AM",
+    "approvalDate": "10/12/2026 10:30 AM",
+    "id": "mxh8lu5uii42n",
+    "createdAt": "10/12/2026 10:30 AM"
   }
 ]
