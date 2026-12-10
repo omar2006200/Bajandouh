@@ -34902,5 +34902,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "10/12/2026 08:03 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1767",
+    "branch": "الرئيسي",
+    "customerId": "c68",
+    "customerPhone": "7816",
+    "customer": "متجر هوم صفاء فؤاد سلمان باعيقه",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "09/12/2026 08:06 PM",
+    "approvalDate": "09/12/2026 08:06 PM",
+    "id": "mxgdrmp91hthz",
+    "createdAt": "09/12/2026 08:06 PM",
+    "waSentCount": 0,
+    "transferredAt": "10/12/2026 04:55 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "10/12/2026 08:13 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "10/12/2026 08:13 PM",
+    "archivedBy": "المحل"
   }
 ]
