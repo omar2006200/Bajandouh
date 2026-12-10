@@ -60,7 +60,7 @@
     "waSentCount": 0
   },
   {
-    "invoice": "1794",
+    "invoice": "1798",
     "branch": "الرئيسي",
     "customerId": "mv23al36b419s",
     "customerPhone": "772312480",
@@ -73,7 +73,7 @@
     "notes": "كيس",
     "customData": {},
     "lastEditBy": "عمر باحسين",
-    "updatedAt": "10/12/2026 07:37 PM",
+    "updatedAt": "10/12/2026 07:41 PM",
     "approvalDate": "10/12/2026 07:37 PM",
     "id": "mxhs5e6fyk9x8",
     "createdAt": "10/12/2026 07:37 PM",
@@ -136,6 +136,7 @@
     "updatedAt": "10/12/2026 07:40 PM",
     "approvalDate": "10/12/2026 07:40 PM",
     "id": "mxhs90bmp9x6b",
-    "createdAt": "10/12/2026 07:40 PM"
+    "createdAt": "10/12/2026 07:40 PM",
+    "waSentCount": 0
   }
 ]
