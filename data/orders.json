@@ -566,5 +566,24 @@
     "approvalDate": "10/12/2026 11:29 AM",
     "id": "mxhaqnubc4ppg",
     "createdAt": "10/12/2026 11:29 AM"
+  },
+  {
+    "invoice": "1789",
+    "branch": "الرئيسي",
+    "customerId": "mv2jhjggdl8jz",
+    "customerPhone": "781294826",
+    "customer": "ام عيوش العكبري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 11:38 AM",
+    "approvalDate": "10/12/2026 11:38 AM",
+    "id": "mxhb1n4l8ml9d",
+    "createdAt": "10/12/2026 11:38 AM"
   }
 ]
