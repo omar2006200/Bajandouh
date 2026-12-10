@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxh92okg3pf3t",
+    "action": "add-order",
+    "title": "طلب جديد: 1778",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "10/12/2026 10:43 AM",
+    "ts": 1796888593888,
+    "month": "2026-12"
+  },
+  {
     "id": "mxh925cguoze2",
     "action": "add-customer",
     "title": "إضافة: عبدالله سالم عمر الجعيدي",
