@@ -76,25 +76,26 @@
     "updatedAt": "10/12/2026 07:37 PM",
     "approvalDate": "10/12/2026 07:37 PM",
     "id": "mxhs5e6fyk9x8",
-    "createdAt": "10/12/2026 07:37 PM"
+    "createdAt": "10/12/2026 07:37 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1795",
     "branch": "الرئيسي",
-    "customerId": "c122",
-    "customerPhone": "776985750",
-    "customer": "رامي سعيد عمر بادبيان",
-    "location": "المكلا",
+    "customerId": "mwvw2c4ltf13m",
+    "customerPhone": "778436800",
+    "customer": "ام مبارك محمد  مقيطوف",
+    "location": "الشحر",
     "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "كيس بيستلمه بيده",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
     "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "10/12/2026 07:37 PM",
-    "approvalDate": "10/12/2026 07:37 PM",
-    "id": "mxhs6cil3ilox",
-    "createdAt": "10/12/2026 07:37 PM"
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 07:38 PM",
+    "approvalDate": "10/12/2026 07:38 PM",
+    "id": "mxhs6q9pqlpfg",
+    "createdAt": "10/12/2026 07:38 PM"
   }
 ]
