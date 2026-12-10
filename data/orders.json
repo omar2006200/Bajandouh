@@ -585,5 +585,24 @@
     "approvalDate": "10/12/2026 11:38 AM",
     "id": "mxhb1n4l8ml9d",
     "createdAt": "10/12/2026 11:38 AM"
+  },
+  {
+    "invoice": "1790",
+    "branch": "الرئيسي",
+    "customerId": "c15",
+    "customerPhone": "774969034",
+    "customer": "حمدي بن ناصر مروى فرج مرعي بن طالب",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 11:40 AM",
+    "approvalDate": "10/12/2026 11:40 AM",
+    "id": "mxhb45y3hy1ob",
+    "createdAt": "10/12/2026 11:40 AM"
   }
 ]
