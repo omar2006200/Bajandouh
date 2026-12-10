@@ -296,5 +296,24 @@
     "approvalDate": "10/12/2026 10:21 AM",
     "id": "mxh8a8k9kkrcm",
     "createdAt": "10/12/2026 10:21 AM"
+  },
+  {
+    "invoice": "1775",
+    "branch": "الرئيسي",
+    "customerId": "c185",
+    "customerPhone": "776754009",
+    "customer": "ام دعاء",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "فاتورة ملمين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 10:24 AM",
+    "approvalDate": "10/12/2026 10:24 AM",
+    "id": "mxh8ektfvnuki",
+    "createdAt": "10/12/2026 10:24 AM"
   }
 ]
