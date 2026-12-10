@@ -77,5 +77,24 @@
     "approvalDate": "10/12/2026 07:37 PM",
     "id": "mxhs5e6fyk9x8",
     "createdAt": "10/12/2026 07:37 PM"
+  },
+  {
+    "invoice": "1795",
+    "branch": "الرئيسي",
+    "customerId": "c122",
+    "customerPhone": "776985750",
+    "customer": "رامي سعيد عمر بادبيان",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس بيستلمه بيده",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "10/12/2026 07:37 PM",
+    "approvalDate": "10/12/2026 07:37 PM",
+    "id": "mxhs6cil3ilox",
+    "createdAt": "10/12/2026 07:37 PM"
   }
 ]
