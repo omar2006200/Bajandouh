@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxhtgfzyo6qws",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1767",
+    "description": "العميل: متجر هوم صفاء فؤاد سلمان باعيقه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 08:13 PM",
+    "ts": 1796922828286,
+    "month": "2026-12"
+  },
+  {
     "id": "mxht3jgyuttbd",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1762",
