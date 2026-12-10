@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxhx7ewssac28",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1719",
+    "description": "العميل: ام خالد الجابري - سعيد شكري سعيد الجابري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 09:58 PM",
+    "ts": 1796929125436,
+    "month": "2026-12"
+  },
+  {
     "id": "mxhx6woifxlfh",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1786",
