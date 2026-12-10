@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxh8v5aayrlju",
+    "action": "add-customer",
+    "title": "إضافة: نور طارق الموسطي",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "10/12/2026 10:37 AM",
+    "ts": 1796888242306,
+    "month": "2026-12"
+  },
+  {
     "id": "mxh8lu5v4mz9k",
     "action": "add-order",
     "title": "طلب جديد: 1776",
