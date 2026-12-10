@@ -357,5 +357,24 @@
     "approvalDate": "10/12/2026 10:37 AM",
     "id": "mxh8vbzi9lhkm",
     "createdAt": "10/12/2026 10:37 AM"
+  },
+  {
+    "invoice": "1778",
+    "branch": "الرئيسي",
+    "customerId": "mxh925cgat81i",
+    "customerPhone": "779941355",
+    "customer": "عبدالله سالم عمر الجعيدي",
+    "location": "المكلا - جول مسحة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس + ميلمين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 10:43 AM",
+    "approvalDate": "10/12/2026 10:43 AM",
+    "id": "mxh92okgffeyr",
+    "createdAt": "10/12/2026 10:43 AM"
   }
 ]
