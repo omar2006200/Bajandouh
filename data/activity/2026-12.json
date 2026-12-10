@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxhpp2z7tp5pb",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1740",
+    "description": "العميل: محمد صالح بامطرف",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "10/12/2026 06:28 PM",
+    "ts": 1796916512851,
+    "month": "2026-12"
+  },
+  {
     "id": "mxhoyi3gwnk5n",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1784",
