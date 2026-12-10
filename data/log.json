@@ -34578,5 +34578,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "10/12/2026 06:07 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1740",
+    "branch": "الرئيسي",
+    "customerId": "mv22u00it0bpc",
+    "customerPhone": "782475272",
+    "customer": "محمد صالح بامطرف",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "سلة ملابس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "08/12/2026 07:23 PM",
+    "approvalDate": "08/12/2026 07:23 PM",
+    "id": "mxewrwkyuycq0",
+    "createdAt": "08/12/2026 07:23 PM",
+    "waSentCount": 0,
+    "transferredAt": "09/12/2026 01:26 PM",
+    "transferredBy": "1",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "10/12/2026 06:28 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "10/12/2026 06:28 PM",
+    "archivedBy": "المحل"
   }
 ]
