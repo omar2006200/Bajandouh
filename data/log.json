@@ -35118,5 +35118,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "12/12/2026 10:37 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1723",
+    "branch": "الرئيسي",
+    "customerId": "mw0fwl5x4qo8r",
+    "customerPhone": "771738045",
+    "customer": "سميحة صالح عوض القروي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "07/12/2026 06:29 PM",
+    "approvalDate": "07/12/2026 06:28 PM",
+    "id": "mxdfd020i1z5w",
+    "createdAt": "07/12/2026 06:28 PM",
+    "waSentCount": 0,
+    "transferredAt": "08/12/2026 11:37 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "12/12/2026 10:46 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "12/12/2026 10:46 AM",
+    "archivedBy": "المحل"
   }
 ]
