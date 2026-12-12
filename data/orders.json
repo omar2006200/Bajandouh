@@ -57,5 +57,24 @@
     "approvalDate": "12/12/2026 07:33 PM",
     "id": "mxkmvqlykpe57",
     "createdAt": "12/12/2026 07:33 PM"
+  },
+  {
+    "invoice": "1818",
+    "branch": "الرئيسي",
+    "customerId": "mw2bnws4b7bng",
+    "customerPhone": "783048188",
+    "customer": "امجاد صالح عبظه قناب - ام نور",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "12/12/2026 07:37 PM",
+    "approvalDate": "12/12/2026 07:37 PM",
+    "id": "mxkn1mjd2r7tk",
+    "createdAt": "12/12/2026 07:37 PM"
   }
 ]
