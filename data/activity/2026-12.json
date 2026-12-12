@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxk5449a2q63a",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1790",
+    "description": "العميل: حمدي بن ناصر مروى فرج مرعي بن طالب",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:15 AM",
+    "ts": 1797063340942,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk538g93jdgs",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1627",
