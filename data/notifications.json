@@ -371,7 +371,8 @@
     "deletedBy": [],
     "readBy": [
       "عمر باحسين",
-      "1"
+      "1",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": "mxhao6qpt7ocx",
@@ -388,7 +389,8 @@
     "deletedBy": [],
     "readBy": [
       "عمر باحسين",
-      "1"
+      "1",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": "mxhs8xt4rzud5",
@@ -405,7 +407,8 @@
     "deletedBy": [],
     "readBy": [
       "عمر باحسين",
-      "1"
+      "1",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": null,
@@ -642,7 +645,8 @@
     "createdBy": "عمر باحسين",
     "deletedBy": [],
     "readBy": [
-      "1"
+      "1",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": null,
@@ -1015,7 +1019,8 @@
     "createdBy": "1",
     "deletedBy": [],
     "readBy": [
-      "عمر باحسين"
+      "عمر باحسين",
+      "المحل"
     ],
     "category": "delivery",
     "orderId": null,
