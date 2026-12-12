@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxk7qmmsc0qa4",
+    "action": "add-customer",
+    "title": "إضافة: محمد احمد العوبثاني",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "12/12/2026 12:29 PM",
+    "ts": 1797067750420,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk7ov7ktgmj3",
     "action": "add-order",
     "title": "طلب جديد: 1807",
