@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxk52oaekk96n",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1625",
+    "description": "العميل: منى عمر سالم المقدي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:14 AM",
+    "ts": 1797063273590,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk42kmazwc80",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1723",
