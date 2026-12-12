@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxk5ev7po76ip",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1755",
+    "description": "العميل: مرعي عمر ناصر بن سميدع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:24 AM",
+    "ts": 1797063842437,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk5e2klbrxqh",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1729",
