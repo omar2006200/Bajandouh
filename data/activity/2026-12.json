@@ -1,5 +1,41 @@
 [
   {
+    "id": "mxkh5im31mcvn",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1807",
+    "description": "العميل: ايمن عبدالله باخلة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 04:52 PM",
+    "ts": 1797083561595,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxkh5bpk2zznu",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1804",
+    "description": "العميل: احمد انيس منى سالم فرج مرعي بن طالب",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 04:52 PM",
+    "ts": 1797083552648,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxkh57980rkl0",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1803",
+    "description": "العميل: وائل هجام ابوبكر السباعي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 04:52 PM",
+    "ts": 1797083546876,
+    "month": "2026-12"
+  },
+  {
     "id": "mxkgtbg5wjeaw",
     "action": "move-transferred",
     "title": "نقل 22 طلب",
