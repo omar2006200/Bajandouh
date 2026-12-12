@@ -35739,5 +35739,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "12/12/2026 07:17 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1802",
+    "branch": "الرئيسي",
+    "customerId": "c139",
+    "customerPhone": "",
+    "customer": "متجر اوليفيا سعيد احمد سعيد البعوض بن",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "12/12/2026 12:05 PM",
+    "approvalDate": "12/12/2026 12:05 PM",
+    "id": "mxk6wdtf0uuzq",
+    "createdAt": "12/12/2026 12:05 PM",
+    "waSentCount": 0,
+    "transferredAt": "12/12/2026 04:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "12/12/2026 08:45 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "12/12/2026 08:45 PM",
+    "archivedBy": "المحل"
   }
 ]
