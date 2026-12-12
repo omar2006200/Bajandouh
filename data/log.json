@@ -35415,5 +35415,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "12/12/2026 11:23 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1755",
+    "branch": "الرئيسي",
+    "customerId": "mv6eyvucxmpi1",
+    "customerPhone": "783199794",
+    "customer": "مرعي عمر ناصر بن سميدع",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "رداد ابواب فوق حق ام ورده بن سميدع",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "09/12/2026 10:29 AM",
+    "approvalDate": "09/12/2026 10:29 AM",
+    "id": "mxft4rpr9aaqo",
+    "createdAt": "09/12/2026 10:29 AM",
+    "waSentCount": 0,
+    "transferredAt": "09/12/2026 01:26 PM",
+    "transferredBy": "1",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "12/12/2026 11:24 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "12/12/2026 11:24 AM",
+    "archivedBy": "المحل"
   }
 ]
