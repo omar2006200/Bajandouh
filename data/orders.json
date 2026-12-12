@@ -299,7 +299,7 @@
     "customerPhone": "775241516",
     "customer": "محمد احمد العوبثاني",
     "location": "شحير",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "موصل",
     "driver": "مهدي برعود",
     "driverPhone": "772778249",
@@ -307,7 +307,7 @@
     "customData": {},
     "lastEditBy": "اشرف",
     "updatedAt": "12/12/2026 12:29 PM",
-    "approvalDate": "",
+    "approvalDate": "12/12/2026 12:29 PM",
     "id": "mxk7quthm34wk",
     "createdAt": "12/12/2026 12:29 PM"
   }
