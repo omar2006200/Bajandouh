@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxk56fv2x2djr",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1701",
+    "description": "العميل: ام سجى باحبارة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:17 AM",
+    "ts": 1797063449294,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk55zza7b93l",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1692",
