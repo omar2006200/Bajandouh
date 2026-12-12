@@ -8,7 +8,9 @@
     "ts": 1797083825747,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxk805na3chsi",
     "orderInvoice": "1812"
@@ -22,7 +24,9 @@
     "ts": 1797083817611,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxk7kg0elm1uj",
     "orderInvoice": "1805"
@@ -36,7 +40,9 @@
     "ts": 1797083561595,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxk7ov7kq7mkd",
     "orderInvoice": "1807"
@@ -50,7 +56,9 @@
     "ts": 1797083552648,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxk6z8w7pg50o",
     "orderInvoice": "1804"
@@ -64,7 +72,9 @@
     "ts": 1797083546876,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxk6y7v8o59r4",
     "orderInvoice": "1803"
