@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxk6vaxjtafwk",
+    "action": "add-customer",
+    "title": "إضافة: اسرار علي مبارك جوبح",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "12/12/2026 12:04 PM",
+    "ts": 1797066288919,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxk6saqkmjyvj",
+    "action": "login",
+    "title": "تسجيل دخول: اشرف",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "12/12/2026 12:02 PM",
+    "ts": 1797066148700,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk5ev7po76ip",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1755",
