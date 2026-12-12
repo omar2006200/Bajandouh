@@ -35280,5 +35280,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "12/12/2026 11:16 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1692",
+    "branch": "الرئيسي",
+    "customerId": "c28",
+    "customerPhone": "",
+    "customer": "جمال خالد عوض باحشوان متجر الورد",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "06/12/2026 11:41 AM",
+    "approvalDate": "06/12/2026 11:41 AM",
+    "id": "mxbldtlv11xij",
+    "createdAt": "06/12/2026 11:41 AM",
+    "transferredAt": "06/12/2026 11:53 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "12/12/2026 11:17 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "12/12/2026 11:17 AM",
+    "archivedBy": "المحل"
   }
 ]
