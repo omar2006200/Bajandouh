@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxk42kmazwc80",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1723",
+    "description": "العميل: سميحة صالح عوض القروي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 10:46 AM",
+    "ts": 1797061589218,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk3qvpota9qm",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1775",
