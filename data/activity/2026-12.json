@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxkmb8i68nh14",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1810",
+    "description": "العميل: ام عبد الرحمن باقندوان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 07:17 PM",
+    "ts": 1797092226510,
+    "month": "2026-12"
+  },
+  {
     "id": "mxkm6sxjulqp7",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1806",
