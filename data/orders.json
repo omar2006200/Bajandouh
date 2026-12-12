@@ -36,6 +36,26 @@
     "updatedAt": "12/12/2026 07:06 PM",
     "approvalDate": "12/12/2026 07:06 PM",
     "id": "mxklxqiydrb8y",
-    "createdAt": "12/12/2026 07:06 PM"
+    "createdAt": "12/12/2026 07:06 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1817",
+    "branch": "الرئيسي",
+    "customerId": "c157",
+    "customerPhone": "774079226",
+    "customer": "ام محمد الكثيري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "12/12/2026 07:33 PM",
+    "approvalDate": "12/12/2026 07:33 PM",
+    "id": "mxkmvqlykpe57",
+    "createdAt": "12/12/2026 07:33 PM"
   }
 ]
