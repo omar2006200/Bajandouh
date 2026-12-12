@@ -367,5 +367,24 @@
     "approvalDate": "12/12/2026 12:35 PM",
     "id": "mxk7z77n1gcmd",
     "createdAt": "12/12/2026 12:35 PM"
+  },
+  {
+    "invoice": "1812",
+    "branch": "الرئيسي",
+    "customerId": "mv41bqqp9y69l",
+    "customerPhone": "775465377",
+    "customer": "ام رهف",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "12/12/2026 12:36 PM",
+    "approvalDate": "12/12/2026 12:36 PM",
+    "id": "mxk805na3chsi",
+    "createdAt": "12/12/2026 12:36 PM"
   }
 ]
