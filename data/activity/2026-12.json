@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxkm6sxjulqp7",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1806",
+    "description": "العميل: اقل سعر ميمونة عمر عبدالله البيتي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 07:13 PM",
+    "ts": 1797092019702,
+    "month": "2026-12"
+  },
+  {
     "id": "mxklxqiyaxyuw",
     "action": "add-order",
     "title": "طلب جديد: 1816",
