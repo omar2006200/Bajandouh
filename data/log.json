@@ -35361,5 +35361,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "12/12/2026 11:17 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1728",
+    "branch": "الرئيسي",
+    "customerId": "mxdgpe4ce3tf6",
+    "customerPhone": "773821953",
+    "customer": "فهد يوسف سعد الحداد",
+    "location": "شبوه",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب باحاج",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "07/12/2026 07:06 PM",
+    "approvalDate": "07/12/2026 07:06 PM",
+    "id": "mxdgpv4vi7zti",
+    "createdAt": "07/12/2026 07:06 PM",
+    "waSentCount": 0,
+    "transferredAt": "08/12/2026 11:37 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "12/12/2026 11:23 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "12/12/2026 11:23 AM",
+    "archivedBy": "المحل"
   }
 ]
