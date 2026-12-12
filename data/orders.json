@@ -18,5 +18,24 @@
     "id": "mxedk9zh0ltv6",
     "createdAt": "08/12/2026 10:25 AM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "1816",
+    "branch": "الرئيسي",
+    "customerId": "c177",
+    "customerPhone": "774652905",
+    "customer": "ام عبدالله بن دهري",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "12/12/2026 07:06 PM",
+    "approvalDate": "12/12/2026 07:06 PM",
+    "id": "mxklxqiydrb8y",
+    "createdAt": "12/12/2026 07:06 PM"
   }
 ]
