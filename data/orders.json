@@ -171,5 +171,24 @@
     "approvalDate": "12/12/2026 07:47 PM",
     "id": "mxkndrggd7ahv",
     "createdAt": "12/12/2026 07:47 PM"
+  },
+  {
+    "invoice": "1824",
+    "branch": "الرئيسي",
+    "customerId": "mvt87rr3fn8l8",
+    "customerPhone": "773734521",
+    "customer": "فائزة علي سالم الشبيبي",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالله باوزير",
+    "driverPhone": "771317281",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "12/12/2026 07:49 PM",
+    "approvalDate": "12/12/2026 07:49 PM",
+    "id": "mxknh3ny1cp2l",
+    "createdAt": "12/12/2026 07:49 PM"
   }
 ]
