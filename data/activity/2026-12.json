@@ -1,5 +1,41 @@
 [
   {
+    "id": "mxk55zza7b93l",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1692",
+    "description": "العميل: جمال خالد عوض باحشوان متجر الورد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:17 AM",
+    "ts": 1797063428710,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxk55cm6o25eo",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1653",
+    "description": "العميل: ام مروان حميد انور عمر عبدالله بن فرج",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:16 AM",
+    "ts": 1797063398430,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxk54szqlhj5h",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1644",
+    "description": "العميل: ام احمد علي بن ماضي حلة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:16 AM",
+    "ts": 1797063372998,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk5449a2q63a",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1790",
