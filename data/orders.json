@@ -95,5 +95,24 @@
     "approvalDate": "12/12/2026 07:38 PM",
     "id": "mxkn2yiqpkz1f",
     "createdAt": "12/12/2026 07:38 PM"
+  },
+  {
+    "invoice": "1820",
+    "branch": "الرئيسي",
+    "customerId": "mvibyjgne1eit",
+    "customerPhone": "739061460",
+    "customer": "اشواق عبدالله - منال عبدالله عبود باجويبر",
+    "location": "فوه",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "12/12/2026 07:41 PM",
+    "approvalDate": "12/12/2026 07:41 PM",
+    "id": "mxkn72arevpl6",
+    "createdAt": "12/12/2026 07:41 PM"
   }
 ]
