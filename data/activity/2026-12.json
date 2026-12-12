@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxk5doyt1j28w",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1728",
+    "description": "العميل: فهد يوسف سعد الحداد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:23 AM",
+    "ts": 1797063787685,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk5734mdtucl",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1768",
