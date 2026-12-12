@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxkhb6fntw3p7",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1812",
+    "description": "العميل: ام رهف",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 04:57 PM",
+    "ts": 1797083825747,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxkhb05n28kge",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1805",
+    "description": "العميل: محمد عبدالقادر سالم بريكات",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 04:56 PM",
+    "ts": 1797083817611,
+    "month": "2026-12"
+  },
+  {
     "id": "mxkh5im31mcvn",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1807",
