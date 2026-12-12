@@ -35523,5 +35523,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "12/12/2026 04:52 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1805",
+    "branch": "الرئيسي",
+    "customerId": "mw619cyke97ts",
+    "customerPhone": "770303789",
+    "customer": "محمد عبدالقادر سالم بريكات",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "سلة صحون + كيس صغير",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "12/12/2026 12:24 PM",
+    "approvalDate": "12/12/2026 12:24 PM",
+    "id": "mxk7kg0elm1uj",
+    "createdAt": "12/12/2026 12:24 PM",
+    "waSentCount": 0,
+    "transferredAt": "12/12/2026 04:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "12/12/2026 04:56 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "12/12/2026 04:56 PM",
+    "archivedBy": "المحل"
   }
 ]
