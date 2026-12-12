@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxkmb8i6q8sor",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام عبد الرحمن باقندوان",
+    "type": "success",
+    "time": "12/12/2026 07:17 PM",
+    "ts": 1797092226510,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxk7y1t89qyvu",
+    "orderInvoice": "1810"
+  },
+  {
     "id": "mxkm6sxjvenxg",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل اقل سعر ميمونة عمر عبدالله البيتي",
@@ -3422,23 +3436,5 @@
     "category": "delivery",
     "orderId": "mx4g3v4adtcqq",
     "orderInvoice": "1600"
-  },
-  {
-    "id": "mx6adcjqe1erw",
-    "title": "نقل طلبات",
-    "message": "تم نقل 1 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "02/12/2026 06:34 PM",
-    "ts": 1796225643206,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "المحل",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
