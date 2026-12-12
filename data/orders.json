@@ -156,6 +156,26 @@
     "updatedAt": "10/12/2026 08:39 PM",
     "approvalDate": "10/12/2026 08:39 PM",
     "id": "mxhudjte03950",
-    "createdAt": "10/12/2026 08:39 PM"
+    "createdAt": "10/12/2026 08:39 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1801",
+    "branch": "الرئيسي",
+    "customerId": "mxk6vaxjomvc5",
+    "customerPhone": "776829378",
+    "customer": "اسرار علي مبارك جوبح",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "12/12/2026 12:04 PM",
+    "approvalDate": "12/12/2026 12:04 PM",
+    "id": "mxk6vin1byynw",
+    "createdAt": "12/12/2026 12:04 PM"
   }
 ]
