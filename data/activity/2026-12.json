@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxk538g93jdgs",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1627",
+    "description": "العميل: ام قصي الدقيل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "12/12/2026 11:14 AM",
+    "ts": 1797063299721,
+    "month": "2026-12"
+  },
+  {
     "id": "mxk52oaekk96n",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1625",
