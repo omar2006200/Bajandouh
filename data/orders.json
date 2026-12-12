@@ -114,5 +114,24 @@
     "approvalDate": "12/12/2026 07:41 PM",
     "id": "mxkn72arevpl6",
     "createdAt": "12/12/2026 07:41 PM"
+  },
+  {
+    "invoice": "1821",
+    "branch": "الرئيسي",
+    "customerId": "mxkn9efv4lr9c",
+    "customerPhone": "733212149",
+    "customer": "صفيه ابوبكر محسن حمل الليل",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "12/12/2026 07:43 PM",
+    "approvalDate": "12/12/2026 07:43 PM",
+    "id": "mxkn9qhr98t26",
+    "createdAt": "12/12/2026 07:43 PM"
   }
 ]
