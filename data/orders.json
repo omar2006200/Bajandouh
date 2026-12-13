@@ -278,24 +278,5 @@
     "id": "mxljm2kn0tf85",
     "createdAt": "13/12/2026 10:49 AM",
     "waSentCount": 0
-  },
-  {
-    "invoice": "1830",
-    "branch": "الرئيسي",
-    "customerId": "c2",
-    "customerPhone": "739",
-    "customer": "متجر براند محمد علي احمد بن حميد",
-    "location": "",
-    "status": "قيد التجهيز",
-    "receiptMethod": "المحل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "13/12/2026 10:50 AM",
-    "approvalDate": "",
-    "id": "mxljnadyna39b",
-    "createdAt": "13/12/2026 10:50 AM"
   }
 ]
