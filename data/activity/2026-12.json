@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxm5ra801dlu0",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1809",
+    "description": "العميل: احمد علي احمد العولقي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 09:09 PM",
+    "ts": 1797185354112,
+    "month": "2026-12"
+  },
+  {
     "id": "mxm5mwzs568wn",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1792",
