@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxm25qo302i0f",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1818",
+    "description": "العميل: امجاد صالح عبظه قناب - ام نور",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 07:28 PM",
+    "ts": 1797179310147,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxm25mj77pz3j",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1822",
+    "description": "العميل: هناء محمد عبدالله عوض الجمحي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 07:28 PM",
+    "ts": 1797179304787,
+    "month": "2026-12"
+  },
+  {
     "id": "mxm2177mxcc9z",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1795",
