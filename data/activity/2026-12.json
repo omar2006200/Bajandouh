@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxlyug9zkovab",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1823",
+    "description": "العميل: ابراهيم صالح محمد بن عبدالحق",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 05:55 PM",
+    "ts": 1797173744615,
+    "month": "2026-12"
+  },
+  {
     "id": "mxlym1c6t9ho7",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1753",
