@@ -8,7 +8,9 @@
     "ts": 1797171572725,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxlm246e6f4dq",
     "orderInvoice": "1841"
@@ -22,7 +24,9 @@
     "ts": 1797171568938,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxlls22tdm438",
     "orderInvoice": "1840"
@@ -36,7 +40,9 @@
     "ts": 1797170991705,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxh96nkgab48d",
     "orderInvoice": "1781"
@@ -50,7 +56,9 @@
     "ts": 1797170540401,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -64,7 +72,9 @@
     "ts": 1797170041823,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxanfsnjz8opj",
     "orderInvoice": "1672"
@@ -78,7 +88,9 @@
     "ts": 1797148321689,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxkn2yiqpkz1f",
     "orderInvoice": "1819"
@@ -92,7 +104,9 @@
     "ts": 1797148311997,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxknh3ny1cp2l",
     "orderInvoice": "1824"
@@ -106,7 +120,9 @@
     "ts": 1797148303433,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -120,7 +136,9 @@
     "ts": 1797148377348,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxeyohpz4obn0",
     "orderInvoice": "1749"
@@ -134,7 +152,9 @@
     "ts": 1797145214269,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxh8lu5uii42n",
     "orderInvoice": "1776"
