@@ -314,5 +314,24 @@
     "approvalDate": "13/12/2026 11:34 AM",
     "id": "mxll8clv5l5ii",
     "createdAt": "13/12/2026 11:34 AM"
+  },
+  {
+    "invoice": "1835",
+    "branch": "الرئيسي",
+    "customerId": "mxllctdh8wi79",
+    "customerPhone": "783410316",
+    "customer": "ام محمد خالد عوشان",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 11:38 AM",
+    "approvalDate": "13/12/2026 11:38 AM",
+    "id": "mxlld011dz4ww",
+    "createdAt": "13/12/2026 11:38 AM"
   }
 ]
