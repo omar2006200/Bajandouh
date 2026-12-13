@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxlx7g497n3vw",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1781",
+    "description": "العميل: اماني عمر  مبارك بن عويد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 05:09 PM",
+    "ts": 1797170991705,
+    "month": "2026-12"
+  },
+  {
     "id": "mxlwxrw0yaewu",
     "action": "move-transferred",
     "title": "نقل 21 طلب",
