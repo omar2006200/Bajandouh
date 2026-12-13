@@ -36063,5 +36063,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "13/12/2026 05:47 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1816",
+    "branch": "الرئيسي",
+    "customerId": "c177",
+    "customerPhone": "774652905",
+    "customer": "ام عبدالله بن دهري",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "12/12/2026 07:06 PM",
+    "approvalDate": "12/12/2026 07:06 PM",
+    "id": "mxklxqiydrb8y",
+    "createdAt": "12/12/2026 07:06 PM",
+    "waSentCount": 0,
+    "transferredAt": "13/12/2026 05:02 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "13/12/2026 05:48 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "13/12/2026 05:48 PM",
+    "archivedBy": "المحل"
   }
 ]
