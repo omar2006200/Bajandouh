@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxlwn36njidhy",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1672",
+    "description": "العميل: محمد احمد الجابري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 04:54 PM",
+    "ts": 1797170041823,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxlwhnsivw9n6",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 04:49 PM",
+    "ts": 1797169788594,
+    "month": "2026-12"
+  },
+  {
     "id": "mxlm8nvjavab6",
     "action": "add-order",
     "title": "طلب جديد: 1842",
