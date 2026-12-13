@@ -238,7 +238,8 @@
     "id": "mxll2rt046ec7",
     "createdAt": "13/12/2026 11:30 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1832",
@@ -259,7 +260,8 @@
     "id": "mxll45d1s1f8a",
     "createdAt": "13/12/2026 11:31 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1833",
@@ -280,7 +282,8 @@
     "id": "mxll746tj1k19",
     "createdAt": "13/12/2026 11:33 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1834",
@@ -301,7 +304,8 @@
     "id": "mxll8clv5l5ii",
     "createdAt": "13/12/2026 11:34 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1836",
@@ -322,7 +326,8 @@
     "id": "mxlle1w9292cy",
     "createdAt": "13/12/2026 11:39 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1837",
@@ -343,7 +348,8 @@
     "id": "mxllf8v0x7hyh",
     "createdAt": "13/12/2026 11:40 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1838",
@@ -364,7 +370,8 @@
     "id": "mxlll76cgwk36",
     "createdAt": "13/12/2026 11:44 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1839",
@@ -385,7 +392,8 @@
     "id": "mxllp8qkn1qhf",
     "createdAt": "13/12/2026 11:47 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1840",
@@ -406,7 +414,8 @@
     "id": "mxlls22tdm438",
     "createdAt": "13/12/2026 11:49 AM",
     "transferredAt": "13/12/2026 12:01 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1841",
@@ -427,6 +436,29 @@
     "id": "mxlm246e6f4dq",
     "createdAt": "13/12/2026 11:57 AM",
     "transferredAt": "13/12/2026 12:01 PM",
+    "transferredBy": "اشرف",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1842",
+    "branch": "الرئيسي",
+    "customerId": "mv9phrangg7el",
+    "customerPhone": "732027277",
+    "customer": "فاطمه سعيد عبيد بامفلح",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 12:02 PM",
+    "approvalDate": "13/12/2026 12:02 PM",
+    "id": "mxlm8nvjcy0ob",
+    "createdAt": "13/12/2026 12:02 PM",
+    "waSentCount": 0,
+    "transferredAt": "13/12/2026 05:02 PM",
     "transferredBy": "اشرف"
   }
 ]
