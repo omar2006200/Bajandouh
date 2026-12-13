@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxlx7g499kv5v",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل اماني عمر  مبارك بن عويد",
+    "type": "success",
+    "time": "13/12/2026 05:09 PM",
+    "ts": 1797170991705,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxh96nkgab48d",
+    "orderInvoice": "1781"
+  },
+  {
     "id": "mxlwxrw0lfiuv",
     "title": "نقل طلبات",
     "message": "تم نقل 21 طلب إلى قسم \"التي تم نقلها\"",
@@ -3415,23 +3429,5 @@
     "category": "delivery",
     "orderId": "mx4x3cc6cr5tr",
     "orderInvoice": "1620"
-  },
-  {
-    "id": "mx75s34gjr26g",
-    "title": "نقل طلبات",
-    "message": "تم نقل 1 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "03/12/2026 09:13 AM",
-    "ts": 1796278398928,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "المحل",
-      "عمر باحسين",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
