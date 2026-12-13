@@ -428,5 +428,24 @@
     "approvalDate": "13/12/2026 11:49 AM",
     "id": "mxlls22tdm438",
     "createdAt": "13/12/2026 11:49 AM"
+  },
+  {
+    "invoice": "1841",
+    "branch": "الرئيسي",
+    "customerId": "mx05haqvqqjf5",
+    "customerPhone": "781739875",
+    "customer": "ام الا نور عوض سعيد بن نويصر",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 11:57 AM",
+    "approvalDate": "13/12/2026 11:57 AM",
+    "id": "mxlm246e6f4dq",
+    "createdAt": "13/12/2026 11:57 AM"
   }
 ]
