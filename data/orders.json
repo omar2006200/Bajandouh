@@ -56,7 +56,8 @@
     "updatedAt": "12/12/2026 07:33 PM",
     "approvalDate": "12/12/2026 07:33 PM",
     "id": "mxkmvqlykpe57",
-    "createdAt": "12/12/2026 07:33 PM"
+    "createdAt": "12/12/2026 07:33 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1818",
@@ -75,7 +76,8 @@
     "updatedAt": "12/12/2026 07:37 PM",
     "approvalDate": "12/12/2026 07:37 PM",
     "id": "mxkn1mjd2r7tk",
-    "createdAt": "12/12/2026 07:37 PM"
+    "createdAt": "12/12/2026 07:37 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1819",
@@ -94,7 +96,8 @@
     "updatedAt": "12/12/2026 07:38 PM",
     "approvalDate": "12/12/2026 07:38 PM",
     "id": "mxkn2yiqpkz1f",
-    "createdAt": "12/12/2026 07:38 PM"
+    "createdAt": "12/12/2026 07:38 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1820",
@@ -113,7 +116,8 @@
     "updatedAt": "12/12/2026 07:41 PM",
     "approvalDate": "12/12/2026 07:41 PM",
     "id": "mxkn72arevpl6",
-    "createdAt": "12/12/2026 07:41 PM"
+    "createdAt": "12/12/2026 07:41 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1821",
@@ -132,7 +136,8 @@
     "updatedAt": "12/12/2026 07:43 PM",
     "approvalDate": "12/12/2026 07:43 PM",
     "id": "mxkn9qhr98t26",
-    "createdAt": "12/12/2026 07:43 PM"
+    "createdAt": "12/12/2026 07:43 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1822",
@@ -151,7 +156,8 @@
     "updatedAt": "12/12/2026 07:45 PM",
     "approvalDate": "12/12/2026 07:45 PM",
     "id": "mxknb97b357pl",
-    "createdAt": "12/12/2026 07:45 PM"
+    "createdAt": "12/12/2026 07:45 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1823",
@@ -170,7 +176,8 @@
     "updatedAt": "12/12/2026 07:47 PM",
     "approvalDate": "12/12/2026 07:47 PM",
     "id": "mxkndrggd7ahv",
-    "createdAt": "12/12/2026 07:47 PM"
+    "createdAt": "12/12/2026 07:47 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1824",
@@ -189,7 +196,8 @@
     "updatedAt": "12/12/2026 07:49 PM",
     "approvalDate": "12/12/2026 07:49 PM",
     "id": "mxknh3ny1cp2l",
-    "createdAt": "12/12/2026 07:49 PM"
+    "createdAt": "12/12/2026 07:49 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1825",
@@ -208,6 +216,26 @@
     "updatedAt": "12/12/2026 07:51 PM",
     "approvalDate": "12/12/2026 07:51 PM",
     "id": "mxknj1vav2sen",
-    "createdAt": "12/12/2026 07:51 PM"
+    "createdAt": "12/12/2026 07:51 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1826",
+    "branch": "الرئيسي",
+    "customerId": "c160",
+    "customerPhone": "777015449",
+    "customer": "ام عمر الملاحي منى سالم سالمين",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 10:38 AM",
+    "approvalDate": "13/12/2026 10:38 AM",
+    "id": "mxlj8n1lqzfpu",
+    "createdAt": "13/12/2026 10:38 AM"
   }
 ]
