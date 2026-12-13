@@ -1,5 +1,33 @@
 [
   {
+    "id": "mxm25qo3owuiz",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل امجاد صالح عبظه قناب - ام نور",
+    "type": "success",
+    "time": "13/12/2026 07:28 PM",
+    "ts": 1797179310147,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxkn1mjd2r7tk",
+    "orderInvoice": "1818"
+  },
+  {
+    "id": "mxm25mj77qqfv",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل هناء محمد عبدالله عوض الجمحي",
+    "type": "success",
+    "time": "13/12/2026 07:28 PM",
+    "ts": 1797179304787,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxknb97b357pl",
+    "orderInvoice": "1822"
+  },
+  {
     "id": "mxm2177m1q1dh",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام مبارك محمد  مقيطوف",
@@ -3383,23 +3411,5 @@
     "category": "delivery",
     "orderId": "mx6dbx3e635xh",
     "orderInvoice": "1639"
-  },
-  {
-    "id": "mx7rb0m1t3hge",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام احمد شهاب مهاء عبدالله محمد بامثقال",
-    "type": "success",
-    "time": "03/12/2026 07:15 PM",
-    "ts": 1796314554073,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mx6cp2n22auxn",
-    "orderInvoice": "1637"
   }
 ]
