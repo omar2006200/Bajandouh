@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxllctdhssnsq",
+    "action": "add-customer",
+    "title": "إضافة: ام محمد خالد عوشان",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "13/12/2026 11:38 AM",
+    "ts": 1797151086773,
+    "month": "2026-12"
+  },
+  {
     "id": "mxll8clvrvxnb",
     "action": "add-order",
     "title": "طلب جديد: 1834",
