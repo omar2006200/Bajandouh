@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxm5zh75llyqp",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل متجر امواج وفاء بافقاس",
+    "type": "success",
+    "time": "13/12/2026 09:15 PM",
+    "ts": 1797185736401,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxll8clv5l5ii",
+    "orderInvoice": "1834"
+  },
+  {
     "id": "mxm5ra80z3ooc",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل احمد علي احمد العولقي",
@@ -3385,23 +3399,5 @@
     "category": "delivery",
     "orderId": "mx6er9hw24p80",
     "orderInvoice": "1641"
-  },
-  {
-    "id": "mxa2oe6klljpe",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام علي باقروان اسماء علي عمر باقروان",
-    "type": "success",
-    "time": "05/12/2026 10:09 AM",
-    "ts": 1796454586316,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "اشرف",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mx3drgs4fmnws",
-    "orderInvoice": "1589"
   }
 ]
