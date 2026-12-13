@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxm2qxlxbhzcm",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1825",
+    "description": "العميل: ام ريان محمد محسن بانبوع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 07:44 PM",
+    "ts": 1797180298917,
+    "month": "2026-12"
+  },
+  {
     "id": "mxm25qo302i0f",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1818",
