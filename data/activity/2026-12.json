@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxlhuy4d0ooab",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1776",
+    "description": "العميل: ام انوسا مراد بامخرمة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 10:00 AM",
+    "ts": 1797145214269,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxlhurcvs8ab9",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 10:00 AM",
+    "ts": 1797145205503,
+    "month": "2026-12"
+  },
+  {
     "id": "mxkqju9jq9s8v",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1808",
