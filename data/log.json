@@ -36414,5 +36414,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "13/12/2026 09:05 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1792",
+    "branch": "الرئيسي",
+    "customerId": "mvgdvxpqzq0wi",
+    "customerPhone": "779335044",
+    "customer": "عثمان عبدالكريم قاسم البجيري",
+    "location": "حورة",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "10/12/2026 07:35 PM",
+    "approvalDate": "10/12/2026 07:35 PM",
+    "id": "mxhs3fcy9lgg0",
+    "createdAt": "10/12/2026 07:35 PM",
+    "waSentCount": 0,
+    "transferredAt": "12/12/2026 04:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "13/12/2026 09:05 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "13/12/2026 09:05 PM",
+    "archivedBy": "المحل"
   }
 ]
