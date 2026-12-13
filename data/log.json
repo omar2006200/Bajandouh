@@ -35820,5 +35820,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "12/12/2026 09:15 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1776",
+    "branch": "الرئيسي",
+    "customerId": "mwkc597ero5gq",
+    "customerPhone": "700018788",
+    "customer": "ام انوسا مراد بامخرمة",
+    "location": "غيل باوزير",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس + فاتورة ملمين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 10:30 AM",
+    "approvalDate": "10/12/2026 10:30 AM",
+    "id": "mxh8lu5uii42n",
+    "createdAt": "10/12/2026 10:30 AM",
+    "waSentCount": 0,
+    "transferredAt": "10/12/2026 04:55 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "13/12/2026 10:00 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "13/12/2026 10:00 AM",
+    "archivedBy": "المحل"
   }
 ]
