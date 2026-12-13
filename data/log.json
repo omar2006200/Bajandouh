@@ -36441,5 +36441,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "13/12/2026 09:05 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1809",
+    "branch": "الرئيسي",
+    "customerId": "c118",
+    "customerPhone": "776805923",
+    "customer": "احمد علي احمد العولقي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب باحاج",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "12/12/2026 12:33 PM",
+    "approvalDate": "12/12/2026 12:33 PM",
+    "id": "mxk7wacr5zerk",
+    "createdAt": "12/12/2026 12:33 PM",
+    "waSentCount": 0,
+    "transferredAt": "12/12/2026 04:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "13/12/2026 09:09 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "13/12/2026 09:09 PM",
+    "archivedBy": "المحل"
   }
 ]
