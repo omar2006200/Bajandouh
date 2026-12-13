@@ -352,5 +352,24 @@
     "approvalDate": "13/12/2026 11:39 AM",
     "id": "mxlle1w9292cy",
     "createdAt": "13/12/2026 11:39 AM"
+  },
+  {
+    "invoice": "1837",
+    "branch": "الرئيسي",
+    "customerId": "mvhpnkhbrajde",
+    "customerPhone": "770360586",
+    "customer": "عمر سالم محمد باوزير",
+    "location": "غيل باوزير",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 11:40 AM",
+    "approvalDate": "13/12/2026 11:40 AM",
+    "id": "mxllf8v0x7hyh",
+    "createdAt": "13/12/2026 11:40 AM"
   }
 ]
