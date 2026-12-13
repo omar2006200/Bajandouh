@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxlyjhtpxtvc1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1821",
+    "description": "العميل: صفيه ابوبكر محسن حمل الليل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 05:47 PM",
+    "ts": 1797173233405,
+    "month": "2026-12"
+  },
+  {
     "id": "mxlxjwfp8mo5k",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1841",
