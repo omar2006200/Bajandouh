@@ -36468,5 +36468,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "13/12/2026 09:09 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1834",
+    "branch": "الرئيسي",
+    "customerId": "mv6bbe2v4sx7c",
+    "customerPhone": "782390995",
+    "customer": "متجر امواج وفاء بافقاس",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 11:34 AM",
+    "approvalDate": "13/12/2026 11:34 AM",
+    "id": "mxll8clv5l5ii",
+    "createdAt": "13/12/2026 11:34 AM",
+    "transferredAt": "13/12/2026 05:02 PM",
+    "transferredBy": "اشرف",
+    "waSentCount": 0,
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "13/12/2026 09:15 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "13/12/2026 09:15 PM",
+    "archivedBy": "المحل"
   }
 ]
