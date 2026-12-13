@@ -237,5 +237,24 @@
     "approvalDate": "13/12/2026 10:38 AM",
     "id": "mxlj8n1lqzfpu",
     "createdAt": "13/12/2026 10:38 AM"
+  },
+  {
+    "invoice": "1827",
+    "branch": "الرئيسي",
+    "customerId": "mvhuz1z7j87wh",
+    "customerPhone": "776047332",
+    "customer": "ام رنا باعيسى منار عدنان بافنع",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 10:39 AM",
+    "approvalDate": "13/12/2026 10:39 AM",
+    "id": "mxlj9ofhd1l1k",
+    "createdAt": "13/12/2026 10:39 AM"
   }
 ]
