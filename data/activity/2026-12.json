@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxm5zh75nihfp",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1834",
+    "description": "العميل: متجر امواج وفاء بافقاس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 09:15 PM",
+    "ts": 1797185736401,
+    "month": "2026-12"
+  },
+  {
     "id": "mxm5ra801dlu0",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1809",
