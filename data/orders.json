@@ -236,7 +236,8 @@
     "updatedAt": "13/12/2026 10:38 AM",
     "approvalDate": "13/12/2026 10:38 AM",
     "id": "mxlj8n1lqzfpu",
-    "createdAt": "13/12/2026 10:38 AM"
+    "createdAt": "13/12/2026 10:38 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1827",
@@ -255,7 +256,8 @@
     "updatedAt": "13/12/2026 10:39 AM",
     "approvalDate": "13/12/2026 10:39 AM",
     "id": "mxlj9ofhd1l1k",
-    "createdAt": "13/12/2026 10:39 AM"
+    "createdAt": "13/12/2026 10:39 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1828",
@@ -274,7 +276,8 @@
     "updatedAt": "13/12/2026 10:49 AM",
     "approvalDate": "13/12/2026 10:49 AM",
     "id": "mxljm2kn0tf85",
-    "createdAt": "13/12/2026 10:49 AM"
+    "createdAt": "13/12/2026 10:49 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1829",
@@ -293,6 +296,26 @@
     "updatedAt": "13/12/2026 10:49 AM",
     "approvalDate": "13/12/2026 10:49 AM",
     "id": "mxljmuy7d3pyi",
-    "createdAt": "13/12/2026 10:49 AM"
+    "createdAt": "13/12/2026 10:49 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1830",
+    "branch": "الرئيسي",
+    "customerId": "c2",
+    "customerPhone": "739",
+    "customer": "متجر براند محمد علي احمد بن حميد",
+    "location": "",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 10:50 AM",
+    "approvalDate": "",
+    "id": "mxljnadyna39b",
+    "createdAt": "13/12/2026 10:50 AM"
   }
 ]
