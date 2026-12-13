@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxll3y39qv8ys",
+    "action": "add-customer",
+    "title": "إضافة: ام جبران عبدالقادر الحوثري",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "13/12/2026 11:31 AM",
+    "ts": 1797150672981,
+    "month": "2026-12"
+  },
+  {
     "id": "mxll2rt0pylrd",
     "action": "add-order",
     "title": "طلب جديد: 1831",
