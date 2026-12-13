@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxlylhqu2t5ky",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1816",
+    "description": "العميل: ام عبدالله بن دهري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "13/12/2026 05:48 PM",
+    "ts": 1797173326614,
+    "month": "2026-12"
+  },
+  {
     "id": "mxlyjhtpxtvc1",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1821",
