@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxljpjtln7hea",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1819",
+    "description": "العميل: لينا انور عبداللاه البيتي",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "13/12/2026 10:52 AM",
+    "ts": 1797148321689,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxljpccdjsare",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1824",
+    "description": "العميل: فائزة علي سالم الشبيبي",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "13/12/2026 10:51 AM",
+    "ts": 1797148311997,
+    "month": "2026-12"
+  },
+  {
     "id": "mxljp5qgxthq1",
     "action": "move-transferred",
     "title": "نقل 2 طلب",
