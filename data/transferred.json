@@ -437,29 +437,6 @@
     "receiptStatus": "لا"
   },
   {
-    "invoice": "1826",
-    "branch": "الرئيسي",
-    "customerId": "c160",
-    "customerPhone": "777015449",
-    "customer": "ام عمر الملاحي منى سالم سالمين",
-    "location": "الشحر",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كرتون",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "14/12/2026 10:47 AM",
-    "approvalDate": "13/12/2026 10:38 AM",
-    "id": "mxlj8n1lqzfpu",
-    "createdAt": "13/12/2026 10:38 AM",
-    "waSentCount": 0,
-    "transferredAt": "14/12/2026 12:06 PM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا"
-  },
-  {
     "invoice": "1843",
     "branch": "الرئيسي",
     "customerId": "mxm3marpklqq3",
@@ -916,6 +893,7 @@
     "createdAt": "14/12/2026 12:06 PM",
     "transferredAt": "14/12/2026 12:06 PM",
     "transferredBy": "اشرف",
-    "receiptStatus": "لا"
+    "receiptStatus": "لا",
+    "waSentCount": 0
   }
 ]
