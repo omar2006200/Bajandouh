@@ -153,5 +153,24 @@
     "approvalDate": "14/12/2026 06:32 PM",
     "id": "mxnfm724g53o0",
     "createdAt": "14/12/2026 06:32 PM"
+  },
+  {
+    "invoice": "1872",
+    "branch": "الرئيسي",
+    "customerId": "c179",
+    "customerPhone": "",
+    "customer": "ام محمد العمودي مروان محمد محمد العمو",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 06:34 PM",
+    "approvalDate": "14/12/2026 06:34 PM",
+    "id": "mxnfnt608w0fu",
+    "createdAt": "14/12/2026 06:34 PM"
   }
 ]
