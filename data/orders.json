@@ -398,10 +398,10 @@
   {
     "invoice": "1860",
     "branch": "الرئيسي",
-    "customerId": "c155",
-    "customerPhone": "",
-    "customer": "ياسر محفوظ سالم باغفار",
-    "location": "",
+    "customerId": "c160",
+    "customerPhone": "777015449",
+    "customer": "ام عمر الملاحي منى سالم سالمين",
+    "location": "الشحر",
     "status": "جاهز",
     "receiptMethod": "المحل",
     "driver": "عبدالرحمن باجندوح",
@@ -409,7 +409,7 @@
     "notes": "كيس",
     "customData": {},
     "lastEditBy": "اشرف",
-    "updatedAt": "14/12/2026 10:53 AM",
+    "updatedAt": "14/12/2026 10:54 AM",
     "approvalDate": "14/12/2026 10:53 AM",
     "id": "mxmz7v1msl6zv",
     "createdAt": "14/12/2026 10:53 AM"
