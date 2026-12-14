@@ -37008,5 +37008,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "14/12/2026 09:49 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1793",
+    "branch": "الرئيسي",
+    "customerId": "c13",
+    "customerPhone": "3346924",
+    "customer": "ام اشرف نسرين فؤاد باعباد",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 07:36 PM",
+    "approvalDate": "10/12/2026 07:36 PM",
+    "id": "mxhs4vb3a4zi7",
+    "createdAt": "10/12/2026 07:36 PM",
+    "waSentCount": 0,
+    "transferredAt": "12/12/2026 04:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "14/12/2026 09:55 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "14/12/2026 09:55 PM",
+    "archivedBy": "المحل"
   }
 ]
