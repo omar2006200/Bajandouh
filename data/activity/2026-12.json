@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxmxktnuc7mvl",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1842",
+    "description": "العميل: فاطمه سعيد عبيد بامفلح",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 10:08 AM",
+    "ts": 1797232081962,
+    "month": "2026-12"
+  },
+  {
     "id": "mxmvx91e9wp9a",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1817",
