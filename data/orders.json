@@ -134,5 +134,24 @@
     "approvalDate": "14/12/2026 06:31 PM",
     "id": "mxnfkgfuf0upy",
     "createdAt": "14/12/2026 06:31 PM"
+  },
+  {
+    "invoice": "1871",
+    "branch": "الرئيسي",
+    "customerId": "c19",
+    "customerPhone": "737569919",
+    "customer": "متجر نور الكثيري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس+ ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 06:32 PM",
+    "approvalDate": "14/12/2026 06:32 PM",
+    "id": "mxnfm724g53o0",
+    "createdAt": "14/12/2026 06:32 PM"
   }
 ]
