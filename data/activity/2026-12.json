@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnmugk054jt6",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1855",
+    "description": "العميل: متجر ام غيث فايز عبدالمنعم علي محمد باج",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 09:55 PM",
+    "ts": 1797274521936,
+    "month": "2026-12"
+  },
+  {
     "id": "mxnmu0nug9343",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1793",
