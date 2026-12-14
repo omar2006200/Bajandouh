@@ -77,5 +77,24 @@
     "approvalDate": "14/12/2026 06:24 PM",
     "id": "mxnfb2lf68rii",
     "createdAt": "14/12/2026 06:24 PM"
+  },
+  {
+    "invoice": "1868",
+    "branch": "الرئيسي",
+    "customerId": "mxnff2uryl0x8",
+    "customerPhone": "730535088",
+    "customer": "عبدالله احمد العنودي - متجر شوكولاتة الريم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 06:27 PM",
+    "approvalDate": "14/12/2026 06:27 PM",
+    "id": "mxnffl89kknod",
+    "createdAt": "14/12/2026 06:27 PM"
   }
 ]
