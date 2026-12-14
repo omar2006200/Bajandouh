@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnmn28qsj3vi",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1861",
+    "description": "العميل: ياسر محفوظ سالم باغفار",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 09:49 PM",
+    "ts": 1797274176794,
+    "month": "2026-12"
+  },
+  {
     "id": "mxnmmlsa23m3q",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1850",
