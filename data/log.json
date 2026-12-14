@@ -36549,5 +36549,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "14/12/2026 10:08 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1839",
+    "branch": "الرئيسي",
+    "customerId": "mvge5iwcho93s",
+    "customerPhone": "770361428",
+    "customer": "ام محمد عليو افراح عبدالله علي باعباد",
+    "location": "الحامي",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 11:47 AM",
+    "approvalDate": "13/12/2026 11:47 AM",
+    "id": "mxllp8qkn1qhf",
+    "createdAt": "13/12/2026 11:47 AM",
+    "transferredAt": "13/12/2026 05:02 PM",
+    "transferredBy": "اشرف",
+    "waSentCount": 0,
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "14/12/2026 11:38 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "14/12/2026 11:38 AM",
+    "archivedBy": "المحل"
   }
 ]
