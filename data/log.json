@@ -36981,5 +36981,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "14/12/2026 09:49 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1861",
+    "branch": "الرئيسي",
+    "customerId": "c155",
+    "customerPhone": "",
+    "customer": "ياسر محفوظ سالم باغفار",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "14/12/2026 10:55 AM",
+    "approvalDate": "14/12/2026 10:55 AM",
+    "id": "mxmz9jkp7e7dr",
+    "createdAt": "14/12/2026 10:55 AM",
+    "waSentCount": 0,
+    "transferredAt": "14/12/2026 12:06 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "14/12/2026 09:49 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "14/12/2026 09:49 PM",
+    "archivedBy": "المحل"
   }
 ]
