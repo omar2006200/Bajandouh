@@ -36954,5 +36954,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "14/12/2026 09:05 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1850",
+    "branch": "الرئيسي",
+    "customerId": "mveydafjmn0uk",
+    "customerPhone": "777849220",
+    "customer": "ام سالم باعلي",
+    "location": "الديس",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "13/12/2026 08:37 PM",
+    "approvalDate": "13/12/2026 08:37 PM",
+    "id": "mxm4mzjc81u7u",
+    "createdAt": "13/12/2026 08:37 PM",
+    "waSentCount": 0,
+    "transferredAt": "14/12/2026 12:06 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "14/12/2026 09:49 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "14/12/2026 09:49 PM",
+    "archivedBy": "المحل"
   }
 ]
