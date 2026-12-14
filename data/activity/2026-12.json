@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxneul6lljut9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1782",
+    "description": "العميل: منياء سالم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 06:11 PM",
+    "ts": 1797261091005,
+    "month": "2026-12"
+  },
+  {
     "id": "mxneh4updh8p9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1862",
