@@ -324,5 +324,24 @@
     "approvalDate": "14/12/2026 07:54 PM",
     "id": "mxniiwat1oqw9",
     "createdAt": "14/12/2026 07:54 PM"
+  },
+  {
+    "invoice": "1881",
+    "branch": "الرئيسي",
+    "customerId": "mxnith12myu2h",
+    "customerPhone": "71187545",
+    "customer": "عبدالله محمد عبدالله محروس",
+    "location": "دوعن",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 08:03 PM",
+    "approvalDate": "14/12/2026 08:03 PM",
+    "id": "mxniudyxjfysl",
+    "createdAt": "14/12/2026 08:03 PM"
   }
 ]
