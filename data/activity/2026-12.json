@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnexvichcw5u",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1851",
+    "description": "العميل: ملهم جمال سعيد بافقاس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 06:14 PM",
+    "ts": 1797261244356,
+    "month": "2026-12"
+  },
+  {
     "id": "mxneul6lljut9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1782",
