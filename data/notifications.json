@@ -8,7 +8,9 @@
     "ts": 1797239189743,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
@@ -22,7 +24,9 @@
     "ts": 1797237480995,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxllp8qkn1qhf",
     "orderInvoice": "1839"
