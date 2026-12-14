@@ -191,5 +191,24 @@
     "approvalDate": "14/12/2026 06:41 PM",
     "id": "mxnfwpj6ma92q",
     "createdAt": "14/12/2026 06:41 PM"
+  },
+  {
+    "invoice": "1874",
+    "branch": "الرئيسي",
+    "customerId": "mv6d0uz8ueje3",
+    "customerPhone": "773831302",
+    "customer": "ام سعيد فهد الكثيري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 06:42 PM",
+    "approvalDate": "14/12/2026 06:42 PM",
+    "id": "mxnfyllgdvmdg",
+    "createdAt": "14/12/2026 06:42 PM"
   }
 ]
