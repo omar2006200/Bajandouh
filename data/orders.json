@@ -172,5 +172,24 @@
     "approvalDate": "14/12/2026 06:34 PM",
     "id": "mxnfnt608w0fu",
     "createdAt": "14/12/2026 06:34 PM"
+  },
+  {
+    "invoice": "1873",
+    "branch": "الرئيسي",
+    "customerId": "mxnfw8as2a9ta",
+    "customerPhone": "772954589",
+    "customer": "ام عمر القطن",
+    "location": "القطن",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 06:41 PM",
+    "approvalDate": "14/12/2026 06:41 PM",
+    "id": "mxnfwpj6ma92q",
+    "createdAt": "14/12/2026 06:41 PM"
   }
 ]
