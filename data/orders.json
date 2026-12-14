@@ -337,5 +337,24 @@
     "approvalDate": "14/12/2026 10:47 AM",
     "id": "mxmyzfdxegnct",
     "createdAt": "14/12/2026 10:47 AM"
+  },
+  {
+    "invoice": "1857",
+    "branch": "الرئيسي",
+    "customerId": "c22",
+    "customerPhone": "7831940",
+    "customer": "ام يزن اشراق عبده المصباجي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "14/12/2026 10:51 AM",
+    "approvalDate": "14/12/2026 10:51 AM",
+    "id": "mxmz4hws4pxgn",
+    "createdAt": "14/12/2026 10:51 AM"
   }
 ]
