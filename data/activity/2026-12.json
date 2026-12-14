@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnmu0nug9343",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1793",
+    "description": "العميل: ام اشرف نسرين فؤاد باعباد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 09:55 PM",
+    "ts": 1797274501338,
+    "month": "2026-12"
+  },
+  {
     "id": "mxnmn28qsj3vi",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1861",
