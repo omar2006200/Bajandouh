@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnha4lfua2hf",
+    "action": "add-customer",
+    "title": "إضافة: عمر منصور حسن باشقير",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "14/12/2026 07:19 PM",
+    "ts": 1797265175235,
+    "month": "2026-12"
+  },
+  {
     "id": "mxnfyllgnd3pa",
     "action": "add-order",
     "title": "طلب جديد: 1874",
