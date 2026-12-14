@@ -356,5 +356,24 @@
     "approvalDate": "14/12/2026 10:51 AM",
     "id": "mxmz4hws4pxgn",
     "createdAt": "14/12/2026 10:51 AM"
+  },
+  {
+    "invoice": "1858",
+    "branch": "الرئيسي",
+    "customerId": "mw2efv1h2zu9m",
+    "customerPhone": "776882478",
+    "customer": "ام صقر اليزيدي - جميله سالم بن سلمان",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "14/12/2026 10:52 AM",
+    "approvalDate": "14/12/2026 10:52 AM",
+    "id": "mxmz5kw8ajvql",
+    "createdAt": "14/12/2026 10:52 AM"
   }
 ]
