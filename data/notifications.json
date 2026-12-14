@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxndzztpcpaf5",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام عمر الملاحي منى سالم سالمين",
+    "type": "success",
+    "time": "14/12/2026 05:47 PM",
+    "ts": 1797259663645,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxmz7v1msl6zv",
+    "orderInvoice": "1860"
+  },
+  {
     "id": "mxndzxv1399fh",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام عمر الملاحي منى سالم سالمين",
