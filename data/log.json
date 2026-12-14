@@ -36927,5 +36927,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "14/12/2026 08:42 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1858",
+    "branch": "الرئيسي",
+    "customerId": "mw2efv1h2zu9m",
+    "customerPhone": "776882478",
+    "customer": "ام صقر اليزيدي - جميله سالم بن سلمان",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "14/12/2026 10:52 AM",
+    "approvalDate": "14/12/2026 10:52 AM",
+    "id": "mxmz5kw8ajvql",
+    "createdAt": "14/12/2026 10:52 AM",
+    "waSentCount": 0,
+    "transferredAt": "14/12/2026 12:06 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "14/12/2026 09:05 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "14/12/2026 09:05 PM",
+    "archivedBy": "المحل"
   }
 ]
