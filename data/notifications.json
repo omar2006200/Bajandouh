@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxnmugk0ztuwb",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل متجر ام غيث فايز عبدالمنعم علي محمد باج",
+    "type": "success",
+    "time": "14/12/2026 09:55 PM",
+    "ts": 1797274521936,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxm5f0c3tt6ni",
+    "orderInvoice": "1855"
+  },
+  {
     "id": "mxnmu0nu8akmt",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام اشرف نسرين فؤاد باعباد",
@@ -3373,23 +3387,5 @@
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
-  },
-  {
-    "id": "mxbgvkaubldta",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل فائزة علي سالم الشبيبي",
-    "type": "success",
-    "time": "06/12/2026 09:35 AM",
-    "ts": 1796538901638,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "اشرف",
-      "عمر باحسين",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mx6euwxd40wen",
-    "orderInvoice": "1642"
   }
 ]
