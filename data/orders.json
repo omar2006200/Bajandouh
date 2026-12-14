@@ -267,5 +267,24 @@
     "approvalDate": "14/12/2026 07:40 PM",
     "id": "mxni1c682924m",
     "createdAt": "14/12/2026 07:40 PM"
+  },
+  {
+    "invoice": "1878",
+    "branch": "الرئيسي",
+    "customerId": "c64",
+    "customerPhone": "7",
+    "customer": "ام احمد شهاب مهاء عبدالله محمد بامثقال",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 07:43 PM",
+    "approvalDate": "14/12/2026 07:43 PM",
+    "id": "mxni4h4nrjyzu",
+    "createdAt": "14/12/2026 07:43 PM"
   }
 ]
