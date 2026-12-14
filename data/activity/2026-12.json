@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnmusk8xbw7k",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1844",
+    "description": "العميل: عبدالرحمن علوي صالح ضبعان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 09:55 PM",
+    "ts": 1797274537496,
+    "month": "2026-12"
+  },
+  {
     "id": "mxnmugk054jt6",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1855",
