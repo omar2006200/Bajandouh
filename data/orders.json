@@ -210,5 +210,24 @@
     "approvalDate": "14/12/2026 06:42 PM",
     "id": "mxnfyllgdvmdg",
     "createdAt": "14/12/2026 06:42 PM"
+  },
+  {
+    "invoice": "1875",
+    "branch": "الرئيسي",
+    "customerId": "mxnha4lfjbm3e",
+    "customerPhone": "737600497",
+    "customer": "عمر منصور حسن باشقير",
+    "location": "ثلاجة حضرموت",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس + سله",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 07:20 PM",
+    "approvalDate": "14/12/2026 07:20 PM",
+    "id": "mxnhbjsfqenmu",
+    "createdAt": "14/12/2026 07:20 PM"
   }
 ]
