@@ -58,5 +58,24 @@
     "id": "mxm4rxosaqy9w",
     "createdAt": "13/12/2026 08:41 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "1867",
+    "branch": "الرئيسي",
+    "customerId": "c134",
+    "customerPhone": "780546224",
+    "customer": "ام احمد الصيعري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "3 اكياس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 06:24 PM",
+    "approvalDate": "14/12/2026 06:24 PM",
+    "id": "mxnfb2lf68rii",
+    "createdAt": "14/12/2026 06:24 PM"
   }
 ]
