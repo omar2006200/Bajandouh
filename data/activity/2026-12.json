@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnk9dsxpffua",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1849",
+    "description": "العميل: ام سعيد بن طالب",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 08:42 PM",
+    "ts": 1797270179361,
+    "month": "2026-12"
+  },
+  {
     "id": "mxnjbqbuf1h40",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1848",
