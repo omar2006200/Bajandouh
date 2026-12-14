@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxne8uyjk5k2y",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1813",
+    "description": "العميل: ام كيان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 05:54 PM",
+    "ts": 1797260077243,
+    "month": "2026-12"
+  },
+  {
     "id": "mxne1qudmkrqr",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1846",
