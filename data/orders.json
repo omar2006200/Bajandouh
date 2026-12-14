@@ -296,7 +296,8 @@
     "updatedAt": "13/12/2026 08:58 PM",
     "approvalDate": "13/12/2026 08:53 PM",
     "id": "mxm576c79co5n",
-    "createdAt": "13/12/2026 08:53 PM"
+    "createdAt": "13/12/2026 08:53 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1855",
@@ -315,6 +316,26 @@
     "updatedAt": "13/12/2026 08:59 PM",
     "approvalDate": "13/12/2026 08:59 PM",
     "id": "mxm5f0c3tt6ni",
-    "createdAt": "13/12/2026 08:59 PM"
+    "createdAt": "13/12/2026 08:59 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1856",
+    "branch": "الرئيسي",
+    "customerId": "c126",
+    "customerPhone": "771152174",
+    "customer": "عبدالحافظ أحمد مبارك باغويطة",
+    "location": "الديس الشرقية",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتونين 2",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "14/12/2026 10:47 AM",
+    "approvalDate": "14/12/2026 10:47 AM",
+    "id": "mxmyzfdxegnct",
+    "createdAt": "14/12/2026 10:47 AM"
   }
 ]
