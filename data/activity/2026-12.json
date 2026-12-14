@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxn0sjkzawu8a",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1839",
+    "description": "العميل: ام محمد عليو افراح عبدالله علي باعباد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 11:38 AM",
+    "ts": 1797237480995,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxn0ry3swmtg5",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 11:37 AM",
+    "ts": 1797237453160,
+    "month": "2026-12"
+  },
+  {
     "id": "mxmz9r6vtqc30",
     "action": "edit-order",
     "title": "تعديل: 1857",
