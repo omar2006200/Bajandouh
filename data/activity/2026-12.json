@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnl28z58gyy1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1858",
+    "description": "العميل: ام صقر اليزيدي - جميله سالم بن سلمان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "14/12/2026 09:05 PM",
+    "ts": 1797271526129,
+    "month": "2026-12"
+  },
+  {
     "id": "mxnkeab8rmmdb",
     "action": "add-order",
     "title": "طلب جديد: 1882",
