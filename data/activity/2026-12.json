@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxnith12rsl7o",
+    "action": "add-customer",
+    "title": "إضافة: عبدالله محمد عبدالله محروس",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "14/12/2026 08:02 PM",
+    "ts": 1797267757430,
+    "month": "2026-12"
+  },
+  {
     "id": "mxnipv4uaxjnq",
     "action": "edit-transferred",
     "title": "تعديل مُنقل: 1837",
