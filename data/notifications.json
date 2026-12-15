@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxorb9tcs04u9",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل عبدالله احمد العنودي - متجر شوكولاتة الريم",
+    "type": "success",
+    "time": "15/12/2026 04:48 PM",
+    "ts": 1797342490992,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxnffl89kknod",
+    "orderInvoice": "1868"
+  },
+  {
     "id": "mxoqzl24tjgl0",
     "title": "نقل طلبات",
     "message": "تم نقل 24 طلب إلى قسم \"التي تم نقلها\"",
@@ -3392,23 +3406,5 @@
     "category": "delivery",
     "orderId": "mx7tnwwgmsgvf",
     "orderInvoice": "1656"
-  },
-  {
-    "id": "mxbvy5x0fgnax",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل السعر المناسب فاطمه عاشور احمد عبدالش",
-    "type": "success",
-    "time": "06/12/2026 04:36 PM",
-    "ts": 1796564217204,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "اشرف",
-      "عمر باحسين",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mxbkqlq89lywj",
-    "orderInvoice": "1689"
   }
 ]
