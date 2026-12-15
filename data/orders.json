@@ -276,6 +276,26 @@
     "updatedAt": "15/12/2026 07:45 PM",
     "approvalDate": "15/12/2026 07:45 PM",
     "id": "mxoxn7g1hkwpk",
+    "createdAt": "15/12/2026 07:45 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1903",
+    "branch": "الرئيسي",
+    "customerId": "mvc4qwqlomq5i",
+    "customerPhone": "775270506",
+    "customer": "هاشم حسن علي بلفقية",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 07:45 PM",
+    "approvalDate": "15/12/2026 07:45 PM",
+    "id": "mxoxngc4vw9e0",
     "createdAt": "15/12/2026 07:45 PM"
   }
 ]
