@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxosi42lgt4yt",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1889",
+    "description": "العميل: حسن ابراهيم خير بن دغر",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 05:21 PM",
+    "ts": 1797344489757,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxoshxf9jc79m",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1878",
+    "description": "العميل: ام احمد شهاب مهاء عبدالله محمد بامثقال",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 05:21 PM",
+    "ts": 1797344481141,
+    "month": "2026-12"
+  },
+  {
     "id": "mxosga5hfr0ad",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1845",
