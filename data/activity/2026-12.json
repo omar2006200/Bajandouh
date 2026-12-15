@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxozmew8rdveo",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1890",
+    "description": "العميل: صابرين صالح بن شابظ",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 08:40 PM",
+    "ts": 1797356447720,
+    "month": "2026-12"
+  },
+  {
     "id": "mxoye8cjp8yhx",
     "action": "add-order",
     "title": "طلب جديد: 1908",
