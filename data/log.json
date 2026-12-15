@@ -37440,5 +37440,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "15/12/2026 09:11 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1773",
+    "branch": "الرئيسي",
+    "customerId": "c170",
+    "customerPhone": "783627216",
+    "customer": "ام ليث - عبدالله  ابو بكر العسكري",
+    "location": "شبوة - الروضه",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب باحاج",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون + كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "10/12/2026 10:03 AM",
+    "approvalDate": "10/12/2026 10:03 AM",
+    "id": "mxh7n6k4o0ywv",
+    "createdAt": "10/12/2026 10:03 AM",
+    "waSentCount": 0,
+    "transferredAt": "10/12/2026 04:55 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "15/12/2026 09:11 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "15/12/2026 09:11 PM",
+    "archivedBy": "المحل"
   }
 ]
