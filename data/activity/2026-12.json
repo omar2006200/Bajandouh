@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxosfyad0z6jr",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1883",
+    "description": "العميل: ام محمد بن عفيف محمد عمر مبارك برقه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 05:19 PM",
+    "ts": 1797344388949,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxosfov9qo5ea",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1888",
+    "description": "العميل: فاطمه عبدͿ محسن الخلاقي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 05:19 PM",
+    "ts": 1797344376741,
+    "month": "2026-12"
+  },
+  {
     "id": "mxorb9tcz28dq",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1868",
