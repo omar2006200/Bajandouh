@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxosga5hfr0ad",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1845",
+    "description": "العميل: علي احمد محمد بن بريك",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 05:20 PM",
+    "ts": 1797344404325,
+    "month": "2026-12"
+  },
+  {
     "id": "mxosfyad0z6jr",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1883",
