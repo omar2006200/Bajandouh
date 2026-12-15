@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxp0nqva7zqc9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1867",
+    "description": "العميل: ام احمد الصيعري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 09:09 PM",
+    "ts": 1797358189510,
+    "month": "2026-12"
+  },
+  {
     "id": "mxozmew8rdveo",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1890",
