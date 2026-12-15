@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxog86rg4cqcj",
+    "action": "add-customer",
+    "title": "إضافة: حفوظ عوض محفوظ فليحان",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "15/12/2026 11:37 AM",
+    "ts": 1797323871292,
+    "month": "2026-12"
+  },
+  {
     "id": "mxofxthbbcbn3",
     "action": "change-status",
     "title": "تغيير حالة: 1875",
