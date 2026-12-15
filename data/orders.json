@@ -117,5 +117,24 @@
     "approvalDate": "15/12/2026 06:16 PM",
     "id": "mxougasy2evkj",
     "createdAt": "15/12/2026 06:16 PM"
+  },
+  {
+    "invoice": "1894",
+    "branch": "الرئيسي",
+    "customerId": "mxouq5seh9ov8",
+    "customerPhone": "775429057",
+    "customer": "سالم طلال بن عمرون",
+    "location": "الديس الشرقية",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 06:23 PM",
+    "approvalDate": "15/12/2026 06:23 PM",
+    "id": "mxouqe3yofrc5",
+    "createdAt": "15/12/2026 06:23 PM"
   }
 ]
