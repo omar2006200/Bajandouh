@@ -116,7 +116,8 @@
     "updatedAt": "15/12/2026 06:16 PM",
     "approvalDate": "15/12/2026 06:16 PM",
     "id": "mxougasy2evkj",
-    "createdAt": "15/12/2026 06:16 PM"
+    "createdAt": "15/12/2026 06:16 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1894",
@@ -135,7 +136,8 @@
     "updatedAt": "15/12/2026 06:23 PM",
     "approvalDate": "15/12/2026 06:23 PM",
     "id": "mxouqe3yofrc5",
-    "createdAt": "15/12/2026 06:23 PM"
+    "createdAt": "15/12/2026 06:23 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1895",
@@ -154,7 +156,8 @@
     "updatedAt": "15/12/2026 06:25 PM",
     "approvalDate": "15/12/2026 06:25 PM",
     "id": "mxousj245bl76",
-    "createdAt": "15/12/2026 06:25 PM"
+    "createdAt": "15/12/2026 06:25 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1896",
@@ -173,7 +176,8 @@
     "updatedAt": "15/12/2026 06:26 PM",
     "approvalDate": "15/12/2026 06:26 PM",
     "id": "mxoutvohco5vd",
-    "createdAt": "15/12/2026 06:26 PM"
+    "createdAt": "15/12/2026 06:26 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1898",
@@ -192,7 +196,8 @@
     "updatedAt": "15/12/2026 07:37 PM",
     "approvalDate": "15/12/2026 07:37 PM",
     "id": "mxoxcx872v7xe",
-    "createdAt": "15/12/2026 07:37 PM"
+    "createdAt": "15/12/2026 07:37 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1899",
@@ -211,7 +216,8 @@
     "updatedAt": "15/12/2026 07:39 PM",
     "approvalDate": "15/12/2026 07:39 PM",
     "id": "mxoxezubszac7",
-    "createdAt": "15/12/2026 07:39 PM"
+    "createdAt": "15/12/2026 07:39 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1900",
@@ -230,7 +236,8 @@
     "updatedAt": "15/12/2026 07:40 PM",
     "approvalDate": "15/12/2026 07:40 PM",
     "id": "mxoxgi2qv1hfj",
-    "createdAt": "15/12/2026 07:40 PM"
+    "createdAt": "15/12/2026 07:40 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1901",
@@ -249,6 +256,26 @@
     "updatedAt": "15/12/2026 07:43 PM",
     "approvalDate": "15/12/2026 07:43 PM",
     "id": "mxoxld3q45tdf",
-    "createdAt": "15/12/2026 07:43 PM"
+    "createdAt": "15/12/2026 07:43 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1902",
+    "branch": "الرئيسي",
+    "customerId": "mv437rpbt6d73",
+    "customerPhone": "776622382",
+    "customer": "ام زياد باحفي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 07:45 PM",
+    "approvalDate": "15/12/2026 07:45 PM",
+    "id": "mxoxn7g1hkwpk",
+    "createdAt": "15/12/2026 07:45 PM"
   }
 ]
