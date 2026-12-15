@@ -37251,5 +37251,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "15/12/2026 05:21 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1877",
+    "branch": "الرئيسي",
+    "customerId": "c85",
+    "customerPhone": "7",
+    "customer": "ام الهيثم هيثم هادي مبارك الحيقي",
+    "location": "شحير",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس + ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 07:40 PM",
+    "approvalDate": "14/12/2026 07:40 PM",
+    "id": "mxni1c682924m",
+    "createdAt": "14/12/2026 07:40 PM",
+    "waSentCount": 0,
+    "transferredAt": "15/12/2026 04:39 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "15/12/2026 05:58 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "15/12/2026 05:58 PM",
+    "archivedBy": "المحل"
   }
 ]
