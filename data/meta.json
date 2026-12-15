@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-15T15:25:34.976Z",
+  "lastUpdate": "2026-12-15T15:26:37.988Z",
   "version": 10,
   "appVersion": "4.0.4",
   "featureFlags": {
@@ -10,7 +10,7 @@
   },
   "invoiceSettings": {
     "prefix": "",
-    "nextNumber": 1896,
+    "nextNumber": 1897,
     "digits": 3,
     "autoIncrement": true
   }
