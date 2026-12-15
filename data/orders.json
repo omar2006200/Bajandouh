@@ -356,6 +356,26 @@
     "updatedAt": "15/12/2026 08:05 PM",
     "approvalDate": "15/12/2026 08:05 PM",
     "id": "mxoydneysrok7",
-    "createdAt": "15/12/2026 08:05 PM"
+    "createdAt": "15/12/2026 08:05 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1908",
+    "branch": "الرئيسي",
+    "customerId": "mvc600tay4lzi",
+    "customerPhone": "770932266",
+    "customer": "سعيد صالح سعيد هلال",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 08:06 PM",
+    "approvalDate": "15/12/2026 08:06 PM",
+    "id": "mxoye8cj3on9h",
+    "createdAt": "15/12/2026 08:06 PM"
   }
 ]
