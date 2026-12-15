@@ -530,5 +530,24 @@
     "approvalDate": "15/12/2026 11:18 AM",
     "id": "mxofjm3o7m5wk",
     "createdAt": "15/12/2026 11:18 AM"
+  },
+  {
+    "invoice": "1891",
+    "branch": "الرئيسي",
+    "customerId": "mve4dn1vnf48o",
+    "customerPhone": "781934704",
+    "customer": "خالد احمد محمد عتش",
+    "location": "شبوه/ عزان",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 11:19 AM",
+    "approvalDate": "15/12/2026 11:19 AM",
+    "id": "mxofketbun208",
+    "createdAt": "15/12/2026 11:19 AM"
   }
 ]
