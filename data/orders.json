@@ -511,5 +511,24 @@
     "approvalDate": "15/12/2026 10:53 AM",
     "id": "mxoengp0jamgj",
     "createdAt": "15/12/2026 10:53 AM"
+  },
+  {
+    "invoice": "1890",
+    "branch": "الرئيسي",
+    "customerId": "mvw30h5xfidbn",
+    "customerPhone": "56 827 5752",
+    "customer": "صابرين صالح بن شابظ",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 11:18 AM",
+    "approvalDate": "15/12/2026 11:18 AM",
+    "id": "mxofjm3o7m5wk",
+    "createdAt": "15/12/2026 11:18 AM"
   }
 ]
