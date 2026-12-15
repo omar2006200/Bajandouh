@@ -473,5 +473,24 @@
     "approvalDate": "15/12/2026 10:47 AM",
     "id": "mxoeetto0p7it",
     "createdAt": "15/12/2026 10:47 AM"
+  },
+  {
+    "invoice": "1888",
+    "branch": "الرئيسي",
+    "customerId": "c172",
+    "customerPhone": "7794209",
+    "customer": "فاطمه عبدͿ محسن الخلاقي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "مهدي برعود",
+    "driverPhone": "772778249",
+    "notes": "كرتون + ملمين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 10:48 AM",
+    "approvalDate": "15/12/2026 10:48 AM",
+    "id": "mxoegm829u6su",
+    "createdAt": "15/12/2026 10:48 AM"
   }
 ]
