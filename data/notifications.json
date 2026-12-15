@@ -8,7 +8,9 @@
     "ts": 1797358276413,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxh7n6k4o0ywv",
     "orderInvoice": "1773"
@@ -22,7 +24,9 @@
     "ts": 1797358264129,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxniudyxjfysl",
     "orderInvoice": "1881"
@@ -36,7 +40,9 @@
     "ts": 1797358228285,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxniiez7rectr",
     "orderInvoice": "1879"
@@ -50,7 +56,9 @@
     "ts": 1797358226181,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxnfwpj6ma92q",
     "orderInvoice": "1873"
@@ -64,7 +72,9 @@
     "ts": 1797358189510,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxnfb2lf68rii",
     "orderInvoice": "1867"
@@ -78,7 +88,9 @@
     "ts": 1797356447720,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxofjm3o7m5wk",
     "orderInvoice": "1890"
@@ -92,7 +104,9 @@
     "ts": 1797346947558,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxn1szwyavf28",
     "orderInvoice": "1863"
@@ -106,7 +120,9 @@
     "ts": 1797346687880,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxni1c682924m",
     "orderInvoice": "1877"
@@ -120,7 +136,9 @@
     "ts": 1797344489757,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxoengp0jamgj",
     "orderInvoice": "1889"
@@ -134,7 +152,9 @@
     "ts": 1797344481141,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxni4h4nrjyzu",
     "orderInvoice": "1878"
@@ -148,7 +168,9 @@
     "ts": 1797344404325,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxm4c6nt7scqv",
     "orderInvoice": "1845"
@@ -162,7 +184,9 @@
     "ts": 1797344388949,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxoea3ph2z5ya",
     "orderInvoice": "1883"
@@ -176,7 +200,9 @@
     "ts": 1797344376741,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxoegm829u6su",
     "orderInvoice": "1888"
@@ -190,7 +216,9 @@
     "ts": 1797342490992,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxnffl89kknod",
     "orderInvoice": "1868"
@@ -204,7 +232,9 @@
     "ts": 1797341945692,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
