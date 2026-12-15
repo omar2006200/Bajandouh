@@ -296,6 +296,26 @@
     "updatedAt": "15/12/2026 07:45 PM",
     "approvalDate": "15/12/2026 07:45 PM",
     "id": "mxoxngc4vw9e0",
-    "createdAt": "15/12/2026 07:45 PM"
+    "createdAt": "15/12/2026 07:45 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1904",
+    "branch": "الرئيسي",
+    "customerId": "c18",
+    "customerPhone": "774076378",
+    "customer": "متجر ميلا ترند",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عمر باجندوح",
+    "driverPhone": "لايوجد",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 07:46 PM",
+    "approvalDate": "15/12/2026 07:46 PM",
+    "id": "mxoxociqhht50",
+    "createdAt": "15/12/2026 07:46 PM"
   }
 ]
