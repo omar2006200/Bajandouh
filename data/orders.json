@@ -316,6 +316,26 @@
     "updatedAt": "15/12/2026 07:46 PM",
     "approvalDate": "15/12/2026 07:46 PM",
     "id": "mxoxociqhht50",
-    "createdAt": "15/12/2026 07:46 PM"
+    "createdAt": "15/12/2026 07:46 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1905",
+    "branch": "الرئيسي",
+    "customerId": "c43",
+    "customerPhone": "773043550",
+    "customer": "ام احمد سبيت بكرى احمد عوض الدحيم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 07:47 PM",
+    "approvalDate": "15/12/2026 07:47 PM",
+    "id": "mxoxpwp8mesx9",
+    "createdAt": "15/12/2026 07:47 PM"
   }
 ]
