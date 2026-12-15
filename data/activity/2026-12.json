@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxp0oksdui03b",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1879",
+    "description": "العميل: ام عمر القطن",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 09:10 PM",
+    "ts": 1797358228285,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxp0oj5xow20y",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1873",
+    "description": "العميل: ام عمر القطن",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 09:10 PM",
+    "ts": 1797358226181,
+    "month": "2026-12"
+  },
+  {
     "id": "mxp0nqva7zqc9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1867",
