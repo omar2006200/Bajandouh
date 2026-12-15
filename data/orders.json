@@ -397,5 +397,24 @@
     "approvalDate": "15/12/2026 10:43 AM",
     "id": "mxoea3ph2z5ya",
     "createdAt": "15/12/2026 10:43 AM"
+  },
+  {
+    "invoice": "1884",
+    "branch": "الرئيسي",
+    "customerId": "muwxs0t663yqg",
+    "customerPhone": "774588012",
+    "customer": "ام عبيد عمر باموسى - الغليلة -774588012",
+    "location": "المكلا - الغليلة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 10:44 AM",
+    "approvalDate": "15/12/2026 10:44 AM",
+    "id": "mxoeb2y2r5ait",
+    "createdAt": "15/12/2026 10:44 AM"
   }
 ]
