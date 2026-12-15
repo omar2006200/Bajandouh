@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxp0pcg18sob6",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1881",
+    "description": "العميل: عبدالله محمد عبدالله محروس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 09:11 PM",
+    "ts": 1797358264129,
+    "month": "2026-12"
+  },
+  {
     "id": "mxp0oksdui03b",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1879",
