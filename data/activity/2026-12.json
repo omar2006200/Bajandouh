@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxott85k3f4bi",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1877",
+    "description": "العميل: ام الهيثم هيثم هادي مبارك الحيقي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "15/12/2026 05:58 PM",
+    "ts": 1797346687880,
+    "month": "2026-12"
+  },
+  {
     "id": "mxosi42lgt4yt",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1889",
