@@ -37413,5 +37413,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "15/12/2026 09:10 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1881",
+    "branch": "الرئيسي",
+    "customerId": "mxnith12myu2h",
+    "customerPhone": "71187545",
+    "customer": "عبدالله محمد عبدالله محروس",
+    "location": "دوعن",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 08:03 PM",
+    "approvalDate": "14/12/2026 08:03 PM",
+    "id": "mxniudyxjfysl",
+    "createdAt": "14/12/2026 08:03 PM",
+    "waSentCount": 0,
+    "transferredAt": "15/12/2026 04:39 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "15/12/2026 09:11 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "15/12/2026 09:11 PM",
+    "archivedBy": "المحل"
   }
 ]
