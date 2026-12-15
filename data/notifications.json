@@ -3369,22 +3369,5 @@
     "category": "delivery",
     "orderId": "mxao9n9imlyea",
     "orderInvoice": "1682"
-  },
-  {
-    "id": "mxc12jm6ei60k",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام عبدالله المري",
-    "type": "success",
-    "time": "06/12/2026 07:00 PM",
-    "ts": 1796572819662,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mx7tlvoom8163",
-    "orderInvoice": "1655"
   }
 ]
