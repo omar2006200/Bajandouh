@@ -435,5 +435,24 @@
     "approvalDate": "15/12/2026 10:44 AM",
     "id": "mxoebsvsw3wi6",
     "createdAt": "15/12/2026 10:44 AM"
+  },
+  {
+    "invoice": "1886",
+    "branch": "الرئيسي",
+    "customerId": "c50",
+    "customerPhone": "",
+    "customer": "خالد سالم رجاء سالم عبيد سليم",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 10:45 AM",
+    "approvalDate": "15/12/2026 10:45 AM",
+    "id": "mxoed1tw5wm83",
+    "createdAt": "15/12/2026 10:45 AM"
   }
 ]
