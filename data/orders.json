@@ -511,5 +511,24 @@
     "approvalDate": "16/12/2026 10:08 AM",
     "id": "mxpsgo3gcbvx4",
     "createdAt": "16/12/2026 10:08 AM"
+  },
+  {
+    "invoice": "1916",
+    "branch": "الرئيسي",
+    "customerId": "mv6woz8ie7egs",
+    "customerPhone": "770272827",
+    "customer": "زكريا جمعان سعيد جنبين",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "16/12/2026 10:32 AM",
+    "approvalDate": "16/12/2026 10:32 AM",
+    "id": "mxptcfv91didv",
+    "createdAt": "16/12/2026 10:32 AM"
   }
 ]
