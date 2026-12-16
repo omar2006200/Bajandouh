@@ -37467,5 +37467,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "15/12/2026 09:11 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1837",
+    "branch": "الرئيسي",
+    "customerId": "mvhpnkhbrajde",
+    "customerPhone": "770360586",
+    "customer": "عمر سالم محمد باوزير",
+    "location": "غيل باوزير",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالله باوزير",
+    "driverPhone": "771317281",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "14/12/2026 07:59 PM",
+    "approvalDate": "13/12/2026 11:40 AM",
+    "id": "mxllf8v0x7hyh",
+    "createdAt": "13/12/2026 11:40 AM",
+    "transferredAt": "13/12/2026 05:02 PM",
+    "transferredBy": "اشرف",
+    "waSentCount": 0,
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "16/12/2026 09:25 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "16/12/2026 09:25 AM",
+    "archivedBy": "المحل"
   }
 ]
