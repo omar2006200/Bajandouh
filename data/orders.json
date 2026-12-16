@@ -376,6 +376,26 @@
     "updatedAt": "15/12/2026 08:06 PM",
     "approvalDate": "15/12/2026 08:06 PM",
     "id": "mxoye8cj3on9h",
-    "createdAt": "15/12/2026 08:06 PM"
+    "createdAt": "15/12/2026 08:06 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1909",
+    "branch": "الرئيسي",
+    "customerId": "c188",
+    "customerPhone": "773465216",
+    "customer": "عمر ابراهيم سبيت صحاليل",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "سلة ملابس + كيس فيه معشرة",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "16/12/2026 09:59 AM",
+    "approvalDate": "16/12/2026 09:59 AM",
+    "id": "mxps60pv223ze",
+    "createdAt": "16/12/2026 09:59 AM"
   }
 ]
