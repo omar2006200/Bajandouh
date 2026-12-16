@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxqfxl042yrw9",
+    "action": "add-customer",
+    "title": "إضافة: صالح عبدالله دحدح",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "16/12/2026 09:05 PM",
+    "ts": 1797444308884,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqfunaclob5q",
     "action": "receipt-received",
     "title": "تأكيد استلام: 01919",
