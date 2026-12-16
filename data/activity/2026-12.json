@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxpqxrvjxchxf",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1837",
+    "description": "العميل: عمر سالم محمد باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 09:25 AM",
+    "ts": 1797402327391,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxpqxlbyhwjny",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 09:25 AM",
+    "ts": 1797402318909,
+    "month": "2026-12"
+  },
+  {
     "id": "mxp0plx998h1f",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1773",
