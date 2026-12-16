@@ -530,5 +530,24 @@
     "approvalDate": "16/12/2026 10:32 AM",
     "id": "mxptcfv91didv",
     "createdAt": "16/12/2026 10:32 AM"
+  },
+  {
+    "invoice": "1917",
+    "branch": "الرئيسي",
+    "customerId": "mvfdywwagw4qe",
+    "customerPhone": "781420289",
+    "customer": "ام سعيد - صفوان احمد بوداحس",
+    "location": "شبوه",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "16/12/2026 11:10 AM",
+    "approvalDate": "16/12/2026 11:10 AM",
+    "id": "mxpuo8fclprwc",
+    "createdAt": "16/12/2026 11:10 AM"
   }
 ]
