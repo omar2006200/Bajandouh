@@ -416,5 +416,24 @@
     "approvalDate": "16/12/2026 10:04 AM",
     "id": "mxpsbctl92na2",
     "createdAt": "16/12/2026 10:04 AM"
+  },
+  {
+    "invoice": "1911",
+    "branch": "الرئيسي",
+    "customerId": "c75",
+    "customerPhone": "730504139",
+    "customer": "ام يوسف سهيل خديجه عوض عمر برعيه",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "16/12/2026 10:05 AM",
+    "approvalDate": "16/12/2026 10:05 AM",
+    "id": "mxpsd9dyvkwiu",
+    "createdAt": "16/12/2026 10:05 AM"
   }
 ]
