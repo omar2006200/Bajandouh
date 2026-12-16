@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxqclfwj5ajas",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1892",
+    "description": "العميل: حفوظ عوض محفوظ فليحان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 07:31 PM",
+    "ts": 1797438703555,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqc4a4oh6s9e",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1918",
