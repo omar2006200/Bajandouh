@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxq726tka6seo",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل انور داؤد عبدالله باداؤد",
+    "type": "success",
+    "time": "16/12/2026 04:56 PM",
+    "ts": 1797429407240,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxoxcx872v7xe",
+    "orderInvoice": "1898"
+  },
+  {
     "id": "mxq6qup4tt13j",
     "title": "نقل طلبات",
     "message": "تم نقل 27 طلب إلى قسم \"التي تم نقلها\"",
@@ -3396,22 +3410,5 @@
     "category": "delivery",
     "orderId": "mxbktmafhldtp",
     "orderInvoice": "1691"
-  },
-  {
-    "id": "mxc3aury6x0cr",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل عمار خالد عوض باحشوان متجر الوتين",
-    "type": "success",
-    "time": "06/12/2026 08:02 PM",
-    "ts": 1796576566606,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mxao3g8coirlt",
-    "orderInvoice": "1678"
   }
 ]
