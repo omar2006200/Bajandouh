@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxqctpq9l46u1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1905",
+    "description": "العميل: ام احمد سبيت بكرى احمد عوض الدحيم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 07:38 PM",
+    "ts": 1797439089537,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqcm6kzog5g1",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1904",
