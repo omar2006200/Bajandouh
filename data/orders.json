@@ -116,7 +116,8 @@
     "updatedAt": "16/12/2026 06:07 PM",
     "approvalDate": "16/12/2026 06:07 PM",
     "id": "mxq9lo6lki3os",
-    "createdAt": "16/12/2026 06:07 PM"
+    "createdAt": "16/12/2026 06:07 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1922",
@@ -135,7 +136,8 @@
     "updatedAt": "16/12/2026 06:11 PM",
     "approvalDate": "16/12/2026 06:11 PM",
     "id": "mxq9qqeo3jy8m",
-    "createdAt": "16/12/2026 06:11 PM"
+    "createdAt": "16/12/2026 06:11 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1923",
@@ -154,6 +156,26 @@
     "updatedAt": "16/12/2026 06:14 PM",
     "approvalDate": "16/12/2026 06:14 PM",
     "id": "mxq9u66uolyvd",
-    "createdAt": "16/12/2026 06:14 PM"
+    "createdAt": "16/12/2026 06:14 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1925",
+    "branch": "الرئيسي",
+    "customerId": "c166",
+    "customerPhone": "771976610",
+    "customer": "ام عبدالله بانبوع",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر تابع للفاتورة السابقه",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 06:30 PM",
+    "approvalDate": "16/12/2026 06:30 PM",
+    "id": "mxqaegy8ftwru",
+    "createdAt": "16/12/2026 06:30 PM"
   }
 ]
