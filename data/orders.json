@@ -435,5 +435,24 @@
     "approvalDate": "16/12/2026 10:05 AM",
     "id": "mxpsd9dyvkwiu",
     "createdAt": "16/12/2026 10:05 AM"
+  },
+  {
+    "invoice": "1912",
+    "branch": "الرئيسي",
+    "customerId": "c67",
+    "customerPhone": "770225101",
+    "customer": "ام سالم الدموني",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "16/12/2026 10:06 AM",
+    "approvalDate": "16/12/2026 10:06 AM",
+    "id": "mxpsee9c0wdxj",
+    "createdAt": "16/12/2026 10:06 AM"
   }
 ]
