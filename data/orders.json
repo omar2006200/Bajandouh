@@ -80,7 +80,7 @@
     "waSentCount": 0
   },
   {
-    "invoice": "221114",
+    "invoice": "1920",
     "branch": "الرئيسي",
     "customerId": "c166",
     "customerPhone": "771976610",
@@ -92,10 +92,11 @@
     "driverPhone": "733853185",
     "notes": "كيسين 2",
     "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "16/12/2026 05:54 PM",
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 06:06 PM",
     "approvalDate": "16/12/2026 05:54 PM",
     "id": "mxq93wyytii33",
-    "createdAt": "16/12/2026 05:54 PM"
+    "createdAt": "16/12/2026 05:54 PM",
+    "waSentCount": 0
   }
 ]
