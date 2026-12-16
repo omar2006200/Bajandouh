@@ -78,5 +78,24 @@
     "id": "mxnhozmruflff",
     "createdAt": "14/12/2026 07:31 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "221114",
+    "branch": "الرئيسي",
+    "customerId": "c166",
+    "customerPhone": "771976610",
+    "customer": "ام عبدالله بانبوع",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "16/12/2026 05:54 PM",
+    "approvalDate": "16/12/2026 05:54 PM",
+    "id": "mxq93wyytii33",
+    "createdAt": "16/12/2026 05:54 PM"
   }
 ]
