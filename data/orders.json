@@ -576,7 +576,7 @@
     "customerPhone": "782239682",
     "customer": "ام مروى",
     "location": "",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "المحل",
     "driver": "",
     "driverPhone": "",
@@ -584,7 +584,7 @@
     "customData": {},
     "lastEditBy": "اشرف",
     "updatedAt": "16/12/2026 11:26 AM",
-    "approvalDate": "",
+    "approvalDate": "16/12/2026 11:26 AM",
     "id": "mxpv8z1g4hk2d",
     "createdAt": "16/12/2026 11:26 AM"
   }
