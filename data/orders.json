@@ -176,6 +176,26 @@
     "updatedAt": "16/12/2026 06:30 PM",
     "approvalDate": "16/12/2026 06:30 PM",
     "id": "mxqaegy8ftwru",
-    "createdAt": "16/12/2026 06:30 PM"
+    "createdAt": "16/12/2026 06:30 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1926",
+    "branch": "الرئيسي",
+    "customerId": "mw6llr3vw2704",
+    "customerPhone": "774167062",
+    "customer": "نور علي الذلول",
+    "location": "المهره",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 07:43 PM",
+    "approvalDate": "16/12/2026 07:43 PM",
+    "id": "mxqd02cvq2mqu",
+    "createdAt": "16/12/2026 07:43 PM"
   }
 ]
