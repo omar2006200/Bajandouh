@@ -3366,22 +3366,5 @@
     "category": "delivery",
     "orderId": "mxbkpkuv7n076",
     "orderInvoice": "1688"
-  },
-  {
-    "id": "mxdb3wv39slf8",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام عبدالله الحمومي",
-    "type": "success",
-    "time": "07/12/2026 04:29 PM",
-    "ts": 1796650145823,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mxao8i4ljwubf",
-    "orderInvoice": "1681"
   }
 ]
