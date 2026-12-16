@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxqerev2h0kfb",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1913",
+    "description": "العميل: ام سجى باحبارة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 08:32 PM",
+    "ts": 1797442341374,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqdfegj02ofs",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1899",
