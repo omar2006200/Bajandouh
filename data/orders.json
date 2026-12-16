@@ -216,5 +216,24 @@
     "approvalDate": "16/12/2026 07:45 PM",
     "id": "mxqd2swzth3ba",
     "createdAt": "16/12/2026 07:45 PM"
+  },
+  {
+    "invoice": "1929",
+    "branch": "الرئيسي",
+    "customerId": "mv22hw9z6p81s",
+    "customerPhone": "776866318",
+    "customer": "سامي ابوبكر احمد  باسلامة",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "سله",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 07:46 PM",
+    "approvalDate": "16/12/2026 07:46 PM",
+    "id": "mxqd4h7znlifh",
+    "createdAt": "16/12/2026 07:46 PM"
   }
 ]
