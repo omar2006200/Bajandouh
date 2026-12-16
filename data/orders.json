@@ -117,5 +117,24 @@
     "approvalDate": "16/12/2026 06:07 PM",
     "id": "mxq9lo6lki3os",
     "createdAt": "16/12/2026 06:07 PM"
+  },
+  {
+    "invoice": "1922",
+    "branch": "الرئيسي",
+    "customerId": "mw0e3s9ulsr5r",
+    "customerPhone": "772074431",
+    "customer": "عمر سعيد المعاري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 06:11 PM",
+    "approvalDate": "16/12/2026 06:11 PM",
+    "id": "mxq9qqeo3jy8m",
+    "createdAt": "16/12/2026 06:11 PM"
   }
 ]
