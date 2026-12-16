@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxqfunaclob5q",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 01919",
+    "description": "العميل: ام اشواق",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 09:02 PM",
+    "ts": 1797444171876,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqfoy9uz0ydq",
     "action": "add-order",
     "title": "طلب جديد: 1931",
