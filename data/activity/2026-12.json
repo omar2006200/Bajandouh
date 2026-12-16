@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxq6twoqfad62",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1847",
+    "description": "العميل: ام ريتاج باعشن",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 04:50 PM",
+    "ts": 1797429020858,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxq6qgde08221",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 04:47 PM",
+    "ts": 1797428859746,
+    "month": "2026-12"
+  },
+  {
     "id": "mxpvb3irtm82p",
     "action": "add-order",
     "title": "طلب جديد: 221113",
