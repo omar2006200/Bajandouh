@@ -473,5 +473,24 @@
     "approvalDate": "16/12/2026 10:06 AM",
     "id": "mxpsf6or59l91",
     "createdAt": "16/12/2026 10:06 AM"
+  },
+  {
+    "invoice": "1914",
+    "branch": "الرئيسي",
+    "customerId": "mvqe8qsnaezbq",
+    "customerPhone": "778965527",
+    "customer": "متجر بيت الاناقة",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عمر باجندوح",
+    "driverPhone": "لايوجد",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "16/12/2026 10:07 AM",
+    "approvalDate": "16/12/2026 10:07 AM",
+    "id": "mxpsfvor5aigd",
+    "createdAt": "16/12/2026 10:07 AM"
   }
 ]
