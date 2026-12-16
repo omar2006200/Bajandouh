@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxqgs0kr4j5qz",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1871",
+    "description": "العميل: متجر نور الكثيري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 09:28 PM",
+    "ts": 1797445728747,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqg1pg0ov2nw",
     "action": "add-order",
     "title": "طلب جديد: 1934",
