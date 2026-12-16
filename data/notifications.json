@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxqbx4m1hb3ot",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام يوسف العمودي",
+    "type": "success",
+    "time": "16/12/2026 07:12 PM",
+    "ts": 1797437569177,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxniiwat1oqw9",
+    "orderInvoice": "1880"
+  },
+  {
     "id": "mxqbx2xu8hzfy",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام يوسف العمودي",
