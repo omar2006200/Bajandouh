@@ -37521,5 +37521,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "16/12/2026 04:50 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1898",
+    "branch": "الرئيسي",
+    "customerId": "mxoxcstfrx0c1",
+    "customerPhone": "778795382",
+    "customer": "انور داؤد عبدالله باداؤد",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 07:37 PM",
+    "approvalDate": "15/12/2026 07:37 PM",
+    "id": "mxoxcx872v7xe",
+    "createdAt": "15/12/2026 07:37 PM",
+    "waSentCount": 0,
+    "transferredAt": "16/12/2026 04:47 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "16/12/2026 04:56 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "16/12/2026 04:56 PM",
+    "archivedBy": "المحل"
   }
 ]
