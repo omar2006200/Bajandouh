@@ -136,5 +136,24 @@
     "approvalDate": "16/12/2026 06:11 PM",
     "id": "mxq9qqeo3jy8m",
     "createdAt": "16/12/2026 06:11 PM"
+  },
+  {
+    "invoice": "1923",
+    "branch": "الرئيسي",
+    "customerId": "mvxfxiekvd3mg",
+    "customerPhone": "780839812",
+    "customer": "سعيد مبارك سعيد وصيلان",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيسين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 06:14 PM",
+    "approvalDate": "16/12/2026 06:14 PM",
+    "id": "mxq9u66uolyvd",
+    "createdAt": "16/12/2026 06:14 PM"
   }
 ]
