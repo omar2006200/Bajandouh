@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxq726tkm0x50",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1898",
+    "description": "العميل: انور داؤد عبدالله باداؤد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 04:56 PM",
+    "ts": 1797429407240,
+    "month": "2026-12"
+  },
+  {
     "id": "mxq6qup3fdnuz",
     "action": "move-transferred",
     "title": "نقل 27 طلب",
