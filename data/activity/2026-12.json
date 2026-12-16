@@ -1,5 +1,41 @@
 [
   {
+    "id": "mxqa3q8zgomxi",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1908",
+    "description": "العميل: سعيد صالح سعيد هلال",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 06:21 PM",
+    "ts": 1797434517923,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxqa3jarvoe7f",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1909",
+    "description": "العميل: عمر ابراهيم سبيت صحاليل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 06:21 PM",
+    "ts": 1797434508915,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxqa3a1vkhat5",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1874",
+    "description": "العميل: ام سعيد فهد الكثيري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 06:21 PM",
+    "ts": 1797434496931,
+    "month": "2026-12"
+  },
+  {
     "id": "mxq9u66uxyob3",
     "action": "add-order",
     "title": "طلب جديد: 1923",
