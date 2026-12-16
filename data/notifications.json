@@ -8,7 +8,9 @@
     "ts": 1797402327391,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxllf8v0x7hyh",
     "orderInvoice": "1837"
