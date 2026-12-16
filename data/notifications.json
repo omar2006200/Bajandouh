@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxqa6r8agfs2r",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل زكريا جمعان سعيد جنبين",
+    "type": "success",
+    "time": "16/12/2026 06:24 PM",
+    "ts": 1797434659162,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxptcfv91didv",
+    "orderInvoice": "1916"
+  },
+  {
     "id": "mxqa6jkc4yg48",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل سالم طلال بن عمرون",
