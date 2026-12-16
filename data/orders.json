@@ -276,6 +276,26 @@
     "updatedAt": "16/12/2026 08:58 PM",
     "approvalDate": "16/12/2026 08:58 PM",
     "id": "mxqfoy9tgfc4f",
-    "createdAt": "16/12/2026 08:58 PM"
+    "createdAt": "16/12/2026 08:58 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1932",
+    "branch": "الرئيسي",
+    "customerId": "mxqfxl049zgq4",
+    "customerPhone": "73718973",
+    "customer": "صالح عبدالله دحدح",
+    "location": "وادي العين",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 09:05 PM",
+    "approvalDate": "",
+    "id": "mxqfxtooafqho",
+    "createdAt": "16/12/2026 09:05 PM"
   }
 ]
