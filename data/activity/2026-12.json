@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxqcm6kzog5g1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1904",
+    "description": "العميل: متجر ميلا ترند",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 07:32 PM",
+    "ts": 1797438738131,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqclfwj5ajas",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1892",
