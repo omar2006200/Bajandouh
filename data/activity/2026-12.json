@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxqc4a4oh6s9e",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1918",
+    "description": "العميل: رامي علي  عبيد باسلوم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "16/12/2026 07:18 PM",
+    "ts": 1797437902920,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqbx4m1685ne",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1880",
