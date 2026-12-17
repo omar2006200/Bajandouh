@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxrruxxwafz1q",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1945",
+    "description": "العميل: ام يحيى بفلح",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "17/12/2026 07:26 PM",
+    "ts": 1797524807252,
+    "month": "2026-12"
+  },
+  {
     "id": "mxrru9hnjdldy",
     "action": "move-transferred",
     "title": "نقل 2 طلب",
