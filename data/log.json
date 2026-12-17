@@ -38518,7 +38518,8 @@
     "receiptUpdatedAt": "17/12/2026 07:26 PM",
     "receiptUpdatedBy": "عمر باحسين",
     "archivedAt": "17/12/2026 07:26 PM",
-    "archivedBy": "عمر باحسين"
+    "archivedBy": "عمر باحسين",
+    "waSentCount": 0
   },
   {
     "invoice": "1853",
@@ -38546,5 +38547,32 @@
     "receiptUpdatedBy": "عمر باحسين",
     "archivedAt": "17/12/2026 07:27 PM",
     "archivedBy": "عمر باحسين"
+  },
+  {
+    "invoice": "1929",
+    "branch": "الرئيسي",
+    "customerId": "mv22hw9z6p81s",
+    "customerPhone": "776866318",
+    "customer": "سامي ابوبكر احمد  باسلامة",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "سله",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 07:46 PM",
+    "approvalDate": "16/12/2026 07:46 PM",
+    "id": "mxqd4h7znlifh",
+    "createdAt": "16/12/2026 07:46 PM",
+    "waSentCount": 0,
+    "transferredAt": "17/12/2026 05:03 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "17/12/2026 07:36 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "17/12/2026 07:36 PM",
+    "archivedBy": "المحل"
   }
 ]
