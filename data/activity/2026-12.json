@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxrulhor0t33b",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1939",
+    "description": "العميل: فرج عمر فرج بامطرف",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 08:43 PM",
+    "ts": 1797529405131,
+    "month": "2026-12"
+  },
+  {
     "id": "mxru78tqcpytf",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1936",
