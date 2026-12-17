@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxrnde6iicemt",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1938",
+    "description": "العميل: روان الحامي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 05:21 PM",
+    "ts": 1797517270026,
+    "month": "2026-12"
+  },
+  {
     "id": "mxrmqg5ofkqjf",
     "action": "move-transferred",
     "title": "نقل 21 طلب",
