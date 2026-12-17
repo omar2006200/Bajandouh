@@ -78,5 +78,24 @@
     "id": "mxnhozmruflff",
     "createdAt": "14/12/2026 07:31 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "1944",
+    "branch": "الرئيسي",
+    "customerId": "c35",
+    "customerPhone": "770401449",
+    "customer": "ام عبدالرحيم المسجدي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس+ ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "17/12/2026 06:45 PM",
+    "approvalDate": "17/12/2026 06:45 PM",
+    "id": "mxrqe9se1su4t",
+    "createdAt": "17/12/2026 06:45 PM"
   }
 ]
