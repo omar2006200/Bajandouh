@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxrruxxw6izrg",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام يحيى بفلح",
+    "type": "success",
+    "time": "17/12/2026 07:26 PM",
+    "ts": 1797524807252,
+    "createdBy": "عمر باحسين",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxrr3q2kga3tw",
+    "orderInvoice": "1945"
+  },
+  {
     "id": "mxrru9hvz8dou",
     "title": "نقل طلبات",
     "message": "تم نقل 2 طلب إلى قسم \"التي تم نقلها\"",
@@ -3378,22 +3392,5 @@
     "category": "delivery",
     "orderId": "mxd0mscfjv7ws",
     "orderInvoice": "1713"
-  },
-  {
-    "id": "mxehznodk0sco",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل متجر ميم ستور مريم حسين سالم",
-    "type": "success",
-    "time": "08/12/2026 12:29 PM",
-    "ts": 1796722170781,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "1",
-      "عمر باحسين"
-    ],
-    "category": "delivery",
-    "orderId": "mxd0s148zr9bc",
-    "orderInvoice": "1717"
   }
 ]
