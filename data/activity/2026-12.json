@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxruyva0szqon",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1932",
+    "description": "العميل: صالح عبدالله دحدح",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 08:53 PM",
+    "ts": 1797530029272,
+    "month": "2026-12"
+  },
+  {
     "id": "mxrulhor0t33b",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1939",
