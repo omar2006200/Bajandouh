@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxrrvjrak4tun",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1853",
+    "description": "العميل: ام نواف بن مخاشن",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "17/12/2026 07:27 PM",
+    "ts": 1797524835526,
+    "month": "2026-12"
+  },
+  {
     "id": "mxrruxxwafz1q",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1945",
