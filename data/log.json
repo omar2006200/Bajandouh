@@ -38304,5 +38304,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "17/12/2026 10:53 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1938",
+    "branch": "الرئيسي",
+    "customerId": "mxr954shxb3lf",
+    "customerPhone": "774810367",
+    "customer": "روان الحامي",
+    "location": "الحامي",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "17/12/2026 10:43 AM",
+    "approvalDate": "17/12/2026 10:43 AM",
+    "id": "mxr95cwe8odcw",
+    "createdAt": "17/12/2026 10:43 AM",
+    "waSentCount": 0,
+    "transferredAt": "17/12/2026 05:03 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "17/12/2026 05:21 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "17/12/2026 05:21 PM",
+    "archivedBy": "المحل"
   }
 ]
