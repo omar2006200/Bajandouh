@@ -8,7 +8,9 @@
     "ts": 1797525441469,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxqd6wh9alems",
     "orderInvoice": "1930"
@@ -22,7 +24,9 @@
     "ts": 1797525397478,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxq9u66uolyvd",
     "orderInvoice": "1923"
@@ -36,7 +40,9 @@
     "ts": 1797525386302,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxqd4h7znlifh",
     "orderInvoice": "1929"
