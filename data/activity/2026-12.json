@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxrs8jb1mzd5p",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1930",
+    "description": "العميل: ام ايوب باحمبص",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 07:37 PM",
+    "ts": 1797525441469,
+    "month": "2026-12"
+  },
+  {
     "id": "mxrs7ld2azabv",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1923",
