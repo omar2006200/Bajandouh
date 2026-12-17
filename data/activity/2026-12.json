@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxrtwoqw6j7xi",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1937",
+    "description": "العميل: محمد الواحدي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 08:24 PM",
+    "ts": 1797528247880,
+    "month": "2026-12"
+  },
+  {
     "id": "mxrs8jb1mzd5p",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1930",
