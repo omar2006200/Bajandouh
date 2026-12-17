@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxrow72vj6ezy",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1885",
+    "description": "العميل: ام بركة العكبري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 06:03 PM",
+    "ts": 1797519826903,
+    "month": "2026-12"
+  },
+  {
     "id": "mxrndv0k556pe",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1921",
