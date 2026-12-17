@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxrru9hvz8dou",
+    "title": "نقل طلبات",
+    "message": "تم نقل 2 طلب إلى قسم \"التي تم نقلها\"",
+    "type": "info",
+    "time": "17/12/2026 07:26 PM",
+    "ts": 1797524775571,
+    "createdBy": "عمر باحسين",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": null,
+    "orderInvoice": null
+  },
+  {
     "id": "mxrqgwrnog1m9",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل محمد يحيى علي الكلدي",
@@ -3356,23 +3370,5 @@
     "category": "delivery",
     "orderId": "mxd0s148zr9bc",
     "orderInvoice": "1717"
-  },
-  {
-    "id": "mxeg4w3y0ssb3",
-    "title": "نقل طلبات",
-    "message": "تم نقل 19 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "08/12/2026 11:37 AM",
-    "ts": 1796719055758,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "المحل",
-      "1",
-      "عمر باحسين"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
