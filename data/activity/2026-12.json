@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxr7316eqvupq",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1884",
+    "description": "العميل: ام عبيد عمر باموسى - الغليلة -774588012",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 09:45 AM",
+    "ts": 1797489912758,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxr70mdmgrv2f",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 09:43 AM",
+    "ts": 1797489800266,
+    "month": "2026-12"
+  },
+  {
     "id": "mxqgs0kr4j5qz",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1871",
