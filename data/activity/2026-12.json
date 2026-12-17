@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxr80qf1cgqia",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1917",
+    "description": "العميل: ام سعيد - صفوان احمد بوداحس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 10:11 AM",
+    "ts": 1797491485117,
+    "month": "2026-12"
+  },
+  {
     "id": "mxr7316eqvupq",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1884",
