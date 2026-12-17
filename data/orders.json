@@ -296,7 +296,8 @@
     "updatedAt": "16/12/2026 09:07 PM",
     "approvalDate": "16/12/2026 09:07 PM",
     "id": "mxqfxtooafqho",
-    "createdAt": "16/12/2026 09:05 PM"
+    "createdAt": "16/12/2026 09:05 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1933",
@@ -315,7 +316,8 @@
     "updatedAt": "16/12/2026 09:06 PM",
     "approvalDate": "16/12/2026 09:06 PM",
     "id": "mxqfzcxz77gyo",
-    "createdAt": "16/12/2026 09:06 PM"
+    "createdAt": "16/12/2026 09:06 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1934",
@@ -334,6 +336,26 @@
     "updatedAt": "16/12/2026 09:08 PM",
     "approvalDate": "16/12/2026 09:08 PM",
     "id": "mxqg1pg0kitbr",
-    "createdAt": "16/12/2026 09:08 PM"
+    "createdAt": "16/12/2026 09:08 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1935",
+    "branch": "الرئيسي",
+    "customerId": "mvc4cjjmlvqnk",
+    "customerPhone": "735989038",
+    "customer": "محمد ماجد سليمان الجعيدي - خالد بن حترش",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "17/12/2026 10:36 AM",
+    "approvalDate": "17/12/2026 10:36 AM",
+    "id": "mxr8xgna49c15",
+    "createdAt": "17/12/2026 10:36 AM"
   }
 ]
