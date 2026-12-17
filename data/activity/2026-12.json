@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxrndv0k556pe",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1921",
+    "description": "العميل: ام محمد منيف محمد فرج سالم بادباه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "17/12/2026 05:21 PM",
+    "ts": 1797517291844,
+    "month": "2026-12"
+  },
+  {
     "id": "mxrnde6iicemt",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1938",
