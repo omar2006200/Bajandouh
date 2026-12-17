@@ -76,6 +76,26 @@
     "updatedAt": "17/12/2026 06:45 PM",
     "approvalDate": "17/12/2026 06:45 PM",
     "id": "mxrqe9se1su4t",
-    "createdAt": "17/12/2026 06:45 PM"
+    "createdAt": "17/12/2026 06:45 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1945",
+    "branch": "الرئيسي",
+    "customerId": "mvcjb13aeka7h",
+    "customerPhone": "770562391",
+    "customer": "ام يحيى بفلح",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيسين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "17/12/2026 07:05 PM",
+    "approvalDate": "17/12/2026 07:05 PM",
+    "id": "mxrr3q2kga3tw",
+    "createdAt": "17/12/2026 07:05 PM"
   }
 ]
