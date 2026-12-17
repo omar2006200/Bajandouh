@@ -154,5 +154,24 @@
     "approvalDate": "17/12/2026 07:23 PM",
     "id": "mxrrq61vlvvjs",
     "createdAt": "17/12/2026 07:23 PM"
+  },
+  {
+    "invoice": "1950",
+    "branch": "الرئيسي",
+    "customerId": "mxrrtfl83a5kp",
+    "customerPhone": "739830989",
+    "customer": "ام خالد صالح المشجري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "17/12/2026 07:25 PM",
+    "approvalDate": "17/12/2026 07:25 PM",
+    "id": "mxrrtrkzpga10",
+    "createdAt": "17/12/2026 07:25 PM"
   }
 ]
