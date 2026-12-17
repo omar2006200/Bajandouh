@@ -356,7 +356,8 @@
     "updatedAt": "17/12/2026 10:36 AM",
     "approvalDate": "17/12/2026 10:36 AM",
     "id": "mxr8xgna49c15",
-    "createdAt": "17/12/2026 10:36 AM"
+    "createdAt": "17/12/2026 10:36 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1936",
@@ -375,7 +376,8 @@
     "updatedAt": "17/12/2026 10:38 AM",
     "approvalDate": "17/12/2026 10:38 AM",
     "id": "mxr8zc2xs0utm",
-    "createdAt": "17/12/2026 10:38 AM"
+    "createdAt": "17/12/2026 10:38 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1937",
@@ -394,7 +396,8 @@
     "updatedAt": "17/12/2026 10:41 AM",
     "approvalDate": "17/12/2026 10:41 AM",
     "id": "mxr92yfuvfszk",
-    "createdAt": "17/12/2026 10:41 AM"
+    "createdAt": "17/12/2026 10:41 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1938",
@@ -413,7 +416,8 @@
     "updatedAt": "17/12/2026 10:43 AM",
     "approvalDate": "17/12/2026 10:43 AM",
     "id": "mxr95cwe8odcw",
-    "createdAt": "17/12/2026 10:43 AM"
+    "createdAt": "17/12/2026 10:43 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1939",
@@ -432,7 +436,8 @@
     "updatedAt": "17/12/2026 10:46 AM",
     "approvalDate": "17/12/2026 10:46 AM",
     "id": "mxr9a266kxeoc",
-    "createdAt": "17/12/2026 10:46 AM"
+    "createdAt": "17/12/2026 10:46 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1940",
@@ -451,7 +456,8 @@
     "updatedAt": "17/12/2026 10:49 AM",
     "approvalDate": "17/12/2026 10:49 AM",
     "id": "mxr9d7smtlb1c",
-    "createdAt": "17/12/2026 10:49 AM"
+    "createdAt": "17/12/2026 10:49 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1941",
@@ -470,6 +476,26 @@
     "updatedAt": "17/12/2026 10:50 AM",
     "approvalDate": "17/12/2026 10:50 AM",
     "id": "mxr9ewdqduneq",
-    "createdAt": "17/12/2026 10:50 AM"
+    "createdAt": "17/12/2026 10:50 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1942",
+    "branch": "الرئيسي",
+    "customerId": "mx1kjddb4o4h8",
+    "customerPhone": "739265378",
+    "customer": "ولاية ناجي محمد",
+    "location": "حجر المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "17/12/2026 10:52 AM",
+    "approvalDate": "17/12/2026 10:52 AM",
+    "id": "mxr9h4l3gklhj",
+    "createdAt": "17/12/2026 10:52 AM"
   }
 ]
