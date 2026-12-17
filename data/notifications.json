@@ -3374,23 +3374,5 @@
     "category": "delivery",
     "orderId": null,
     "orderInvoice": null
-  },
-  {
-    "id": "mxefpdb5d5et3",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ريفان",
-    "type": "success",
-    "time": "08/12/2026 11:25 AM",
-    "ts": 1796718331553,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "المحل",
-      "1",
-      "عمر باحسين"
-    ],
-    "category": "delivery",
-    "orderId": "mxdezw2xi8d5r",
-    "orderInvoice": "1718"
   }
 ]
