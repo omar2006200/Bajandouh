@@ -941,28 +941,5 @@
     "transferredAt": "17/12/2026 05:03 PM",
     "transferredBy": "اشرف",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "1853",
-    "branch": "الرئيسي",
-    "customerId": "mw614zmbyvfaq",
-    "customerPhone": "779498105",
-    "customer": "ام نواف بن مخاشن",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "17/12/2026 06:45 PM",
-    "approvalDate": "13/12/2026 08:41 PM",
-    "id": "mxm4rxosaqy9w",
-    "createdAt": "13/12/2026 08:41 PM",
-    "waSentCount": 0,
-    "transferredAt": "17/12/2026 07:26 PM",
-    "transferredBy": "عمر باحسين",
-    "receiptStatus": "لا"
   }
 ]
