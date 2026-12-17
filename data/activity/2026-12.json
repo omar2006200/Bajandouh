@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxr954shhy4qy",
+    "action": "add-customer",
+    "title": "إضافة: روان الحامي",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "17/12/2026 10:42 AM",
+    "ts": 1797493369985,
+    "month": "2026-12"
+  },
+  {
     "id": "mxr92yfurcbvo",
     "action": "add-order",
     "title": "طلب جديد: 1937",
