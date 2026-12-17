@@ -452,5 +452,24 @@
     "approvalDate": "17/12/2026 10:49 AM",
     "id": "mxr9d7smtlb1c",
     "createdAt": "17/12/2026 10:49 AM"
+  },
+  {
+    "invoice": "1941",
+    "branch": "الرئيسي",
+    "customerId": "mv2jmue1xwsz3",
+    "customerPhone": "775523303",
+    "customer": "ام امير حي الزراعة",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "17/12/2026 10:50 AM",
+    "approvalDate": "17/12/2026 10:50 AM",
+    "id": "mxr9ewdqduneq",
+    "createdAt": "17/12/2026 10:50 AM"
   }
 ]
