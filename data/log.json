@@ -38277,5 +38277,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "17/12/2026 10:11 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1891",
+    "branch": "الرئيسي",
+    "customerId": "mve4dn1vnf48o",
+    "customerPhone": "781934704",
+    "customer": "خالد احمد محمد عتش",
+    "location": "شبوه/ عزان",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "15/12/2026 11:19 AM",
+    "approvalDate": "15/12/2026 11:19 AM",
+    "id": "mxofketbun208",
+    "createdAt": "15/12/2026 11:19 AM",
+    "waSentCount": 0,
+    "transferredAt": "15/12/2026 04:39 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "17/12/2026 10:53 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "17/12/2026 10:53 AM",
+    "archivedBy": "المحل"
   }
 ]
