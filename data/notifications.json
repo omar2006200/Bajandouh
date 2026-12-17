@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxrmqg5ozuwlb",
+    "title": "نقل طلبات",
+    "message": "تم نقل 21 طلب إلى قسم \"التي تم نقلها\"",
+    "type": "info",
+    "time": "17/12/2026 05:03 PM",
+    "ts": 1797516199500,
+    "createdBy": "اشرف",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": null,
+    "orderInvoice": null
+  },
+  {
     "id": "mxr9isenmb8s9",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل خالد احمد محمد عتش",
@@ -3374,23 +3388,6 @@
     "type": "success",
     "time": "08/12/2026 01:12 AM",
     "ts": 1796681563663,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "المحل",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mwhzt6t9kj6ka",
-    "orderInvoice": "1250"
-  },
-  {
-    "id": "mxdtqga51s9l5",
-    "title": "إلغاء استلام",
-    "message": "تم إلغاء استلام الطلب للعميل موده محمد سونيا محمد صالح",
-    "type": "warning",
-    "time": "08/12/2026 01:10 AM",
-    "ts": 1796681430509,
     "createdBy": "عمر باحسين",
     "deletedBy": [],
     "readBy": [
