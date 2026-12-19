@@ -77,5 +77,24 @@
     "approvalDate": "19/12/2026 06:10 PM",
     "id": "mxuk1051xk07q",
     "createdAt": "19/12/2026 06:10 PM"
+  },
+  {
+    "invoice": "1968",
+    "branch": "الرئيسي",
+    "customerId": "muzl8ygf4is6x",
+    "customerPhone": "733372948",
+    "customer": "متجر شيماء - شيماء عبدالكريم باقحوم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "19/12/2026 06:15 PM",
+    "approvalDate": "19/12/2026 06:15 PM",
+    "id": "mxuk6hw20dcli",
+    "createdAt": "19/12/2026 06:15 PM"
   }
 ]
