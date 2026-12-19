@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxu6jl2zvuy3o",
+    "action": "change-status",
+    "title": "تغيير حالة: 1835",
+    "description": "قيد التجهيز → جاهز",
+    "type": "info",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "19/12/2026 11:53 AM",
+    "ts": 1797670403963,
+    "month": "2026-12"
+  },
+  {
     "id": "mxu5zxh67d5ep",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1794",
