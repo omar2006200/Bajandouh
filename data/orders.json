@@ -406,5 +406,24 @@
     "approvalDate": "19/12/2026 11:36 AM",
     "id": "mxu5xt9mlgr3p",
     "createdAt": "19/12/2026 11:36 AM"
+  },
+  {
+    "invoice": "1963",
+    "branch": "الرئيسي",
+    "customerId": "c154",
+    "customerPhone": "",
+    "customer": "همسة فجر اماني سالم محمد باوزير",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالله باوزير",
+    "driverPhone": "771317281",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:58 AM",
+    "approvalDate": "19/12/2026 11:58 AM",
+    "id": "mxu6pz4ejrzxi",
+    "createdAt": "19/12/2026 11:58 AM"
   }
 ]
