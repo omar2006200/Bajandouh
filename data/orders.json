@@ -96,7 +96,8 @@
     "updatedAt": "17/12/2026 07:15 PM",
     "approvalDate": "17/12/2026 07:15 PM",
     "id": "mxrrfy04m7d34",
-    "createdAt": "17/12/2026 07:15 PM"
+    "createdAt": "17/12/2026 07:15 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1947",
@@ -115,7 +116,8 @@
     "updatedAt": "17/12/2026 07:17 PM",
     "approvalDate": "17/12/2026 07:17 PM",
     "id": "mxrrjave8usdy",
-    "createdAt": "17/12/2026 07:17 PM"
+    "createdAt": "17/12/2026 07:17 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1948",
@@ -134,7 +136,8 @@
     "updatedAt": "17/12/2026 07:22 PM",
     "approvalDate": "17/12/2026 07:22 PM",
     "id": "mxrrodua13ct9",
-    "createdAt": "17/12/2026 07:21 PM"
+    "createdAt": "17/12/2026 07:21 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1949",
@@ -153,7 +156,8 @@
     "updatedAt": "17/12/2026 07:23 PM",
     "approvalDate": "17/12/2026 07:23 PM",
     "id": "mxrrq61vlvvjs",
-    "createdAt": "17/12/2026 07:23 PM"
+    "createdAt": "17/12/2026 07:23 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1950",
@@ -172,6 +176,26 @@
     "updatedAt": "17/12/2026 07:25 PM",
     "approvalDate": "17/12/2026 07:25 PM",
     "id": "mxrrtrkzpga10",
-    "createdAt": "17/12/2026 07:25 PM"
+    "createdAt": "17/12/2026 07:25 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1951",
+    "branch": "الرئيسي",
+    "customerId": "c151",
+    "customerPhone": "",
+    "customer": "ام محمد عبدالرحمن محمد باشامخة",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالله باوزير",
+    "driverPhone": "771317281",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:24 AM",
+    "approvalDate": "19/12/2026 11:24 AM",
+    "id": "mxu5iuwf00feh",
+    "createdAt": "19/12/2026 11:24 AM"
   }
 ]
