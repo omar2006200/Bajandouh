@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxujg69p6wiwo",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1914",
+    "description": "العميل: متجر بيت الاناقة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 05:54 PM",
+    "ts": 1797692079805,
+    "month": "2026-12"
+  },
+  {
     "id": "mxujdmidt54vs",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1956",
