@@ -195,5 +195,24 @@
     "approvalDate": "19/12/2026 06:43 PM",
     "id": "mxul7kta5a2g4",
     "createdAt": "19/12/2026 06:43 PM"
+  },
+  {
+    "invoice": "1974",
+    "branch": "الرئيسي",
+    "customerId": "mv4wruop6peb1",
+    "customerPhone": "781197991",
+    "customer": "ام الياس يونس بامكاندو",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "19/12/2026 06:44 PM",
+    "approvalDate": "19/12/2026 06:44 PM",
+    "id": "mxul8w801ah7b",
+    "createdAt": "19/12/2026 06:44 PM"
   }
 ]
