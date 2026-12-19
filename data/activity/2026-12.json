@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxujkivo2lz7e",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1875",
+    "description": "العميل: عمر منصور حسن باشقير",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "19/12/2026 05:58 PM",
+    "ts": 1797692282772,
+    "month": "2026-12"
+  },
+  {
     "id": "mxujg69p6wiwo",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1914",
