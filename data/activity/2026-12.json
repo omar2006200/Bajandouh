@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxu5zxh67d5ep",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1794",
+    "description": "العميل: رامي سعيد عمر بادبيان",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "19/12/2026 11:38 AM",
+    "ts": 1797669486906,
+    "month": "2026-12"
+  },
+  {
     "id": "mxu5yziwqmb4i",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1935",
