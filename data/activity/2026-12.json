@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxui7uwxjk2o0",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1959",
+    "description": "العميل: ام عبدالحليم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 05:20 PM",
+    "ts": 1797690012225,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxui7nr5hmsou",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1947",
+    "description": "العميل: رجب الحضرمي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 05:20 PM",
+    "ts": 1797690002945,
+    "month": "2026-12"
+  },
+  {
     "id": "mxuhh9ouqumtx",
     "action": "move-transferred",
     "title": "نقل 22 طلب",
