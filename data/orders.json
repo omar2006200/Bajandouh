@@ -273,5 +273,24 @@
     "approvalDate": "19/12/2026 11:28 AM",
     "id": "mxu5o6ohcj7gq",
     "createdAt": "19/12/2026 11:28 AM"
+  },
+  {
+    "invoice": "1956",
+    "branch": "الرئيسي",
+    "customerId": "c19",
+    "customerPhone": "737569919",
+    "customer": "متجر نور الكثيري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:29 AM",
+    "approvalDate": "19/12/2026 11:29 AM",
+    "id": "mxu5owgto81rd",
+    "createdAt": "19/12/2026 11:29 AM"
   }
 ]
