@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxui7nr558mu5",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل رجب الحضرمي",
+    "type": "success",
+    "time": "19/12/2026 05:20 PM",
+    "ts": 1797690002945,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxrrjave8usdy",
+    "orderInvoice": "1947"
+  },
+  {
     "id": "mxuhh9ou0ie3t",
     "title": "نقل طلبات",
     "message": "تم نقل 22 طلب إلى قسم \"التي تم نقلها\"",
@@ -3355,22 +3369,5 @@
     "category": "delivery",
     "orderId": "mxano54op3zlo",
     "orderInvoice": "1673"
-  },
-  {
-    "id": "mxfzgoltdjagg",
-    "title": "نقل طلبات",
-    "message": "تم نقل 20 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "09/12/2026 01:26 PM",
-    "ts": 1796811984785,
-    "createdBy": "1",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "المحل"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
