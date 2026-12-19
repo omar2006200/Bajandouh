@@ -157,5 +157,24 @@
     "approvalDate": "19/12/2026 06:27 PM",
     "id": "mxukmfch25bba",
     "createdAt": "19/12/2026 06:27 PM"
+  },
+  {
+    "invoice": "1972",
+    "branch": "الرئيسي",
+    "customerId": "mvp1nlpkiqhu6",
+    "customerPhone": "784561081",
+    "customer": "عبدالعزيز محمد الشادلي",
+    "location": "حجر",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون + ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "19/12/2026 06:38 PM",
+    "approvalDate": "19/12/2026 06:38 PM",
+    "id": "mxul0sbo4l8n3",
+    "createdAt": "19/12/2026 06:38 PM"
   }
 ]
