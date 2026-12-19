@@ -425,5 +425,24 @@
     "approvalDate": "19/12/2026 11:58 AM",
     "id": "mxu6pz4ejrzxi",
     "createdAt": "19/12/2026 11:58 AM"
+  },
+  {
+    "invoice": "1964",
+    "branch": "الرئيسي",
+    "customerId": "c104",
+    "customerPhone": "",
+    "customer": "ابراهيم خالد عوض باحشوان باطرفي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:58 AM",
+    "approvalDate": "19/12/2026 11:58 AM",
+    "id": "mxu6qs31e0c07",
+    "createdAt": "19/12/2026 11:58 AM"
   }
 ]
