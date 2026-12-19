@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxuk3l7z5dgc6",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1944",
+    "description": "العميل: ام عبدالرحيم المسجدي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 06:12 PM",
+    "ts": 1797693172271,
+    "month": "2026-12"
+  },
+  {
     "id": "mxujx22yil7jo",
     "action": "add-order",
     "title": "طلب جديد: 1966",
