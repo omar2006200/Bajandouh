@@ -39033,5 +39033,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "19/12/2026 05:54 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1875",
+    "branch": "الرئيسي",
+    "customerId": "mxnha4lfjbm3e",
+    "customerPhone": "737600497",
+    "customer": "عمر منصور حسن باشقير",
+    "location": "ثلاجة حضرموت",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس + سله",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:53 AM",
+    "approvalDate": "14/12/2026 07:20 PM",
+    "id": "mxnhbjsfqenmu",
+    "createdAt": "14/12/2026 07:20 PM",
+    "waSentCount": 0,
+    "transferredAt": "19/12/2026 04:59 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "19/12/2026 05:58 PM",
+    "receiptUpdatedBy": "عمر باحسين",
+    "archivedAt": "19/12/2026 05:58 PM",
+    "archivedBy": "عمر باحسين"
   }
 ]
