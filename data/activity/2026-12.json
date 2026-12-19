@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxu6pz4eknxd0",
+    "action": "add-order",
+    "title": "طلب جديد: 1963",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "19/12/2026 11:58 AM",
+    "ts": 1797670702094,
+    "month": "2026-12"
+  },
+  {
     "id": "mxu6jru4odjvd",
     "action": "change-status",
     "title": "تغيير حالة: 1875",
