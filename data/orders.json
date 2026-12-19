@@ -349,5 +349,24 @@
     "approvalDate": "19/12/2026 11:31 AM",
     "id": "mxu5rxcvy8lmn",
     "createdAt": "19/12/2026 11:31 AM"
+  },
+  {
+    "invoice": "1960",
+    "branch": "الرئيسي",
+    "customerId": "c96",
+    "customerPhone": "",
+    "customer": "ام حمدان",
+    "location": "شبوة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس مع حق اختها الي هي ام نور شبوة كلهم في كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:33 AM",
+    "approvalDate": "19/12/2026 11:33 AM",
+    "id": "mxu5udssmg1no",
+    "createdAt": "19/12/2026 11:33 AM"
   }
 ]
