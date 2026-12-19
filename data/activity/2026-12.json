@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxu83ngzluii6",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1886",
+    "description": "العميل: خالد سالم رجاء سالم عبيد سليم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 12:36 PM",
+    "ts": 1797673019795,
+    "month": "2026-12"
+  },
+  {
     "id": "mxu6qs31st8rd",
     "action": "add-order",
     "title": "طلب جديد: 1964",
