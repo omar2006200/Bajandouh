@@ -387,5 +387,24 @@
     "approvalDate": "19/12/2026 11:35 AM",
     "id": "mxu5wnwpfx02c",
     "createdAt": "19/12/2026 11:35 AM"
+  },
+  {
+    "invoice": "1962",
+    "branch": "الرئيسي",
+    "customerId": "mw0y2qmt6p2uu",
+    "customerPhone": "737223996",
+    "customer": "متجر ميم ستور مريم حسين سالم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "اضافة فوق السابق",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:36 AM",
+    "approvalDate": "19/12/2026 11:36 AM",
+    "id": "mxu5xt9mlgr3p",
+    "createdAt": "19/12/2026 11:36 AM"
   }
 ]
