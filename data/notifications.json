@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxu848mytu277",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام عبدالله بانبوع",
+    "type": "success",
+    "time": "19/12/2026 12:37 PM",
+    "ts": 1797673047226,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxqaegy8ftwru",
+    "orderInvoice": "1925"
+  },
+  {
     "id": "mxu845pn7x11w",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام عبدالله بانبوع",
