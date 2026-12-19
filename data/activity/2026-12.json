@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxulzyx0ydbwh",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1922",
+    "description": "العميل: عمر سعيد المعاري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 07:06 PM",
+    "ts": 1797696362628,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxulzsltsgz8r",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 07:05 PM",
+    "ts": 1797696354449,
+    "month": "2026-12"
+  },
+  {
     "id": "mxulvamad7d8j",
     "action": "add-order",
     "title": "طلب جديد: 1975",
