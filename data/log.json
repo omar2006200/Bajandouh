@@ -38817,5 +38817,32 @@
     "receiptUpdatedBy": "اشرف",
     "archivedAt": "19/12/2026 11:37 AM",
     "archivedBy": "اشرف"
+  },
+  {
+    "invoice": "1794",
+    "branch": "الرئيسي",
+    "customerId": "c122",
+    "customerPhone": "776985750",
+    "customer": "رامي سعيد عمر بادبيان",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "بيستمه بيده",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "10/12/2026 07:41 PM",
+    "approvalDate": "10/12/2026 07:40 PM",
+    "id": "mxhs90bmp9x6b",
+    "createdAt": "10/12/2026 07:40 PM",
+    "waSentCount": 0,
+    "transferredAt": "12/12/2026 04:43 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "19/12/2026 11:38 AM",
+    "receiptUpdatedBy": "اشرف",
+    "archivedAt": "19/12/2026 11:38 AM",
+    "archivedBy": "اشرف"
   }
 ]
