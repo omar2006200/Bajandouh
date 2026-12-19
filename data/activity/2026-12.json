@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxu848mymid1t",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1925",
+    "description": "العميل: ام عبدالله بانبوع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 12:37 PM",
+    "ts": 1797673047226,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxu845pnwbhpy",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1920",
+    "description": "العميل: ام عبدالله بانبوع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "19/12/2026 12:37 PM",
+    "ts": 1797673043435,
+    "month": "2026-12"
+  },
+  {
     "id": "mxu83ngzluii6",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1886",
