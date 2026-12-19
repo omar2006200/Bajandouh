@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxu5yziwqmb4i",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1935",
+    "description": "العميل: محمد ماجد سليمان الجعيدي - خالد بن حترش",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "19/12/2026 11:37 AM",
+    "ts": 1797669442904,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxu5yxo0oytp7",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1828",
+    "description": "العميل: محمد ماجد سليمان الجعيدي - خالد بن حترش",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "19/12/2026 11:37 AM",
+    "ts": 1797669440496,
+    "month": "2026-12"
+  },
+  {
     "id": "mxu5xt9m1ic82",
     "action": "add-order",
     "title": "طلب جديد: 1962",
