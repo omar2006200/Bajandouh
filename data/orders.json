@@ -156,7 +156,8 @@
     "updatedAt": "19/12/2026 06:27 PM",
     "approvalDate": "19/12/2026 06:27 PM",
     "id": "mxukmfch25bba",
-    "createdAt": "19/12/2026 06:27 PM"
+    "createdAt": "19/12/2026 06:27 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1972",
@@ -175,7 +176,8 @@
     "updatedAt": "19/12/2026 06:38 PM",
     "approvalDate": "19/12/2026 06:38 PM",
     "id": "mxul0sbo4l8n3",
-    "createdAt": "19/12/2026 06:38 PM"
+    "createdAt": "19/12/2026 06:38 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1973",
@@ -194,7 +196,8 @@
     "updatedAt": "19/12/2026 06:43 PM",
     "approvalDate": "19/12/2026 06:43 PM",
     "id": "mxul7kta5a2g4",
-    "createdAt": "19/12/2026 06:43 PM"
+    "createdAt": "19/12/2026 06:43 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1974",
@@ -213,6 +216,26 @@
     "updatedAt": "19/12/2026 06:44 PM",
     "approvalDate": "19/12/2026 06:44 PM",
     "id": "mxul8w801ah7b",
-    "createdAt": "19/12/2026 06:44 PM"
+    "createdAt": "19/12/2026 06:44 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1975",
+    "branch": "الرئيسي",
+    "customerId": "mve2hb5b0e5ry",
+    "customerPhone": "781871466",
+    "customer": "مصطفى محمود",
+    "location": "الشحر",
+    "status": "قيد التجهيز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس + ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "19/12/2026 07:02 PM",
+    "approvalDate": "",
+    "id": "mxulvam9roym6",
+    "createdAt": "19/12/2026 07:02 PM"
   }
 ]
