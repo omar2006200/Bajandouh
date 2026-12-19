@@ -257,5 +257,24 @@
     "approvalDate": "19/12/2026 07:05 PM",
     "id": "mxulyxv0xrjpn",
     "createdAt": "19/12/2026 07:05 PM"
+  },
+  {
+    "invoice": "1977",
+    "branch": "الرئيسي",
+    "customerId": "mvp21ugb5q8kg",
+    "customerPhone": "777019533",
+    "customer": "عبدالرحمن العمودي",
+    "location": "الغيضة",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون + ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "19/12/2026 07:08 PM",
+    "approvalDate": "19/12/2026 07:08 PM",
+    "id": "mxum2smatspz5",
+    "createdAt": "19/12/2026 07:08 PM"
   }
 ]
