@@ -311,5 +311,24 @@
     "approvalDate": "19/12/2026 11:30 AM",
     "id": "mxu5pvd2zcje7",
     "createdAt": "19/12/2026 11:30 AM"
+  },
+  {
+    "invoice": "1958",
+    "branch": "الرئيسي",
+    "customerId": "mv95a3nh4pk3j",
+    "customerPhone": "731006188",
+    "customer": "متجر كرز - احمد باشعيب",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:30 AM",
+    "approvalDate": "19/12/2026 11:30 AM",
+    "id": "mxu5qp13yleob",
+    "createdAt": "19/12/2026 11:30 AM"
   }
 ]
