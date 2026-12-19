@@ -368,5 +368,24 @@
     "approvalDate": "19/12/2026 11:33 AM",
     "id": "mxu5udssmg1no",
     "createdAt": "19/12/2026 11:33 AM"
+  },
+  {
+    "invoice": "1961",
+    "branch": "الرئيسي",
+    "customerId": "c119",
+    "customerPhone": "776280504",
+    "customer": "ام نور",
+    "location": "شبوة، عزان",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس مع حق اختها الي هي ام حمدان  كلهم في كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "19/12/2026 11:35 AM",
+    "approvalDate": "19/12/2026 11:35 AM",
+    "id": "mxu5wnwpfx02c",
+    "createdAt": "19/12/2026 11:35 AM"
   }
 ]
