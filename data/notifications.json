@@ -1,5 +1,33 @@
 [
   {
+    "id": "mxvzbbvzzftlu",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام عامر الكثيري ابتسام بن طالب",
+    "type": "success",
+    "time": "20/12/2026 06:06 PM",
+    "ts": 1797779193839,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxousj245bl76",
+    "orderInvoice": "1895"
+  },
+  {
+    "id": "mxvzb7b3zl2v9",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل خلود سالمين مبارك باوزير",
+    "type": "success",
+    "time": "20/12/2026 06:06 PM",
+    "ts": 1797779187903,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxpsbctl92na2",
+    "orderInvoice": "1910"
+  },
+  {
     "id": "mxvz9j3slz67l",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام مناسك ياسر احمد العسل",
@@ -3360,22 +3388,5 @@
     "category": "delivery",
     "orderId": "mx5v8h0q6y9ne",
     "orderInvoice": "1632"
-  },
-  {
-    "id": "mxgha3rk022nq",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل عمر الحضرمي محاسب مفروشات العمودي",
-    "type": "success",
-    "time": "09/12/2026 09:45 PM",
-    "ts": 1796841910928,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "1",
-      "عمر باحسين"
-    ],
-    "category": "delivery",
-    "orderId": "mxdfr9ye290kr",
-    "orderInvoice": "1726"
   }
 ]
