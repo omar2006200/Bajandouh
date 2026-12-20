@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxw0b2e54j12r",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1980",
+    "description": "العميل: ام محمد السقاف",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 06:34 PM",
+    "ts": 1797780861149,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxw0axlpjt7y5",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1988",
+    "description": "العميل: زكريا جمعان سعيد جنبين",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 06:34 PM",
+    "ts": 1797780854941,
+    "month": "2026-12"
+  },
+  {
     "id": "mxvzcjen36g0s",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1993",
