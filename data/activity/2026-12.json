@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxw0b7dhjw8ss",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1975",
+    "description": "العميل: مصطفى محمود",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 06:34 PM",
+    "ts": 1797780867605,
+    "month": "2026-12"
+  },
+  {
     "id": "mxw0b2e54j12r",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1980",
