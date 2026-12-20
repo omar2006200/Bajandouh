@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxvxg65n3hzq1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1971",
+    "description": "العميل: سهل كمال وحدين",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 05:14 PM",
+    "ts": 1797776060459,
+    "month": "2026-12"
+  },
+  {
     "id": "mxvx48bxhhnnp",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1887",
