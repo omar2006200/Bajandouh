@@ -413,5 +413,24 @@
     "approvalDate": "20/12/2026 11:04 AM",
     "id": "mxvk7y5yds9lm",
     "createdAt": "20/12/2026 11:04 AM"
+  },
+  {
+    "invoice": "1985",
+    "branch": "الرئيسي",
+    "customerId": "mvc4cjjmlvqnk",
+    "customerPhone": "735989038",
+    "customer": "محمد ماجد سليمان الجعيدي - خالد بن حترش",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 11:19 AM",
+    "approvalDate": "20/12/2026 11:19 AM",
+    "id": "mxvkrsx3mn4t4",
+    "createdAt": "20/12/2026 11:19 AM"
   }
 ]
