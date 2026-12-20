@@ -336,7 +336,8 @@
     "updatedAt": "20/12/2026 10:52 AM",
     "approvalDate": "20/12/2026 10:52 AM",
     "id": "mxvjsjxy6iwv1",
-    "createdAt": "20/12/2026 10:52 AM"
+    "createdAt": "20/12/2026 10:52 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1981",
@@ -355,7 +356,8 @@
     "updatedAt": "20/12/2026 10:53 AM",
     "approvalDate": "20/12/2026 10:53 AM",
     "id": "mxvjuftizei4k",
-    "createdAt": "20/12/2026 10:53 AM"
+    "createdAt": "20/12/2026 10:53 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1982",
@@ -374,7 +376,8 @@
     "updatedAt": "20/12/2026 10:55 AM",
     "approvalDate": "20/12/2026 10:55 AM",
     "id": "mxvjwz3syxm1d",
-    "createdAt": "20/12/2026 10:55 AM"
+    "createdAt": "20/12/2026 10:55 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1983",
@@ -393,7 +396,8 @@
     "updatedAt": "20/12/2026 11:00 AM",
     "approvalDate": "20/12/2026 11:00 AM",
     "id": "mxvk3d11dfkkk",
-    "createdAt": "20/12/2026 11:00 AM"
+    "createdAt": "20/12/2026 11:00 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1984",
@@ -412,7 +416,8 @@
     "updatedAt": "20/12/2026 11:04 AM",
     "approvalDate": "20/12/2026 11:04 AM",
     "id": "mxvk7y5yds9lm",
-    "createdAt": "20/12/2026 11:04 AM"
+    "createdAt": "20/12/2026 11:04 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1985",
@@ -431,7 +436,8 @@
     "updatedAt": "20/12/2026 11:19 AM",
     "approvalDate": "20/12/2026 11:19 AM",
     "id": "mxvkrsx3mn4t4",
-    "createdAt": "20/12/2026 11:19 AM"
+    "createdAt": "20/12/2026 11:19 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1986",
@@ -450,7 +456,8 @@
     "updatedAt": "20/12/2026 11:20 AM",
     "approvalDate": "20/12/2026 11:20 AM",
     "id": "mxvktgzwnh18z",
-    "createdAt": "20/12/2026 11:20 AM"
+    "createdAt": "20/12/2026 11:20 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1987",
@@ -469,7 +476,8 @@
     "updatedAt": "20/12/2026 11:21 AM",
     "approvalDate": "20/12/2026 11:21 AM",
     "id": "mxvkua9axdhvw",
-    "createdAt": "20/12/2026 11:21 AM"
+    "createdAt": "20/12/2026 11:21 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1988",
@@ -488,7 +496,8 @@
     "updatedAt": "20/12/2026 11:22 AM",
     "approvalDate": "20/12/2026 11:22 AM",
     "id": "mxvkvezage7yz",
-    "createdAt": "20/12/2026 11:22 AM"
+    "createdAt": "20/12/2026 11:22 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1989",
@@ -507,7 +516,8 @@
     "updatedAt": "20/12/2026 11:39 AM",
     "approvalDate": "20/12/2026 11:39 AM",
     "id": "mxvlhhmazgbui",
-    "createdAt": "20/12/2026 11:39 AM"
+    "createdAt": "20/12/2026 11:39 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1990",
@@ -526,7 +536,8 @@
     "updatedAt": "20/12/2026 11:49 AM",
     "approvalDate": "20/12/2026 11:49 AM",
     "id": "mxvlusigu121n",
-    "createdAt": "20/12/2026 11:49 AM"
+    "createdAt": "20/12/2026 11:49 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1991",
@@ -545,7 +556,8 @@
     "updatedAt": "20/12/2026 11:53 AM",
     "approvalDate": "20/12/2026 11:53 AM",
     "id": "mxvlzgd4cqdd1",
-    "createdAt": "20/12/2026 11:53 AM"
+    "createdAt": "20/12/2026 11:53 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "1992",
@@ -564,6 +576,26 @@
     "updatedAt": "20/12/2026 11:54 AM",
     "approvalDate": "20/12/2026 11:54 AM",
     "id": "mxvm1fnrgg6va",
-    "createdAt": "20/12/2026 11:54 AM"
+    "createdAt": "20/12/2026 11:54 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "1993",
+    "branch": "الرئيسي",
+    "customerId": "mxh8v5aainbny",
+    "customerPhone": "780831751",
+    "customer": "نور طارق الموسطي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 04:50 PM",
+    "approvalDate": "20/12/2026 04:50 PM",
+    "id": "mxvwln65bxheg",
+    "createdAt": "20/12/2026 04:50 PM"
   }
 ]
