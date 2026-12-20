@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxvzcjen36g0s",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1993",
+    "description": "العميل: نور طارق الموسطي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 06:07 PM",
+    "ts": 1797779250239,
+    "month": "2026-12"
+  },
+  {
     "id": "mxvzbzpjm4vrx",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1869",
