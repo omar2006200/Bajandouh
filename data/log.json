@@ -39573,5 +39573,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "20/12/2026 06:07 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1988",
+    "branch": "الرئيسي",
+    "customerId": "mv6woz8ie7egs",
+    "customerPhone": "770272827",
+    "customer": "زكريا جمعان سعيد جنبين",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 11:22 AM",
+    "approvalDate": "20/12/2026 11:22 AM",
+    "id": "mxvkvezage7yz",
+    "createdAt": "20/12/2026 11:22 AM",
+    "waSentCount": 0,
+    "transferredAt": "20/12/2026 04:51 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "20/12/2026 06:34 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "20/12/2026 06:34 PM",
+    "archivedBy": "المحل"
   }
 ]
