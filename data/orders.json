@@ -326,7 +326,7 @@
     "customerPhone": "772934501",
     "customer": "ام محمد السقاف",
     "location": "الشحر",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "موصل",
     "driver": "سامي حيدر",
     "driverPhone": "772974809",
@@ -334,7 +334,7 @@
     "customData": {},
     "lastEditBy": "اشرف",
     "updatedAt": "20/12/2026 10:52 AM",
-    "approvalDate": "",
+    "approvalDate": "20/12/2026 10:52 AM",
     "id": "mxvjsjxy6iwv1",
     "createdAt": "20/12/2026 10:52 AM"
   }
