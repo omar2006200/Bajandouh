@@ -337,5 +337,24 @@
     "approvalDate": "20/12/2026 10:52 AM",
     "id": "mxvjsjxy6iwv1",
     "createdAt": "20/12/2026 10:52 AM"
+  },
+  {
+    "invoice": "1981",
+    "branch": "الرئيسي",
+    "customerId": "mv3vicxmefmmz",
+    "customerPhone": "774478868",
+    "customer": "علي محمود بن صديق",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 10:53 AM",
+    "approvalDate": "20/12/2026 10:53 AM",
+    "id": "mxvjuftizei4k",
+    "createdAt": "20/12/2026 10:53 AM"
   }
 ]
