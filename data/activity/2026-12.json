@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxvz9j3suyg0e",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1969",
+    "description": "العميل: ام مناسك ياسر احمد العسل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 06:05 PM",
+    "ts": 1797779109880,
+    "month": "2026-12"
+  },
+  {
     "id": "mxvxg65n3hzq1",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1971",
