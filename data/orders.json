@@ -356,5 +356,24 @@
     "approvalDate": "20/12/2026 10:53 AM",
     "id": "mxvjuftizei4k",
     "createdAt": "20/12/2026 10:53 AM"
+  },
+  {
+    "invoice": "1982",
+    "branch": "الرئيسي",
+    "customerId": "mxk6vaxjomvc5",
+    "customerPhone": "776829378",
+    "customer": "اسرار علي مبارك جوبح",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كيس + ملمين من المحل",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 10:55 AM",
+    "approvalDate": "20/12/2026 10:55 AM",
+    "id": "mxvjwz3syxm1d",
+    "createdAt": "20/12/2026 10:55 AM"
   }
 ]
