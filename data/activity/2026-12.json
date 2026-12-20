@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxw50tlykx7v3",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1965",
+    "description": "العميل: محمد احمد الجابري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 08:46 PM",
+    "ts": 1797788781286,
+    "month": "2026-12"
+  },
+  {
     "id": "mxw3tujop9jqf",
     "action": "add-order",
     "title": "طلب جديد: 2000",
