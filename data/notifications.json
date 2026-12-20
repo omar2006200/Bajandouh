@@ -3365,22 +3365,5 @@
     "category": "delivery",
     "orderId": "mxgdq0xyr0en9",
     "orderInvoice": "1766"
-  },
-  {
-    "id": "mxhmoh6pdzu7f",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل نور طارق الموسطي",
-    "type": "success",
-    "time": "10/12/2026 05:04 PM",
-    "ts": 1796911445761,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mxh8vbzi9lhkm",
-    "orderInvoice": "1777"
   }
 ]
