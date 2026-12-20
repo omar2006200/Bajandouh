@@ -276,29 +276,6 @@
     "receiptStatus": "لا"
   },
   {
-    "invoice": "1887",
-    "branch": "الرئيسي",
-    "customerId": "mxoeengkmqowd",
-    "customerPhone": "733571290",
-    "customer": "علوي عبدالله شيخ البيتي",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "15/12/2026 10:47 AM",
-    "approvalDate": "15/12/2026 10:47 AM",
-    "id": "mxoeetto0p7it",
-    "createdAt": "15/12/2026 10:47 AM",
-    "waSentCount": 0,
-    "transferredAt": "15/12/2026 04:39 PM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا"
-  },
-  {
     "invoice": "1895",
     "branch": "الرئيسي",
     "customerId": "c182",
@@ -1422,6 +1399,7 @@
     "createdAt": "20/12/2026 04:50 PM",
     "transferredAt": "20/12/2026 04:51 PM",
     "transferredBy": "اشرف",
-    "receiptStatus": "لا"
+    "receiptStatus": "لا",
+    "waSentCount": 0
   }
 ]
