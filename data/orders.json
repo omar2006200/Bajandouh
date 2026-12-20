@@ -489,5 +489,24 @@
     "approvalDate": "20/12/2026 11:22 AM",
     "id": "mxvkvezage7yz",
     "createdAt": "20/12/2026 11:22 AM"
+  },
+  {
+    "invoice": "1989",
+    "branch": "الرئيسي",
+    "customerId": "mxll3y39dlxvh",
+    "customerPhone": "737667427",
+    "customer": "ام جبران عبدالقادر الحوثري",
+    "location": "فوة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 11:39 AM",
+    "approvalDate": "20/12/2026 11:39 AM",
+    "id": "mxvlhhmazgbui",
+    "createdAt": "20/12/2026 11:39 AM"
   }
 ]
