@@ -1,5 +1,41 @@
 [
   {
+    "id": "mxvzbhl4p3ust",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1941",
+    "description": "العميل: ام امير حي الزراعة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 06:06 PM",
+    "ts": 1797779201224,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxvzbbvzjatts",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1895",
+    "description": "العميل: ام عامر الكثيري ابتسام بن طالب",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 06:06 PM",
+    "ts": 1797779193839,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxvzb7b326h26",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1910",
+    "description": "العميل: خلود سالمين مبارك باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 06:06 PM",
+    "ts": 1797779187903,
+    "month": "2026-12"
+  },
+  {
     "id": "mxvz9j3suyg0e",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1969",
