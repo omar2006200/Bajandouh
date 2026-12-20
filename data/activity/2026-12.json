@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxw3tujop9jqf",
+    "action": "add-order",
+    "title": "طلب جديد: 2000",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "20/12/2026 08:12 PM",
+    "ts": 1797786776292,
+    "month": "2026-12"
+  },
+  {
     "id": "mxw3si9k1x0w2",
     "action": "edit-customer",
     "title": "تعديل: ابراهيم يسلم باداوود",
