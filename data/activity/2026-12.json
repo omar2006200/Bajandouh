@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxvnr5sinji39",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1962",
+    "description": "العميل: متجر ميم ستور مريم حسين سالم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 12:42 PM",
+    "ts": 1797759777042,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxvnr3gztvwyt",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1946",
+    "description": "العميل: متجر ميم ستور مريم حسين سالم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "20/12/2026 12:42 PM",
+    "ts": 1797759774035,
+    "month": "2026-12"
+  },
+  {
     "id": "mxvm6nk1ajcr6",
     "action": "edit-order",
     "title": "تعديل: 1972",
