@@ -3344,22 +3344,5 @@
     "category": "delivery",
     "orderId": "mxex4lstw6l22",
     "orderInvoice": "1742"
-  },
-  {
-    "id": "mxgg03i3tnonj",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام مروى",
-    "type": "success",
-    "time": "09/12/2026 09:09 PM",
-    "ts": 1796839764411,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "1",
-      "عمر باحسين"
-    ],
-    "category": "delivery",
-    "orderId": "mxeynmilhqlvp",
-    "orderInvoice": "1748"
   }
 ]
