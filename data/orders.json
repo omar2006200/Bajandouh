@@ -56,7 +56,8 @@
     "updatedAt": "20/12/2026 07:15 PM",
     "approvalDate": "20/12/2026 07:14 PM",
     "id": "mxw1r527yby6k",
-    "createdAt": "20/12/2026 07:14 PM"
+    "createdAt": "20/12/2026 07:14 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1996",
@@ -75,7 +76,8 @@
     "updatedAt": "20/12/2026 07:16 PM",
     "approvalDate": "20/12/2026 07:16 PM",
     "id": "mxw1svkr0jkil",
-    "createdAt": "20/12/2026 07:16 PM"
+    "createdAt": "20/12/2026 07:16 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1997",
@@ -94,7 +96,8 @@
     "updatedAt": "20/12/2026 07:16 PM",
     "approvalDate": "20/12/2026 07:16 PM",
     "id": "mxw1ttgqx3p2c",
-    "createdAt": "20/12/2026 07:16 PM"
+    "createdAt": "20/12/2026 07:16 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1998",
@@ -113,7 +116,8 @@
     "updatedAt": "20/12/2026 07:17 PM",
     "approvalDate": "20/12/2026 07:17 PM",
     "id": "mxw1uzjeyo4pk",
-    "createdAt": "20/12/2026 07:17 PM"
+    "createdAt": "20/12/2026 07:17 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "1999",
@@ -132,7 +136,8 @@
     "updatedAt": "20/12/2026 07:18 PM",
     "approvalDate": "20/12/2026 07:18 PM",
     "id": "mxw1vxa1r4fw6",
-    "createdAt": "20/12/2026 07:18 PM"
+    "createdAt": "20/12/2026 07:18 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2000",
@@ -151,6 +156,26 @@
     "updatedAt": "20/12/2026 08:12 PM",
     "approvalDate": "20/12/2026 08:12 PM",
     "id": "mxw3tujoq0mbu",
-    "createdAt": "20/12/2026 08:12 PM"
+    "createdAt": "20/12/2026 08:12 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2001",
+    "branch": "الرئيسي",
+    "customerId": "mwxpn83og6axd",
+    "customerPhone": "736263417",
+    "customer": "خالد عبدالله باعطيه",
+    "location": "روكب",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "21/12/2026 10:32 AM",
+    "approvalDate": "",
+    "id": "mxwyjjtds6u7v",
+    "createdAt": "21/12/2026 10:32 AM"
   }
 ]
