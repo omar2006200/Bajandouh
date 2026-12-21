@@ -36,7 +36,8 @@
     "updatedAt": "21/12/2026 06:45 PM",
     "approvalDate": "21/12/2026 06:44 PM",
     "id": "mxxg4hisc8z87",
-    "createdAt": "21/12/2026 06:44 PM"
+    "createdAt": "21/12/2026 06:44 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2011",
@@ -55,6 +56,26 @@
     "updatedAt": "21/12/2026 07:05 PM",
     "approvalDate": "21/12/2026 07:05 PM",
     "id": "mxxgudefkdpk8",
-    "createdAt": "21/12/2026 07:05 PM"
+    "createdAt": "21/12/2026 07:05 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2012",
+    "branch": "الرئيسي",
+    "customerId": "c122",
+    "customerPhone": "776985750",
+    "customer": "رامي سعيد عمر بادبيان",
+    "location": "",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "21/12/2026 07:11 PM",
+    "approvalDate": "",
+    "id": "mxxh2o4f56vlj",
+    "createdAt": "21/12/2026 07:11 PM"
   }
 ]
