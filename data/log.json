@@ -39708,5 +39708,32 @@
     "receiptUpdatedBy": "اشرف",
     "archivedAt": "21/12/2026 10:30 AM",
     "archivedBy": "اشرف"
+  },
+  {
+    "invoice": "1966",
+    "branch": "الرئيسي",
+    "customerId": "muz9aoqbnvvrn",
+    "customerPhone": "776497405",
+    "customer": "ام ابراهيم  محمد باموسى",
+    "location": "فوة",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس ل ثلاجة حضرموت",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "19/12/2026 06:07 PM",
+    "approvalDate": "19/12/2026 06:07 PM",
+    "id": "mxujx22ue4p4u",
+    "createdAt": "19/12/2026 06:07 PM",
+    "waSentCount": 0,
+    "transferredAt": "20/12/2026 04:51 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "21/12/2026 10:30 AM",
+    "receiptUpdatedBy": "اشرف",
+    "archivedAt": "21/12/2026 10:30 AM",
+    "archivedBy": "اشرف"
   }
 ]
