@@ -116,6 +116,26 @@
     "updatedAt": "21/12/2026 07:22 PM",
     "approvalDate": "21/12/2026 07:22 PM",
     "id": "mxxhh30fe4uqa",
-    "createdAt": "21/12/2026 07:22 PM"
+    "createdAt": "21/12/2026 07:22 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2015",
+    "branch": "الرئيسي",
+    "customerId": "c27",
+    "customerPhone": "781331920",
+    "customer": "احلام علي بلفخر",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "21/12/2026 07:38 PM",
+    "approvalDate": "21/12/2026 07:38 PM",
+    "id": "mxxi1rnjdjgtd",
+    "createdAt": "21/12/2026 07:38 PM"
   }
 ]
