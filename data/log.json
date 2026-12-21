@@ -39816,5 +39816,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "21/12/2026 06:26 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2001",
+    "branch": "الرئيسي",
+    "customerId": "mwxpn83og6axd",
+    "customerPhone": "736263417",
+    "customer": "خالد عبدالله باعطيه",
+    "location": "روكب",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "مش معتمد",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "21/12/2026 05:18 PM",
+    "approvalDate": "21/12/2026 05:18 PM",
+    "id": "mxwyjjtds6u7v",
+    "createdAt": "21/12/2026 10:32 AM",
+    "waSentCount": 0,
+    "transferredAt": "21/12/2026 05:46 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "21/12/2026 07:07 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "21/12/2026 07:07 PM",
+    "archivedBy": "المحل"
   }
 ]
