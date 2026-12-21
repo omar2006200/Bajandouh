@@ -18,5 +18,24 @@
     "id": "mxnhozmruflff",
     "createdAt": "14/12/2026 07:31 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "2008",
+    "branch": "الرئيسي",
+    "customerId": "c14",
+    "customerPhone": "775503921",
+    "customer": "جمعان عوض حيتر",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "21/12/2026 06:44 PM",
+    "approvalDate": "21/12/2026 06:44 PM",
+    "id": "mxxg4hisc8z87",
+    "createdAt": "21/12/2026 06:44 PM"
   }
 ]
