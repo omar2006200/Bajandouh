@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxxh7clktqjhs",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام انهار نزهه خالد محمد عبدالله بن سليم",
+    "type": "success",
+    "time": "21/12/2026 07:15 PM",
+    "ts": 1797869707400,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxw1ttgqx3p2c",
+    "orderInvoice": "1997"
+  },
+  {
     "id": "mxxgxz95aoydd",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل خالد عبدالله باعطيه",
@@ -3376,23 +3390,5 @@
     "category": "delivery",
     "orderId": "mxhs8xt4rzud5",
     "orderInvoice": "1797"
-  },
-  {
-    "id": "mxhs96gyyxda2",
-    "title": "نقل طلبات",
-    "message": "تم نقل 1 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "10/12/2026 07:40 PM",
-    "ts": 1796920809730,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "المحل"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
