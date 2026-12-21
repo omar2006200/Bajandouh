@@ -8,7 +8,9 @@
     "ts": 1797838229355,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxujx22ue4p4u",
     "orderInvoice": "1966"
@@ -22,7 +24,9 @@
     "ts": 1797838208559,
     "createdBy": "اشرف",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "1"
+    ],
     "category": "delivery",
     "orderId": "mxvkrsx3mn4t4",
     "orderInvoice": "1985"
