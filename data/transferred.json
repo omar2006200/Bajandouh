@@ -1265,29 +1265,6 @@
     "receiptStatus": "لا"
   },
   {
-    "invoice": "2002",
-    "branch": "الرئيسي",
-    "customerId": "mx0nwldi3pe3m",
-    "customerPhone": "773681422",
-    "customer": "ام  حمزة محمد احمد باحاج",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "مش معتمد",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "21/12/2026 05:19 PM",
-    "approvalDate": "21/12/2026 05:19 PM",
-    "id": "mxwyk5w97zh5z",
-    "createdAt": "21/12/2026 10:33 AM",
-    "waSentCount": 0,
-    "transferredAt": "21/12/2026 05:46 PM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا"
-  },
-  {
     "invoice": "2003",
     "branch": "الرئيسي",
     "customerId": "mxgdi3v2tfanp",
@@ -1399,6 +1376,7 @@
     "createdAt": "21/12/2026 05:24 PM",
     "transferredAt": "21/12/2026 05:46 PM",
     "transferredBy": "اشرف",
-    "receiptStatus": "لا"
+    "receiptStatus": "لا",
+    "waSentCount": 0
   }
 ]
