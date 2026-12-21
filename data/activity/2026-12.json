@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxxksmx9n9ft6",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1978",
+    "description": "العميل: شروق الكثيري شيماء عبدالحكيم عامر الك",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "21/12/2026 08:55 PM",
+    "ts": 1797875739405,
+    "month": "2026-12"
+  },
+  {
     "id": "mxxk2rabl7y51",
     "action": "edit-order",
     "title": "تعديل: 2021",
