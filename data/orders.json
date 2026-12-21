@@ -176,7 +176,8 @@
     "updatedAt": "21/12/2026 10:33 AM",
     "approvalDate": "",
     "id": "mxwyjjtds6u7v",
-    "createdAt": "21/12/2026 10:32 AM"
+    "createdAt": "21/12/2026 10:32 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2002",
@@ -195,7 +196,8 @@
     "updatedAt": "21/12/2026 10:33 AM",
     "approvalDate": "",
     "id": "mxwyk5w97zh5z",
-    "createdAt": "21/12/2026 10:33 AM"
+    "createdAt": "21/12/2026 10:33 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2003",
@@ -214,7 +216,8 @@
     "updatedAt": "21/12/2026 10:34 AM",
     "approvalDate": "",
     "id": "mxwylbjv91mur",
-    "createdAt": "21/12/2026 10:34 AM"
+    "createdAt": "21/12/2026 10:34 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2004",
@@ -233,7 +236,8 @@
     "updatedAt": "21/12/2026 10:34 AM",
     "approvalDate": "",
     "id": "mxwylpgbmbd3d",
-    "createdAt": "21/12/2026 10:34 AM"
+    "createdAt": "21/12/2026 10:34 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2005",
@@ -252,6 +256,26 @@
     "updatedAt": "21/12/2026 10:34 AM",
     "approvalDate": "",
     "id": "mxwym0p69j1be",
-    "createdAt": "21/12/2026 10:34 AM"
+    "createdAt": "21/12/2026 10:34 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2006",
+    "branch": "الرئيسي",
+    "customerId": "mvc578bmhmrhv",
+    "customerPhone": "738432371",
+    "customer": "ام عبدالله نواف",
+    "location": "غيل باوزير",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "21/12/2026 05:11 PM",
+    "approvalDate": "21/12/2026 05:11 PM",
+    "id": "mxxcsv0ods4qe",
+    "createdAt": "21/12/2026 05:11 PM"
   }
 ]
