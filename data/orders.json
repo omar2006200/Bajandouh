@@ -315,5 +315,24 @@
     "approvalDate": "22/12/2026 11:33 AM",
     "id": "mxyg4y16vywuj",
     "createdAt": "22/12/2026 11:33 AM"
+  },
+  {
+    "invoice": "2025",
+    "branch": "الرئيسي",
+    "customerId": "mv8a284tvt7o5",
+    "customerPhone": "730243717",
+    "customer": "ام ايمن باوزير",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيسين 2",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:35 AM",
+    "approvalDate": "22/12/2026 11:35 AM",
+    "id": "mxyg7rp0z5dyd",
+    "createdAt": "22/12/2026 11:35 AM"
   }
 ]
