@@ -486,5 +486,24 @@
     "approvalDate": "22/12/2026 11:44 AM",
     "id": "mxygj3fykemyu",
     "createdAt": "22/12/2026 11:44 AM"
+  },
+  {
+    "invoice": "2034",
+    "branch": "الرئيسي",
+    "customerId": "mxygkkrkir0bn",
+    "customerPhone": "770673195",
+    "customer": "متجر شيك ستايل",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:45 AM",
+    "approvalDate": "22/12/2026 11:45 AM",
+    "id": "mxygktfr12z9g",
+    "createdAt": "22/12/2026 11:45 AM"
   }
 ]
