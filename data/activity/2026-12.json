@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxytrpyt4uhbm",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1976",
+    "description": "العميل: وليد يسلم سالمين الحاوي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 05:54 PM",
+    "ts": 1797951279413,
+    "month": "2026-12"
+  },
+  {
     "id": "mxytqng5qjrhk",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1989",
