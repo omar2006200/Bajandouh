@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxyv1uvaq1p54",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2013",
+    "description": "العميل: ام زايد الشافعي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 06:30 PM",
+    "ts": 1797953431942,
+    "month": "2026-12"
+  },
+  {
     "id": "mxyuf5uz1yqfz",
     "action": "receipt-received",
     "title": "تأكيد استلام: 01841",
