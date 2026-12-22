@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxytqng5qjrhk",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1989",
+    "description": "العميل: ام جبران عبدالقادر الحوثري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 05:53 PM",
+    "ts": 1797951229493,
+    "month": "2026-12"
+  },
+  {
     "id": "mxytq5wlf6rrb",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2028",
