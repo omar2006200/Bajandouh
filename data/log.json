@@ -40059,5 +40059,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 09:37 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1977",
+    "branch": "الرئيسي",
+    "customerId": "mvp21ugb5q8kg",
+    "customerPhone": "777019533",
+    "customer": "عبدالرحمن العمودي",
+    "location": "الغيضة",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون + ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "19/12/2026 07:08 PM",
+    "approvalDate": "19/12/2026 07:08 PM",
+    "id": "mxum2smatspz5",
+    "createdAt": "19/12/2026 07:08 PM",
+    "waSentCount": 0,
+    "transferredAt": "20/12/2026 04:51 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 09:38 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "22/12/2026 09:38 AM",
+    "archivedBy": "المحل"
   }
 ]
