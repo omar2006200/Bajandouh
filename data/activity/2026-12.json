@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxz1dkk09ic1l",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2034",
+    "description": "العميل: متجر شيك ستايل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 09:27 PM",
+    "ts": 1797964056144,
+    "month": "2026-12"
+  },
+  {
     "id": "mxz0t30r24fek",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2032",
