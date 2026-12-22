@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxyey6b0dc3uy",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1979",
+    "description": "العميل: ابراهيم عبدالله سعيد بن حميد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 10:59 AM",
+    "ts": 1797926386284,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxyevovadr6vb",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 10:57 AM",
+    "ts": 1797926270374,
+    "month": "2026-12"
+  },
+  {
     "id": "mxycnlvtbgf8l",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2004",
