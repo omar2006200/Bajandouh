@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxyh9u5jpo9o6",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2003",
+    "description": "العميل: ام كرم عبدالله فهمي بوسبعه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 12:04 PM",
+    "ts": 1797930289639,
+    "month": "2026-12"
+  },
+  {
     "id": "mxygwdv8ecgnd",
     "action": "add-order",
     "title": "طلب جديد: 2036",
