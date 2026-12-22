@@ -40572,5 +40572,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 09:05 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2032",
+    "branch": "الرئيسي",
+    "customerId": "c21",
+    "customerPhone": "779410087",
+    "customer": "ام شاهين بازهير",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:41 AM",
+    "approvalDate": "22/12/2026 11:41 AM",
+    "id": "mxygfgo1rayzo",
+    "createdAt": "22/12/2026 11:41 AM",
+    "waSentCount": 0,
+    "transferredAt": "22/12/2026 04:46 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 09:11 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "22/12/2026 09:11 PM",
+    "archivedBy": "المحل"
   }
 ]
