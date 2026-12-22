@@ -277,5 +277,24 @@
     "approvalDate": "22/12/2026 11:31 AM",
     "id": "mxyg3aafqyzav",
     "createdAt": "22/12/2026 11:31 AM"
+  },
+  {
+    "invoice": "2023",
+    "branch": "الرئيسي",
+    "customerId": "mvrt59uvasc13",
+    "customerPhone": "770427146",
+    "customer": "عبدالرحمن احمد سعيد الكربي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:32 AM",
+    "approvalDate": "22/12/2026 11:32 AM",
+    "id": "mxyg42wxcubu2",
+    "createdAt": "22/12/2026 11:32 AM"
   }
 ]
