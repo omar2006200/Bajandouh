@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxz0t30r24fek",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2032",
+    "description": "العميل: ام شاهين بازهير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 09:11 PM",
+    "ts": 1797963100299,
+    "month": "2026-12"
+  },
+  {
     "id": "mxz0lq1wtrecd",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2025",
