@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxygix3tb9n5e",
+    "action": "add-customer",
+    "title": "إضافة: محمد سلطان الحداد",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "22/12/2026 11:43 AM",
+    "ts": 1797929033753,
+    "month": "2026-12"
+  },
+  {
     "id": "mxygfgo1w2n6q",
     "action": "add-order",
     "title": "طلب جديد: 2032",
