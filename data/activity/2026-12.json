@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxybzlvqysml0",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1835",
+    "description": "العميل: ام محمد خالد عوشان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 09:36 AM",
+    "ts": 1797921414278,
+    "month": "2026-12"
+  },
+  {
     "id": "mxybtjdxy1psf",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2006",
