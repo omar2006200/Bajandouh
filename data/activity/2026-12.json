@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxyc00r0dh4od",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1990",
+    "description": "العميل: محمد سالم باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 09:37 AM",
+    "ts": 1797921433548,
+    "month": "2026-12"
+  },
+  {
     "id": "mxybzlvqysml0",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1835",
