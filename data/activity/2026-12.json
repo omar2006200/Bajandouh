@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxyxf8pcztyqa",
+    "action": "add-customer",
+    "title": "إضافة: نور عمر احمد التميمي - ام العباس",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "22/12/2026 07:36 PM",
+    "ts": 1797957415632,
+    "month": "2026-12"
+  },
+  {
     "id": "mxyx51f8efe5a",
     "action": "add-order",
     "title": "طلب جديد: 2042",
