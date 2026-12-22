@@ -296,5 +296,24 @@
     "approvalDate": "22/12/2026 11:32 AM",
     "id": "mxyg42wxcubu2",
     "createdAt": "22/12/2026 11:32 AM"
+  },
+  {
+    "invoice": "2024",
+    "branch": "الرئيسي",
+    "customerId": "c140",
+    "customerPhone": "771455767",
+    "customer": "متجر ذوق",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:33 AM",
+    "approvalDate": "22/12/2026 11:33 AM",
+    "id": "mxyg4y16vywuj",
+    "createdAt": "22/12/2026 11:33 AM"
   }
 ]
