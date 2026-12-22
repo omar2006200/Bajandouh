@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxytq5wlf6rrb",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2028",
+    "description": "العميل: ام عبدالله الهندي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 05:53 PM",
+    "ts": 1797951206757,
+    "month": "2026-12"
+  },
+  {
     "id": "mxysgv3g3v7m1",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2036",
