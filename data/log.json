@@ -40437,5 +40437,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 06:09 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "01841",
+    "branch": "الرئيسي",
+    "customerId": "mv6e463zdw5pz",
+    "customerPhone": "778303419",
+    "customer": "ام اشواق",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "22/12/2026 06:12 PM",
+    "approvalDate": "12/12/2026 07:41 PM",
+    "id": "mxkn72arevpl6",
+    "createdAt": "12/12/2026 07:41 PM",
+    "waSentCount": 0,
+    "transferredAt": "13/12/2026 05:02 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 06:12 PM",
+    "receiptUpdatedBy": "عمر باحسين",
+    "archivedAt": "22/12/2026 06:12 PM",
+    "archivedBy": "عمر باحسين"
   }
 ]
