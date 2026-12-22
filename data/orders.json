@@ -159,7 +159,7 @@
     "customerPhone": "770636511",
     "customer": "عوض عدنان مسيعد",
     "location": "المكلا",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "المحل",
     "driver": "عبدالرحمن باجندوح",
     "driverPhone": "733853185",
@@ -167,7 +167,7 @@
     "customData": {},
     "lastEditBy": "عمر باحسين",
     "updatedAt": "22/12/2026 07:39 PM",
-    "approvalDate": "",
+    "approvalDate": "22/12/2026 07:39 PM",
     "id": "mxyxi2m62swo3",
     "createdAt": "22/12/2026 07:39 PM"
   }
