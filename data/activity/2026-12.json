@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxyqdjbl9vz1j",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1986",
+    "description": "العميل: ام احمد عبدالله كرامة رويشد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 04:19 PM",
+    "ts": 1797945578769,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxyq8om743err",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 04:15 PM",
+    "ts": 1797945352351,
+    "month": "2026-12"
+  },
+  {
     "id": "mxyh9u5jpo9o6",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2003",
