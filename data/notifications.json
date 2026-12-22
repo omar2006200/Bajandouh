@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxyrbgu1wjosm",
+    "title": "نقل طلبات",
+    "message": "تم نقل 27 طلب إلى قسم \"التي تم نقلها\"",
+    "type": "info",
+    "time": "22/12/2026 04:46 PM",
+    "ts": 1797947161849,
+    "createdBy": "عمر باحسين",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": null,
+    "orderInvoice": null
+  },
+  {
     "id": "mxyqdjblnr8q0",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام احمد عبدالله كرامة رويشد",
@@ -3363,22 +3377,5 @@
     "category": "delivery",
     "orderId": "mxh8ektfvnuki",
     "orderInvoice": "1775"
-  },
-  {
-    "id": "mxk3qtlwan4qg",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام دعاء",
-    "type": "success",
-    "time": "12/12/2026 10:37 AM",
-    "ts": 1797061040996,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1"
-    ],
-    "category": "delivery",
-    "orderId": "mxh8a8k9kkrcm",
-    "orderInvoice": "1774"
   }
 ]
