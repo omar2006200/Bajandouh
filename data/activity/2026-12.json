@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxygkkrknh1vv",
+    "action": "add-customer",
+    "title": "إضافة: متجر شيك ستايل",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "22/12/2026 11:45 AM",
+    "ts": 1797929111072,
+    "month": "2026-12"
+  },
+  {
     "id": "mxygj3fy2soki",
     "action": "add-order",
     "title": "طلب جديد: 2033",
