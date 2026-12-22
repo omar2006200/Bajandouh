@@ -40221,5 +40221,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 04:53 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2024",
+    "branch": "الرئيسي",
+    "customerId": "c140",
+    "customerPhone": "771455767",
+    "customer": "متجر ذوق",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:33 AM",
+    "approvalDate": "22/12/2026 11:33 AM",
+    "id": "mxyg4y16vywuj",
+    "createdAt": "22/12/2026 11:33 AM",
+    "waSentCount": 0,
+    "transferredAt": "22/12/2026 04:46 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 05:17 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "22/12/2026 05:17 PM",
+    "archivedBy": "المحل"
   }
 ]
