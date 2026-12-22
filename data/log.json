@@ -40005,5 +40005,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 09:36 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1990",
+    "branch": "الرئيسي",
+    "customerId": "c16",
+    "customerPhone": "",
+    "customer": "محمد سالم باوزير",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيسين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 11:49 AM",
+    "approvalDate": "20/12/2026 11:49 AM",
+    "id": "mxvlusigu121n",
+    "createdAt": "20/12/2026 11:49 AM",
+    "waSentCount": 0,
+    "transferredAt": "20/12/2026 04:51 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 09:37 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "22/12/2026 09:37 AM",
+    "archivedBy": "المحل"
   }
 ]
