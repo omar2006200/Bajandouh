@@ -40329,5 +40329,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 05:18 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2028",
+    "branch": "الرئيسي",
+    "customerId": "mv23xexazo3d0",
+    "customerPhone": "773505129",
+    "customer": "ام عبدالله الهندي",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:38 AM",
+    "approvalDate": "22/12/2026 11:38 AM",
+    "id": "mxygbn68erbvx",
+    "createdAt": "22/12/2026 11:38 AM",
+    "waSentCount": 0,
+    "transferredAt": "22/12/2026 04:46 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 05:53 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "22/12/2026 05:53 PM",
+    "archivedBy": "المحل"
   }
 ]
