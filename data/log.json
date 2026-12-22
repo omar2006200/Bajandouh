@@ -39924,5 +39924,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 09:04 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1927",
+    "branch": "الرئيسي",
+    "customerId": "mw6llr3vw2704",
+    "customerPhone": "774167062",
+    "customer": "نور علي الذلول",
+    "location": "المهره",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون + ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "16/12/2026 07:47 PM",
+    "approvalDate": "16/12/2026 07:43 PM",
+    "id": "mxqd02cvq2mqu",
+    "createdAt": "16/12/2026 07:43 PM",
+    "waSentCount": 0,
+    "transferredAt": "17/12/2026 05:03 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 09:05 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "22/12/2026 09:05 AM",
+    "archivedBy": "المحل"
   }
 ]
