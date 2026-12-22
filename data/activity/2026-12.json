@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxz0lq1wtrecd",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2025",
+    "description": "العميل: ام ايمن باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 09:05 PM",
+    "ts": 1797962756900,
+    "month": "2026-12"
+  },
+  {
     "id": "mxyyqjmqhvm21",
     "action": "add-order",
     "title": "طلب جديد: 2047",
