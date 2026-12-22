@@ -372,5 +372,24 @@
     "approvalDate": "22/12/2026 11:36 AM",
     "id": "mxyg9uponbqjz",
     "createdAt": "22/12/2026 11:36 AM"
+  },
+  {
+    "invoice": "2028",
+    "branch": "الرئيسي",
+    "customerId": "mv23xexazo3d0",
+    "customerPhone": "773505129",
+    "customer": "ام عبدالله الهندي",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:38 AM",
+    "approvalDate": "22/12/2026 11:38 AM",
+    "id": "mxygbn68erbvx",
+    "createdAt": "22/12/2026 11:38 AM"
   }
 ]
