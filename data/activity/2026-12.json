@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxysfdj9657ie",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2024",
+    "description": "العميل: متجر ذوق",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 05:17 PM",
+    "ts": 1797949023813,
+    "month": "2026-12"
+  },
+  {
     "id": "mxyrliwidy24q",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2018",
