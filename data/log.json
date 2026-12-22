@@ -40140,5 +40140,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 10:59 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2003",
+    "branch": "الرئيسي",
+    "customerId": "mxgdi3v2tfanp",
+    "customerPhone": "782346486",
+    "customer": "ام كرم عبدالله فهمي بوسبعه",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "مش معتمد",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "21/12/2026 05:20 PM",
+    "approvalDate": "21/12/2026 05:20 PM",
+    "id": "mxwylbjv91mur",
+    "createdAt": "21/12/2026 10:34 AM",
+    "waSentCount": 0,
+    "transferredAt": "21/12/2026 05:46 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 12:04 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "22/12/2026 12:04 PM",
+    "archivedBy": "المحل"
   }
 ]
