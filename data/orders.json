@@ -36,7 +36,8 @@
     "updatedAt": "22/12/2026 06:28 PM",
     "approvalDate": "",
     "id": "mxyuzvwwddxt1",
-    "createdAt": "22/12/2026 06:28 PM"
+    "createdAt": "22/12/2026 06:28 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2038",
@@ -55,7 +56,8 @@
     "updatedAt": "22/12/2026 07:12 PM",
     "approvalDate": "",
     "id": "mxywjapi4ncfo",
-    "createdAt": "22/12/2026 07:12 PM"
+    "createdAt": "22/12/2026 07:12 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2039",
@@ -74,7 +76,8 @@
     "updatedAt": "22/12/2026 07:16 PM",
     "approvalDate": "22/12/2026 07:16 PM",
     "id": "mxywphfontz1i",
-    "createdAt": "22/12/2026 07:16 PM"
+    "createdAt": "22/12/2026 07:16 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2040",
@@ -93,7 +96,8 @@
     "updatedAt": "22/12/2026 07:23 PM",
     "approvalDate": "22/12/2026 07:23 PM",
     "id": "mxywyk4shzn7q",
-    "createdAt": "22/12/2026 07:23 PM"
+    "createdAt": "22/12/2026 07:23 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2041",
@@ -112,7 +116,8 @@
     "updatedAt": "22/12/2026 07:25 PM",
     "approvalDate": "22/12/2026 07:25 PM",
     "id": "mxyx0bhhe1r41",
-    "createdAt": "22/12/2026 07:25 PM"
+    "createdAt": "22/12/2026 07:25 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2042",
@@ -131,7 +136,8 @@
     "updatedAt": "22/12/2026 07:28 PM",
     "approvalDate": "22/12/2026 07:28 PM",
     "id": "mxyx51f8tahd9",
-    "createdAt": "22/12/2026 07:28 PM"
+    "createdAt": "22/12/2026 07:28 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2043",
@@ -150,7 +156,8 @@
     "updatedAt": "22/12/2026 07:37 PM",
     "approvalDate": "22/12/2026 07:37 PM",
     "id": "mxyxfikk2fvr2",
-    "createdAt": "22/12/2026 07:37 PM"
+    "createdAt": "22/12/2026 07:37 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2044",
@@ -169,6 +176,26 @@
     "updatedAt": "22/12/2026 07:39 PM",
     "approvalDate": "22/12/2026 07:39 PM",
     "id": "mxyxi2m62swo3",
-    "createdAt": "22/12/2026 07:39 PM"
+    "createdAt": "22/12/2026 07:39 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2045",
+    "branch": "الرئيسي",
+    "customerId": "muwwyjvmmrah5",
+    "customerPhone": "770452841",
+    "customer": "ام خالد-770452841",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 07:58 PM",
+    "approvalDate": "22/12/2026 07:58 PM",
+    "id": "mxyy6mfngnp0x",
+    "createdAt": "22/12/2026 07:58 PM"
   }
 ]
