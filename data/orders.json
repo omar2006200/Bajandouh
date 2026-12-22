@@ -216,6 +216,26 @@
     "updatedAt": "22/12/2026 07:58 PM",
     "approvalDate": "22/12/2026 07:58 PM",
     "id": "mxyy77ihz1xmj",
-    "createdAt": "22/12/2026 07:58 PM"
+    "createdAt": "22/12/2026 07:58 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2047",
+    "branch": "الرئيسي",
+    "customerId": "c4",
+    "customerPhone": "",
+    "customer": "عمر الحضرمي محاسب مفروشات العمودي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 08:13 PM",
+    "approvalDate": "22/12/2026 08:13 PM",
+    "id": "mxyyqjmq5qbuk",
+    "createdAt": "22/12/2026 08:13 PM"
   }
 ]
