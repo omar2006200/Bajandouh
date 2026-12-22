@@ -75,5 +75,24 @@
     "approvalDate": "22/12/2026 07:16 PM",
     "id": "mxywphfontz1i",
     "createdAt": "22/12/2026 07:16 PM"
+  },
+  {
+    "invoice": "2040",
+    "branch": "الرئيسي",
+    "customerId": "mvibyjgne1eit",
+    "customerPhone": "739061460",
+    "customer": "اشواق عبدالله - منال عبدالله عبود باجويبر",
+    "location": "فوه",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس مع حمد بيشلها",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "22/12/2026 07:23 PM",
+    "approvalDate": "22/12/2026 07:23 PM",
+    "id": "mxywyk4shzn7q",
+    "createdAt": "22/12/2026 07:23 PM"
   }
 ]
