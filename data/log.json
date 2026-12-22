@@ -40032,5 +40032,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "22/12/2026 09:37 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1972",
+    "branch": "الرئيسي",
+    "customerId": "mvp1nlpkiqhu6",
+    "customerPhone": "784561081",
+    "customer": "عبدالعزيز محمد الشادلي",
+    "location": "حجر",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون + ملمين+ سله",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 11:59 AM",
+    "approvalDate": "19/12/2026 06:38 PM",
+    "id": "mxul0sbo4l8n3",
+    "createdAt": "19/12/2026 06:38 PM",
+    "waSentCount": 0,
+    "transferredAt": "20/12/2026 04:51 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "22/12/2026 09:37 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "22/12/2026 09:37 AM",
+    "archivedBy": "المحل"
   }
 ]
