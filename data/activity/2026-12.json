@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxycnlvtbgf8l",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2004",
+    "description": "العميل: ام سعيد عماد باشادي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 09:55 AM",
+    "ts": 1797922534025,
+    "month": "2026-12"
+  },
+  {
     "id": "mxyc12zngftai",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1977",
