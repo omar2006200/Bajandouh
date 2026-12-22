@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxyav23ngntky",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1927",
+    "description": "العميل: نور علي الذلول",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "22/12/2026 09:05 AM",
+    "ts": 1797919522403,
+    "month": "2026-12"
+  },
+  {
     "id": "mxyau7zuh1h2o",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1994",
