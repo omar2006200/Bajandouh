@@ -1,14 +1,14 @@
 [
   {
-    "id": "my0fev95nmrfg",
-    "action": "receipt-received",
-    "title": "تأكيد استلام: 2017",
-    "description": "العميل: اماني سالم طالب باعشن",
+    "id": "my0fb7tf10mkx",
+    "action": "add-order",
+    "title": "طلب جديد: 2083",
+    "description": "",
     "type": "success",
     "orderId": null,
-    "user": "المحل",
-    "time": "23/12/2026 08:48 PM",
-    "ts": 1798048097465,
+    "user": "عمر باحسين",
+    "time": "23/12/2026 08:45 PM",
+    "ts": 1798047927123,
     "month": "2026-12"
   },
   {
