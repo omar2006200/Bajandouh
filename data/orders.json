@@ -310,5 +310,24 @@
     "approvalDate": "23/12/2026 07:44 PM",
     "id": "my0d4h0mv31a9",
     "createdAt": "23/12/2026 07:44 PM"
+  },
+  {
+    "invoice": "2077",
+    "branch": "الرئيسي",
+    "customerId": "mw619cyke97ts",
+    "customerPhone": "770303789",
+    "customer": "محمد عبدالقادر سالم بريكات",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس اصفر + ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 07:46 PM",
+    "approvalDate": "23/12/2026 07:46 PM",
+    "id": "my0d7hzdfy68q",
+    "createdAt": "23/12/2026 07:46 PM"
   }
 ]
