@@ -1,5 +1,17 @@
 [
   {
+    "id": "my0agxyal9by2",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1983",
+    "description": "العميل: عبدالعزيز باراس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 06:29 PM",
+    "ts": 1798039796194,
+    "month": "2026-12"
+  },
+  {
     "id": "my0a7bm38o71j",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2049",
