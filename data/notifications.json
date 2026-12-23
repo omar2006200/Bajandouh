@@ -1,5 +1,19 @@
 [
   {
+    "id": "mxzw9v90xuw0e",
+    "title": "نقل طلبات",
+    "message": "تم نقل 20 طلب إلى قسم \"التي تم نقلها\"",
+    "type": "info",
+    "time": "23/12/2026 11:52 AM",
+    "ts": 1798015951476,
+    "createdBy": "اشرف",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": null,
+    "orderInvoice": null
+  },
+  {
     "id": "mxzw8hzwset7e",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل فاطمة محمد عبدالله القثمي",
@@ -3470,23 +3484,5 @@
     "category": "delivery",
     "orderId": "mxc3olhnb1d3q",
     "orderInvoice": "1700"
-  },
-  {
-    "id": "mxkphcijyggux",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل متجر اوليفيا سعيد احمد سعيد البعوض بن",
-    "type": "success",
-    "time": "12/12/2026 08:45 PM",
-    "ts": 1797097550491,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "1",
-      "عمر باحسين",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxk6wdtf0uuzq",
-    "orderInvoice": "1802"
   }
 ]
