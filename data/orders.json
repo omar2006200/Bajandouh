@@ -430,5 +430,24 @@
     "id": "mxzvs5k8lu8or",
     "createdAt": "23/12/2026 11:38 AM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "2061",
+    "branch": "الرئيسي",
+    "customerId": "mv3vcvjyyjvxl",
+    "customerPhone": "784715917",
+    "customer": "محمد وبران",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 11:52 AM",
+    "approvalDate": "23/12/2026 11:52 AM",
+    "id": "mxzw9k9gzpd3e",
+    "createdAt": "23/12/2026 11:52 AM"
   }
 ]
