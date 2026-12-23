@@ -1,5 +1,17 @@
 [
   {
+    "id": "my0fdz2tqu2ou",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1991",
+    "description": "العميل: ام عبداللطيف باقحوم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 08:47 PM",
+    "ts": 1798048055765,
+    "month": "2026-12"
+  },
+  {
     "id": "my0fdfp623ktd",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1982",
