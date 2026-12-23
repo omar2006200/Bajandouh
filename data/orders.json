@@ -38,5 +38,24 @@
     "id": "mxywjapi4ncfo",
     "createdAt": "22/12/2026 07:12 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "2062",
+    "branch": "الرئيسي",
+    "customerId": "mv23hr3e6f078",
+    "customerPhone": "78892992",
+    "customer": "ام ناصر بامكاندو",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 06:49 PM",
+    "approvalDate": "23/12/2026 06:49 PM",
+    "id": "my0b5jhw2wzh3",
+    "createdAt": "23/12/2026 06:49 PM"
   }
 ]
