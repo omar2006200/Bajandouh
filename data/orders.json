@@ -177,5 +177,24 @@
     "approvalDate": "23/12/2026 07:21 PM",
     "id": "my0cbudfz5d1v",
     "createdAt": "23/12/2026 07:21 PM"
+  },
+  {
+    "invoice": "2070",
+    "branch": "الرئيسي",
+    "customerId": "c138",
+    "customerPhone": "772316151",
+    "customer": "حسن الحمد",
+    "location": "القطن",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 07:23 PM",
+    "approvalDate": "23/12/2026 07:23 PM",
+    "id": "my0ce90egr03t",
+    "createdAt": "23/12/2026 07:23 PM"
   }
 ]
