@@ -1,5 +1,19 @@
 [
   {
+    "id": "my0fa796su7v1",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل صلاح الحداد",
+    "type": "success",
+    "time": "23/12/2026 08:44 PM",
+    "ts": 1798047879738,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxnfkgfuf0upy",
+    "orderInvoice": "1870"
+  },
+  {
     "id": "my0f9wynjnisd",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل عبدالرحمن عماد حمدي التوي",
