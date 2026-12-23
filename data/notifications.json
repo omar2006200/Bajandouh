@@ -1,5 +1,19 @@
 [
   {
+    "id": "my0fdz2t99i1n",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام عبداللطيف باقحوم",
+    "type": "success",
+    "time": "23/12/2026 08:47 PM",
+    "ts": 1798048055765,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxvlzgd4cqdd1",
+    "orderInvoice": "1991"
+  },
+  {
     "id": "my0fdfp6b1qkb",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل اسرار علي مبارك جوبح",
