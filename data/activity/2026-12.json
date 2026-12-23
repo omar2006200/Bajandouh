@@ -1,5 +1,17 @@
 [
   {
+    "id": "my0bwj7vo19sc",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2059",
+    "description": "العميل: ام عبدالرحمن بكير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 07:10 PM",
+    "ts": 1798042203211,
+    "month": "2026-12"
+  },
+  {
     "id": "my0b71pxzqjw5",
     "action": "add-order",
     "title": "طلب جديد: 2064",
