@@ -41280,5 +41280,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "23/12/2026 07:55 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2051",
+    "branch": "الرئيسي",
+    "customerId": "c81",
+    "customerPhone": "7718",
+    "customer": "عائشة ياسر ياسرسالم سعيد بامعافه",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس صغير",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 10:15 AM",
+    "approvalDate": "23/12/2026 09:31 AM",
+    "id": "mxzqqw9eu1yw2",
+    "createdAt": "23/12/2026 09:17 AM",
+    "waSentCount": 0,
+    "transferredAt": "23/12/2026 11:52 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "23/12/2026 08:42 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "23/12/2026 08:42 PM",
+    "archivedBy": "المحل"
   }
 ]
