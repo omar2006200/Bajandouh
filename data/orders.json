@@ -376,7 +376,8 @@
     "updatedAt": "23/12/2026 07:53 PM",
     "approvalDate": "23/12/2026 07:53 PM",
     "id": "my0dg0jzgjq4c",
-    "createdAt": "23/12/2026 07:53 PM"
+    "createdAt": "23/12/2026 07:53 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2080",
@@ -395,6 +396,26 @@
     "updatedAt": "23/12/2026 08:30 PM",
     "approvalDate": "23/12/2026 08:30 PM",
     "id": "my0ero25g252t",
-    "createdAt": "23/12/2026 08:30 PM"
+    "createdAt": "23/12/2026 08:30 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2081",
+    "branch": "الرئيسي",
+    "customerId": "mv5c6bun59pld",
+    "customerPhone": "734205481",
+    "customer": "متجر فيوكه",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 08:43 PM",
+    "approvalDate": "23/12/2026 08:43 PM",
+    "id": "my0f83zbtyeyl",
+    "createdAt": "23/12/2026 08:43 PM"
   }
 ]
