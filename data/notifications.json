@@ -1,5 +1,19 @@
 [
   {
+    "id": "my0fd3jt8nw70",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام الياس يونس بامكاندو",
+    "type": "success",
+    "time": "23/12/2026 08:46 PM",
+    "ts": 1798048014905,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxul8w801ah7b",
+    "orderInvoice": "1974"
+  },
+  {
     "id": "my0fcxic46bew",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل منى عمر مبارك الخامر - أم هاجر ناصر",
