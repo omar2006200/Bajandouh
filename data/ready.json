@@ -1,27 +1,5 @@
 [
   {
-    "invoice": "2039",
-    "branch": "الرئيسي",
-    "customerId": "muz67cxs7p38p",
-    "customerPhone": "772040167",
-    "customer": "فاطمة محمد عبدالله القثمي",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "كيس ل ثلاجة",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "22/12/2026 07:16 PM",
-    "approvalDate": "22/12/2026 07:16 PM",
-    "id": "mxywphfontz1i",
-    "createdAt": "22/12/2026 07:16 PM",
-    "waSentCount": 0,
-    "transferredAt": "23/12/2026 09:01 AM",
-    "transferredBy": "اشرف"
-  },
-  {
     "invoice": "2041",
     "branch": "الرئيسي",
     "customerId": "c64",
