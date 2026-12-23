@@ -1,5 +1,17 @@
 [
   {
+    "id": "my0difkqtxqp4",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1998",
+    "description": "العميل: سالم سعدلله بلعلا",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 07:55 PM",
+    "ts": 1798044904538,
+    "month": "2026-12"
+  },
+  {
     "id": "my0dcy4be72vv",
     "action": "add-order",
     "title": "طلب جديد: 2078",
