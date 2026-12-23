@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxzvy7kqidbie",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2011",
+    "description": "العميل: ام رحيق",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 11:43 AM",
+    "ts": 1798015407578,
+    "month": "2026-12"
+  },
+  {
     "id": "mxzvs5k86aru6",
     "action": "add-order",
     "title": "طلب جديد: 2060",
