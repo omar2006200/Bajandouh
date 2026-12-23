@@ -40680,5 +40680,32 @@
     "receiptUpdatedBy": "اشرف",
     "archivedAt": "23/12/2026 09:04 AM",
     "archivedBy": "اشرف"
+  },
+  {
+    "invoice": "2045",
+    "branch": "الرئيسي",
+    "customerId": "muwwyjvmmrah5",
+    "customerPhone": "770452841",
+    "customer": "ام خالد-770452841",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 07:58 PM",
+    "approvalDate": "22/12/2026 07:58 PM",
+    "id": "mxyy6mfngnp0x",
+    "createdAt": "22/12/2026 07:58 PM",
+    "waSentCount": 0,
+    "transferredAt": "23/12/2026 09:01 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "23/12/2026 09:04 AM",
+    "receiptUpdatedBy": "اشرف",
+    "archivedAt": "23/12/2026 09:04 AM",
+    "archivedBy": "اشرف"
   }
 ]
