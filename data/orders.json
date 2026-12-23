@@ -349,5 +349,24 @@
     "approvalDate": "23/12/2026 10:50 AM",
     "id": "mxzu1wrb6455y",
     "createdAt": "23/12/2026 10:50 AM"
+  },
+  {
+    "invoice": "2056",
+    "branch": "الرئيسي",
+    "customerId": "c123",
+    "customerPhone": "771596075",
+    "customer": "عوض حاج عوض باصلعه",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 11:11 AM",
+    "approvalDate": "23/12/2026 11:11 AM",
+    "id": "mxzusz9wpisw7",
+    "createdAt": "23/12/2026 11:11 AM"
   }
 ]
