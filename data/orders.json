@@ -368,5 +368,24 @@
     "approvalDate": "23/12/2026 11:11 AM",
     "id": "mxzusz9wpisw7",
     "createdAt": "23/12/2026 11:11 AM"
+  },
+  {
+    "invoice": "2057",
+    "branch": "الرئيسي",
+    "customerId": "c76",
+    "customerPhone": "",
+    "customer": "عمار خالد عوض باحشوان متجر الوتين",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 11:12 AM",
+    "approvalDate": "23/12/2026 11:12 AM",
+    "id": "mxzutwgrmv40b",
+    "createdAt": "23/12/2026 11:12 AM"
   }
 ]
