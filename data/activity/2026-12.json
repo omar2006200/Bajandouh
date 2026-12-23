@@ -1,5 +1,17 @@
 [
   {
+    "id": "my0fcan6y3ujf",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1955",
+    "description": "العميل: عمر خالد سعيد بن عبدات",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 08:46 PM",
+    "ts": 1798047977442,
+    "month": "2026-12"
+  },
+  {
     "id": "my0fc2217qxri",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1954",
