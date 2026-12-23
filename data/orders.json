@@ -96,7 +96,8 @@
     "updatedAt": "23/12/2026 07:07 PM",
     "approvalDate": "23/12/2026 07:07 PM",
     "id": "my0bts4ytbdcd",
-    "createdAt": "23/12/2026 07:07 PM"
+    "createdAt": "23/12/2026 07:07 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2066",
@@ -115,7 +116,8 @@
     "updatedAt": "23/12/2026 07:12 PM",
     "approvalDate": "23/12/2026 07:12 PM",
     "id": "my0bzkt88idm1",
-    "createdAt": "23/12/2026 07:12 PM"
+    "createdAt": "23/12/2026 07:12 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2067",
@@ -134,6 +136,26 @@
     "updatedAt": "23/12/2026 07:14 PM",
     "approvalDate": "23/12/2026 07:13 PM",
     "id": "my0c11t6cabxs",
-    "createdAt": "23/12/2026 07:13 PM"
+    "createdAt": "23/12/2026 07:13 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2068",
+    "branch": "الرئيسي",
+    "customerId": "mvdzl70omq7k6",
+    "customerPhone": "775248378",
+    "customer": "ام علي حلة - علي عبدالله صالح باتيس",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 07:16 PM",
+    "approvalDate": "23/12/2026 07:16 PM",
+    "id": "my0c4cehiqih7",
+    "createdAt": "23/12/2026 07:16 PM"
   }
 ]
