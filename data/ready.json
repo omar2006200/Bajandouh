@@ -1,27 +1,5 @@
 [
   {
-    "invoice": "2041",
-    "branch": "الرئيسي",
-    "customerId": "c64",
-    "customerPhone": "7",
-    "customer": "ام احمد شهاب مهاء عبدالله محمد بامثقال",
-    "location": "الشحر",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "سامي حيدر",
-    "driverPhone": "772974809",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "22/12/2026 07:25 PM",
-    "approvalDate": "22/12/2026 07:25 PM",
-    "id": "mxyx0bhhe1r41",
-    "createdAt": "22/12/2026 07:25 PM",
-    "waSentCount": 0,
-    "transferredAt": "23/12/2026 09:01 AM",
-    "transferredBy": "اشرف"
-  },
-  {
     "invoice": "2042",
     "branch": "الرئيسي",
     "customerId": "c139",
