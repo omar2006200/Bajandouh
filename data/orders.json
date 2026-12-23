@@ -26,15 +26,15 @@
     "customerPhone": "773465216",
     "customer": "عمر ابراهيم سبيت صحاليل",
     "location": "الشحر",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "موصل",
     "driver": "سامي حيدر",
     "driverPhone": "772974809",
     "notes": "كرتون + سله",
     "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "22/12/2026 06:28 PM",
-    "approvalDate": "",
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 11:47 AM",
+    "approvalDate": "23/12/2026 11:47 AM",
     "id": "mxyuzvwwddxt1",
     "createdAt": "22/12/2026 06:28 PM",
     "waSentCount": 0
@@ -430,7 +430,8 @@
     "updatedAt": "23/12/2026 11:38 AM",
     "approvalDate": "23/12/2026 11:38 AM",
     "id": "mxzvr855ymr8d",
-    "createdAt": "23/12/2026 11:38 AM"
+    "createdAt": "23/12/2026 11:38 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2060",
@@ -449,6 +450,7 @@
     "updatedAt": "23/12/2026 11:38 AM",
     "approvalDate": "23/12/2026 11:38 AM",
     "id": "mxzvs5k8lu8or",
-    "createdAt": "23/12/2026 11:38 AM"
+    "createdAt": "23/12/2026 11:38 AM",
+    "waSentCount": 0
   }
 ]
