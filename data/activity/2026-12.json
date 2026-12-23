@@ -1,5 +1,29 @@
 [
   {
+    "id": "my0fdfp623ktd",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1982",
+    "description": "العميل: اسرار علي مبارك جوبح",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 08:47 PM",
+    "ts": 1798048030650,
+    "month": "2026-12"
+  },
+  {
+    "id": "my0fda8pib7xk",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1981",
+    "description": "العميل: علي محمود بن صديق",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 08:47 PM",
+    "ts": 1798048023577,
+    "month": "2026-12"
+  },
+  {
     "id": "my0fd3jt2rl3z",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1974",
