@@ -168,5 +168,27 @@
     "waSentCount": 0,
     "returnedAt": "23/12/2026 09:02 AM",
     "returnedBy": "اشرف"
+  },
+  {
+    "invoice": "2046",
+    "branch": "الرئيسي",
+    "customerId": "mv5bbl5f2xy1o",
+    "customerPhone": "776159714",
+    "customer": "لينا انور عبداللاه البيتي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 09:02 AM",
+    "approvalDate": "22/12/2026 07:58 PM",
+    "id": "mxyy77ihz1xmj",
+    "createdAt": "22/12/2026 07:58 PM",
+    "waSentCount": 0,
+    "returnedAt": "23/12/2026 09:02 AM",
+    "returnedBy": "اشرف"
   }
 ]
