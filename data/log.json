@@ -40653,5 +40653,32 @@
     "receiptUpdatedBy": "اشرف",
     "archivedAt": "23/12/2026 09:01 AM",
     "archivedBy": "اشرف"
+  },
+  {
+    "invoice": "2040",
+    "branch": "الرئيسي",
+    "customerId": "mvibyjgne1eit",
+    "customerPhone": "739061460",
+    "customer": "اشواق عبدالله - منال عبدالله عبود باجويبر",
+    "location": "فوه",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس مع حمد بيشلها",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "22/12/2026 07:23 PM",
+    "approvalDate": "22/12/2026 07:23 PM",
+    "id": "mxywyk4shzn7q",
+    "createdAt": "22/12/2026 07:23 PM",
+    "waSentCount": 0,
+    "transferredAt": "23/12/2026 09:01 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "23/12/2026 09:04 AM",
+    "receiptUpdatedBy": "اشرف",
+    "archivedAt": "23/12/2026 09:04 AM",
+    "archivedBy": "اشرف"
   }
 ]
