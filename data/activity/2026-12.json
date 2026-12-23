@@ -1,5 +1,29 @@
 [
   {
+    "id": "my07nvlc08pxd",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2056",
+    "description": "العميل: عوض حاج عوض باصلعه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 05:11 PM",
+    "ts": 1798035080880,
+    "month": "2026-12"
+  },
+  {
+    "id": "my07kggutd6fo",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 05:08 PM",
+    "ts": 1798034921310,
+    "month": "2026-12"
+  },
+  {
     "id": "my07awyyuc952",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2044",
