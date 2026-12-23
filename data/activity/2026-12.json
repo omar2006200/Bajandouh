@@ -1,5 +1,17 @@
 [
   {
+    "id": "my0gy7yp3kdzg",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1779",
+    "description": "العميل: حسن خالد باقيس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 09:31 PM",
+    "ts": 1798050680017,
+    "month": "2026-12"
+  },
+  {
     "id": "my0fflexh87qw",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2047",
