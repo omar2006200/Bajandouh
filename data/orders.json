@@ -57,5 +57,24 @@
     "approvalDate": "23/12/2026 06:49 PM",
     "id": "my0b5jhw2wzh3",
     "createdAt": "23/12/2026 06:49 PM"
+  },
+  {
+    "invoice": "2064",
+    "branch": "الرئيسي",
+    "customerId": "mvie8zahzi3kd",
+    "customerPhone": "739543675",
+    "customer": "متجر لافندر - ام زايد",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 06:50 PM",
+    "approvalDate": "23/12/2026 06:50 PM",
+    "id": "my0b71pxpl3ja",
+    "createdAt": "23/12/2026 06:50 PM"
   }
 ]
