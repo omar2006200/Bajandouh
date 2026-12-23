@@ -1,5 +1,17 @@
 [
   {
+    "id": "my092d5tnjhvc",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2031",
+    "description": "العميل: ام محمد بابكير فاطمة عمر سالم باسيف",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 05:50 PM",
+    "ts": 1798037436449,
+    "month": "2026-12"
+  },
+  {
     "id": "my08bfldl9aib",
     "action": "edit-transferred",
     "title": "تعديل مُنقل: 2031",
