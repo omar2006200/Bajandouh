@@ -40734,5 +40734,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "23/12/2026 10:03 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2007",
+    "branch": "الرئيسي",
+    "customerId": "c106",
+    "customerPhone": "",
+    "customer": "ام حفصة بافقيه شفاء علوي عبدالاه البيتي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "21/12/2026 05:24 PM",
+    "approvalDate": "21/12/2026 05:24 PM",
+    "id": "mxxd8mefkn1ml",
+    "createdAt": "21/12/2026 05:24 PM",
+    "transferredAt": "21/12/2026 05:46 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "waSentCount": 0,
+    "receiptUpdatedAt": "23/12/2026 11:28 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "23/12/2026 11:28 AM",
+    "archivedBy": "المحل"
   }
 ]
