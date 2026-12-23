@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxzw8hzwgstou",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2039",
+    "description": "العميل: فاطمة محمد عبدالله القثمي",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "23/12/2026 11:51 AM",
+    "ts": 1798015887644,
+    "month": "2026-12"
+  },
+  {
     "id": "mxzw8b9pggwuo",
     "action": "move-transferred",
     "title": "نقل 1 طلب",
