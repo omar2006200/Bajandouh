@@ -330,5 +330,24 @@
     "approvalDate": "23/12/2026 10:31 AM",
     "id": "mxztd1i4c5a6p",
     "createdAt": "23/12/2026 10:31 AM"
+  },
+  {
+    "invoice": "2055",
+    "branch": "الرئيسي",
+    "customerId": "mvp2lqy3jphfk",
+    "customerPhone": "771036595",
+    "customer": "احمد محمد محسن",
+    "location": "شبوة - الروضة",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب باحاج",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 10:50 AM",
+    "approvalDate": "23/12/2026 10:50 AM",
+    "id": "mxzu1wrb6455y",
+    "createdAt": "23/12/2026 10:50 AM"
   }
 ]
