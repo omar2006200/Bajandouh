@@ -253,5 +253,24 @@
     "approvalDate": "23/12/2026 07:40 PM",
     "id": "my0cz9wvq7qe5",
     "createdAt": "23/12/2026 07:40 PM"
+  },
+  {
+    "invoice": "2074",
+    "branch": "الرئيسي",
+    "customerId": "mx1zxc16z739a",
+    "customerPhone": "774280009",
+    "customer": "ام اسيل محمد باحويرث",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 07:41 PM",
+    "approvalDate": "23/12/2026 07:41 PM",
+    "id": "my0d0jfb51g9n",
+    "createdAt": "23/12/2026 07:41 PM"
   }
 ]
