@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxzvennrs737q",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2007",
+    "description": "العميل: ام حفصة بافقيه شفاء علوي عبدالاه البيتي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 11:28 AM",
+    "ts": 1798014495303,
+    "month": "2026-12"
+  },
+  {
     "id": "mxzuv1oih6prs",
     "action": "add-order",
     "title": "طلب جديد: 2058",
