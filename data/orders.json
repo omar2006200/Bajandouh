@@ -156,6 +156,26 @@
     "updatedAt": "23/12/2026 07:16 PM",
     "approvalDate": "23/12/2026 07:16 PM",
     "id": "my0c4cehiqih7",
-    "createdAt": "23/12/2026 07:16 PM"
+    "createdAt": "23/12/2026 07:16 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2069",
+    "branch": "الرئيسي",
+    "customerId": "c55",
+    "customerPhone": "780874240",
+    "customer": "ام سعيد مسجد ثروه احمد محمد دعكيك",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس ازرق",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 07:21 PM",
+    "approvalDate": "23/12/2026 07:21 PM",
+    "id": "my0cbudfz5d1v",
+    "createdAt": "23/12/2026 07:21 PM"
   }
 ]
