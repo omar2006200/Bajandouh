@@ -416,6 +416,26 @@
     "updatedAt": "23/12/2026 08:43 PM",
     "approvalDate": "23/12/2026 08:43 PM",
     "id": "my0f83zbtyeyl",
-    "createdAt": "23/12/2026 08:43 PM"
+    "createdAt": "23/12/2026 08:43 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2082",
+    "branch": "الرئيسي",
+    "customerId": "mv24pdmdscrpj",
+    "customerPhone": "736912781",
+    "customer": "ياسر محمد اللطف العسكري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 08:44 PM",
+    "approvalDate": "23/12/2026 08:44 PM",
+    "id": "my0f9td743pei",
+    "createdAt": "23/12/2026 08:44 PM"
   }
 ]
