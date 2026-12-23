@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxzsdlie6ypa2",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2020",
+    "description": "العميل: هشام محمد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 10:03 AM",
+    "ts": 1798009407014,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxzsd95n89u7p",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "23/12/2026 10:03 AM",
+    "ts": 1798009391003,
+    "month": "2026-12"
+  },
+  {
     "id": "mxzr9yvb63xey",
     "action": "edit-order",
     "title": "تعديل: 2051",
