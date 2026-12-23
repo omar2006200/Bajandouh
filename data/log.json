@@ -41253,5 +41253,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "23/12/2026 07:19 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "1998",
+    "branch": "الرئيسي",
+    "customerId": "mv5h6jqfbjhfa",
+    "customerPhone": "770348423",
+    "customer": "سالم سعدلله بلعلا",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "20/12/2026 07:17 PM",
+    "approvalDate": "20/12/2026 07:17 PM",
+    "id": "mxw1uzjeyo4pk",
+    "createdAt": "20/12/2026 07:17 PM",
+    "waSentCount": 0,
+    "transferredAt": "21/12/2026 05:46 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "23/12/2026 07:55 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "23/12/2026 07:55 PM",
+    "archivedBy": "المحل"
   }
 ]
