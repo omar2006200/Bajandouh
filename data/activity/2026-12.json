@@ -1,5 +1,17 @@
 [
   {
+    "id": "my0cyzoodgn9q",
+    "action": "add-customer",
+    "title": "إضافة: عزمي خالد عوض بامسلم",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "23/12/2026 07:39 PM",
+    "ts": 1798043997480,
+    "month": "2026-12"
+  },
+  {
     "id": "my0cwntffmnkt",
     "action": "add-order",
     "title": "طلب جديد: 2072",
