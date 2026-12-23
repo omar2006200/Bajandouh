@@ -234,5 +234,24 @@
     "approvalDate": "23/12/2026 07:38 PM",
     "id": "my0cwntfzskwu",
     "createdAt": "23/12/2026 07:38 PM"
+  },
+  {
+    "invoice": "2073",
+    "branch": "الرئيسي",
+    "customerId": "my0cyzooyy6py",
+    "customerPhone": "782426083",
+    "customer": "عزمي خالد عوض بامسلم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس ازرق",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 07:40 PM",
+    "approvalDate": "23/12/2026 07:40 PM",
+    "id": "my0cz9wvq7qe5",
+    "createdAt": "23/12/2026 07:40 PM"
   }
 ]
