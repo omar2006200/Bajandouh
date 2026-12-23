@@ -387,5 +387,24 @@
     "approvalDate": "23/12/2026 11:12 AM",
     "id": "mxzutwgrmv40b",
     "createdAt": "23/12/2026 11:12 AM"
+  },
+  {
+    "invoice": "2058",
+    "branch": "الرئيسي",
+    "customerId": "c109",
+    "customerPhone": "775852787",
+    "customer": "ام عبدالله العماري",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 11:13 AM",
+    "approvalDate": "23/12/2026 11:13 AM",
+    "id": "mxzuv1oido6h9",
+    "createdAt": "23/12/2026 11:13 AM"
   }
 ]
