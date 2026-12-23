@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxztct5qlvyto",
+    "action": "add-customer",
+    "title": "إضافة: نور احمد عبدالله محمد",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "23/12/2026 10:30 AM",
+    "ts": 1798011049886,
+    "month": "2026-12"
+  },
+  {
     "id": "mxzstshve28ap",
     "action": "edit-order",
     "title": "تعديل: 2049",
