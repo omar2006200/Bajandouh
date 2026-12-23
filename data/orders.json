@@ -230,7 +230,8 @@
     "updatedAt": "23/12/2026 09:30 AM",
     "approvalDate": "23/12/2026 09:30 AM",
     "id": "mxzqassepql8n",
-    "createdAt": "23/12/2026 09:05 AM"
+    "createdAt": "23/12/2026 09:05 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2049",
@@ -249,7 +250,8 @@
     "updatedAt": "23/12/2026 09:30 AM",
     "approvalDate": "23/12/2026 09:30 AM",
     "id": "mxzqgtw71idzy",
-    "createdAt": "23/12/2026 09:09 AM"
+    "createdAt": "23/12/2026 09:09 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2050",
@@ -268,7 +270,8 @@
     "updatedAt": "23/12/2026 09:31 AM",
     "approvalDate": "23/12/2026 09:31 AM",
     "id": "mxzqqw9eu1yw2",
-    "createdAt": "23/12/2026 09:17 AM"
+    "createdAt": "23/12/2026 09:17 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2051",
@@ -287,6 +290,26 @@
     "updatedAt": "23/12/2026 09:32 AM",
     "approvalDate": "23/12/2026 09:32 AM",
     "id": "mxzqumv5jxqr6",
-    "createdAt": "23/12/2026 09:20 AM"
+    "createdAt": "23/12/2026 09:20 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2052",
+    "branch": "الرئيسي",
+    "customerId": "c188",
+    "customerPhone": "773465216",
+    "customer": "عمر ابراهيم سبيت صحاليل",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 10:14 AM",
+    "approvalDate": "23/12/2026 10:14 AM",
+    "id": "mxzssdkk6fsur",
+    "createdAt": "23/12/2026 10:14 AM"
   }
 ]
