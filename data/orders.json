@@ -366,7 +366,7 @@
     "customerPhone": "779335044",
     "customer": "عثمان عبدالكريم قاسم البجيري",
     "location": "المسافر",
-    "status": "قيد التجهيز",
+    "status": "جاهز",
     "receiptMethod": "مكتب",
     "driver": "مكتب الجعيدي",
     "driverPhone": "لايوجد",
@@ -374,7 +374,7 @@
     "customData": {},
     "lastEditBy": "عمر باحسين",
     "updatedAt": "23/12/2026 07:53 PM",
-    "approvalDate": "",
+    "approvalDate": "23/12/2026 07:53 PM",
     "id": "my0dg0jzgjq4c",
     "createdAt": "23/12/2026 07:53 PM"
   }
