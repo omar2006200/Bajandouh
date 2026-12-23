@@ -1,5 +1,17 @@
 [
   {
+    "id": "mxzq9pca3fcqs",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2045",
+    "description": "العميل: ام خالد-770452841",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "23/12/2026 09:04 AM",
+    "ts": 1798005866122,
+    "month": "2026-12"
+  },
+  {
     "id": "mxzq9evu3mim7",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2040",
