@@ -1,14 +1,14 @@
 [
   {
-    "id": "my0f83zbvexf6",
-    "action": "add-order",
-    "title": "طلب جديد: 2081",
-    "description": "",
+    "id": "my0fc2217qxri",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1954",
+    "description": "العميل: فاطمة وليد محمد حنتوي",
     "type": "success",
     "orderId": null,
-    "user": "عمر باحسين",
-    "time": "23/12/2026 08:43 PM",
-    "ts": 1798047782183,
+    "user": "المحل",
+    "time": "23/12/2026 08:46 PM",
+    "ts": 1798047966313,
     "month": "2026-12"
   },
   {
