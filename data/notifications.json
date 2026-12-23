@@ -3450,23 +3450,5 @@
     "category": "delivery",
     "orderId": "mxm4i11rh43ii",
     "orderInvoice": "1846"
-  },
-  {
-    "id": "mxne05wtald94",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل عبدالحافظ أحمد مبارك باغويطة",
-    "type": "success",
-    "time": "14/12/2026 05:47 PM",
-    "ts": 1797259671533,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxmyzfdxegnct",
-    "orderInvoice": "1856"
   }
 ]
