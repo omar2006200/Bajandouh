@@ -102,5 +102,27 @@
     "waSentCount": 0,
     "returnedAt": "23/12/2026 09:02 AM",
     "returnedBy": "اشرف"
+  },
+  {
+    "invoice": "2042",
+    "branch": "الرئيسي",
+    "customerId": "c139",
+    "customerPhone": "",
+    "customer": "متجر اوليفيا سعيد احمد سعيد البعوض بن",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 09:02 AM",
+    "approvalDate": "22/12/2026 07:28 PM",
+    "id": "mxyx51f8tahd9",
+    "createdAt": "22/12/2026 07:28 PM",
+    "waSentCount": 0,
+    "returnedAt": "23/12/2026 09:02 AM",
+    "returnedBy": "اشرف"
   }
 ]
