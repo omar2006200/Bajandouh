@@ -1,5 +1,29 @@
 [
   {
+    "id": "mxzq5zv9br40r",
+    "action": "bulk-transfer",
+    "title": "تحويل جماعي: 7",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "23/12/2026 09:01 AM",
+    "ts": 1798005693141,
+    "month": "2026-12"
+  },
+  {
+    "id": "mxzq5wthxwka1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2030",
+    "description": "العميل: محمد ماجد سليمان الجعيدي - خالد بن حترش",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "23/12/2026 09:01 AM",
+    "ts": 1798005689189,
+    "month": "2026-12"
+  },
+  {
     "id": "mxzq5pfndjdse",
     "action": "transfer-single",
     "title": "تحويل: 2040",
