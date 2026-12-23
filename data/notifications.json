@@ -1,5 +1,19 @@
 [
   {
+    "id": "my0fda8prl0yc",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل علي محمود بن صديق",
+    "type": "success",
+    "time": "23/12/2026 08:47 PM",
+    "ts": 1798048023577,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxvjuftizei4k",
+    "orderInvoice": "1981"
+  },
+  {
     "id": "my0fd3jt8nw70",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام الياس يونس بامكاندو",
@@ -3462,23 +3476,5 @@
     "category": "delivery",
     "orderId": "mxlj8n1lqzfpu",
     "orderInvoice": "1826"
-  },
-  {
-    "id": "mxn1t6274g81y",
-    "title": "نقل طلبات",
-    "message": "تم نقل 21 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "14/12/2026 12:06 PM",
-    "ts": 1797239189743,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "1",
-      "عمر باحسين",
-      "المحل"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
