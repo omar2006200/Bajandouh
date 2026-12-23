@@ -1,5 +1,19 @@
 [
   {
+    "id": "my0hkr26coj3u",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل جمال خالد عوض باحشوان متجر الورد",
+    "type": "success",
+    "time": "23/12/2026 09:48 PM",
+    "ts": 1798051731198,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxzvs5k8lu8or",
+    "orderInvoice": "2060"
+  },
+  {
     "id": "my0gy7yqdt4y0",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل حسن خالد باقيس",
@@ -3408,23 +3422,5 @@
     "category": "delivery",
     "orderId": "mxm576c79co5n",
     "orderInvoice": "1854"
-  },
-  {
-    "id": "mxnjam3m7s8qr",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ناصر احمد",
-    "type": "success",
-    "time": "14/12/2026 08:15 PM",
-    "ts": 1797268557154,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxmz72mz8udpr",
-    "orderInvoice": "1859"
   }
 ]
