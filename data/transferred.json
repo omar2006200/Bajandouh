@@ -1125,28 +1125,5 @@
     "transferredAt": "24/12/2026 09:06 PM",
     "transferredBy": "عمر باحسين",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "2130",
-    "branch": "الرئيسي",
-    "customerId": "c164",
-    "customerPhone": "7",
-    "customer": "ام مروان حميد انور عمر عبدالله بن فرج",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "كيس مع عمر باحسين",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "24/12/2026 07:57 PM",
-    "approvalDate": "24/12/2026 07:57 PM",
-    "id": "my1t1olzabxkp",
-    "createdAt": "24/12/2026 07:57 PM",
-    "waSentCount": 0,
-    "transferredAt": "24/12/2026 09:06 PM",
-    "transferredBy": "عمر باحسين",
-    "receiptStatus": "لا"
   }
 ]
