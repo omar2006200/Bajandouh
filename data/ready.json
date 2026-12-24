@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "invoice": "2123",
+    "branch": "الرئيسي",
+    "customerId": "muz9aoqbnvvrn",
+    "customerPhone": "776497405",
+    "customer": "ام ابراهيم  محمد باموسى",
+    "location": "فوة",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس لثلاجة حضرموت",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 07:18 PM",
+    "approvalDate": "24/12/2026 07:18 PM",
+    "id": "my1rmt3okpf0i",
+    "createdAt": "24/12/2026 07:18 PM",
+    "waSentCount": 0,
+    "transferredAt": "24/12/2026 09:05 PM",
+    "transferredBy": "عمر باحسين"
+  }
+]
