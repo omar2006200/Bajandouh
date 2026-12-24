@@ -1,5 +1,17 @@
 [
   {
+    "id": "my1vkclarfs6l",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2097",
+    "description": "العميل: محمد احمد عوض غصان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "24/12/2026 09:08 PM",
+    "ts": 1798135693246,
+    "month": "2026-12"
+  },
+  {
     "id": "my1urbbecpzdx",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2081",
