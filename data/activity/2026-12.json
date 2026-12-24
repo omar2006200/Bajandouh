@@ -1,5 +1,17 @@
 [
   {
+    "id": "my1n5llsuurrx",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2084",
+    "description": "العميل: سوزان محمد بلبحيث",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "24/12/2026 05:12 PM",
+    "ts": 1798121568160,
+    "month": "2026-12"
+  },
+  {
     "id": "my1n435cwjxin",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2046",
