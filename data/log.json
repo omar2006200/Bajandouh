@@ -42123,5 +42123,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "24/12/2026 12:50 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2023",
+    "branch": "الرئيسي",
+    "customerId": "mvrt59uvasc13",
+    "customerPhone": "770427146",
+    "customer": "عبدالرحمن احمد سعيد الكربي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "22/12/2026 11:32 AM",
+    "approvalDate": "22/12/2026 11:32 AM",
+    "id": "mxyg42wxcubu2",
+    "createdAt": "22/12/2026 11:32 AM",
+    "waSentCount": 0,
+    "transferredAt": "22/12/2026 04:46 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "24/12/2026 04:58 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "24/12/2026 04:58 PM",
+    "archivedBy": "المحل"
   }
 ]
