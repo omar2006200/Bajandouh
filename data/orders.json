@@ -418,5 +418,24 @@
     "approvalDate": "24/12/2026 08:26 PM",
     "id": "my1u2acn49gmi",
     "createdAt": "24/12/2026 08:26 PM"
+  },
+  {
+    "invoice": "2133",
+    "branch": "الرئيسي",
+    "customerId": "muzb431vh29ow",
+    "customerPhone": "772864318",
+    "customer": "ام جود الشحر هاله حفيظ خميس باسواد",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس تبع السابق",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 08:27 PM",
+    "approvalDate": "24/12/2026 08:27 PM",
+    "id": "my1u40jfd8al8",
+    "createdAt": "24/12/2026 08:27 PM"
   }
 ]
