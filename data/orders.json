@@ -322,26 +322,6 @@
     "waSentCount": 0
   },
   {
-    "invoice": "2129",
-    "branch": "الرئيسي",
-    "customerId": "my1sy19x7tgm3",
-    "customerPhone": "775529850",
-    "customer": "ام يوسف جوبان",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس + مرايه",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "24/12/2026 07:55 PM",
-    "approvalDate": "24/12/2026 07:55 PM",
-    "id": "my1synmz05trl",
-    "createdAt": "24/12/2026 07:55 PM",
-    "waSentCount": 0
-  },
-  {
     "invoice": "2130",
     "branch": "الرئيسي",
     "customerId": "c164",
