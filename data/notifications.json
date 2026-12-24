@@ -3440,23 +3440,5 @@
     "category": "delivery",
     "orderId": "mxoxcx872v7xe",
     "orderInvoice": "1898"
-  },
-  {
-    "id": "mxq6qup4tt13j",
-    "title": "نقل طلبات",
-    "message": "تم نقل 27 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "16/12/2026 04:47 PM",
-    "ts": 1797428878312,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "المحل"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
