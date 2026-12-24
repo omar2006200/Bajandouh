@@ -833,5 +833,24 @@
     "approvalDate": "24/12/2026 12:11 PM",
     "id": "my1cedw7afxe7",
     "createdAt": "24/12/2026 12:11 PM"
+  },
+  {
+    "invoice": "2103",
+    "branch": "الرئيسي",
+    "customerId": "muz6wlsfeer7b",
+    "customerPhone": "780848250",
+    "customer": "نور عبدالله محفوظ لجرب",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 12:12 PM",
+    "approvalDate": "24/12/2026 12:12 PM",
+    "id": "my1cezz6ad3b9",
+    "createdAt": "24/12/2026 12:12 PM"
   }
 ]
