@@ -710,10 +710,10 @@
     "receiptMethod": "المحل",
     "driver": "عبدالرحمن باجندوح",
     "driverPhone": "733853185",
-    "notes": "كيس",
+    "notes": "كرتون",
     "customData": {},
     "lastEditBy": "اشرف",
-    "updatedAt": "24/12/2026 12:05 PM",
+    "updatedAt": "24/12/2026 12:44 PM",
     "approvalDate": "24/12/2026 12:05 PM",
     "id": "my1c5sc82v83d",
     "createdAt": "24/12/2026 12:05 PM",
@@ -1016,7 +1016,8 @@
     "updatedAt": "24/12/2026 12:17 PM",
     "approvalDate": "24/12/2026 12:17 PM",
     "id": "my1clofw96n2w",
-    "createdAt": "24/12/2026 12:17 PM"
+    "createdAt": "24/12/2026 12:17 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2112",
@@ -1035,7 +1036,8 @@
     "updatedAt": "24/12/2026 12:17 PM",
     "approvalDate": "24/12/2026 12:17 PM",
     "id": "my1cmbf0a184d",
-    "createdAt": "24/12/2026 12:17 PM"
+    "createdAt": "24/12/2026 12:17 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2113",
@@ -1054,7 +1056,8 @@
     "updatedAt": "24/12/2026 12:31 PM",
     "approvalDate": "24/12/2026 12:31 PM",
     "id": "my1d4h1vy926u",
-    "createdAt": "24/12/2026 12:31 PM"
+    "createdAt": "24/12/2026 12:31 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2114",
@@ -1073,6 +1076,7 @@
     "updatedAt": "24/12/2026 12:34 PM",
     "approvalDate": "24/12/2026 12:34 PM",
     "id": "my1d7kcjn6a7w",
-    "createdAt": "24/12/2026 12:34 PM"
+    "createdAt": "24/12/2026 12:34 PM",
+    "waSentCount": 0
   }
 ]
