@@ -928,5 +928,24 @@
     "approvalDate": "24/12/2026 12:14 PM",
     "id": "my1ci2t85xt6o",
     "createdAt": "24/12/2026 12:14 PM"
+  },
+  {
+    "invoice": "2108",
+    "branch": "الرئيسي",
+    "customerId": "mvqvner8ss691",
+    "customerPhone": "737509410",
+    "customer": "ام امير - مروان سعيد عمر الحامدي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 12:15 PM",
+    "approvalDate": "24/12/2026 12:15 PM",
+    "id": "my1ciun9hb95e",
+    "createdAt": "24/12/2026 12:15 PM"
   }
 ]
