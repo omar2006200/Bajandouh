@@ -1,5 +1,17 @@
 [
   {
+    "id": "my1ofk1uqdj5y",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2064",
+    "description": "العميل: متجر لافندر - ام زايد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "24/12/2026 05:48 PM",
+    "ts": 1798123712322,
+    "month": "2026-12"
+  },
+  {
     "id": "my1nsfqc2altr",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2086",
