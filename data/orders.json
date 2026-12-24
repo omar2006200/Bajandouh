@@ -218,7 +218,8 @@
     "updatedAt": "24/12/2026 07:15 PM",
     "approvalDate": "24/12/2026 07:15 PM",
     "id": "my1rj9ojcgnkq",
-    "createdAt": "24/12/2026 07:15 PM"
+    "createdAt": "24/12/2026 07:15 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2123",
@@ -237,7 +238,8 @@
     "updatedAt": "24/12/2026 07:18 PM",
     "approvalDate": "24/12/2026 07:18 PM",
     "id": "my1rmt3okpf0i",
-    "createdAt": "24/12/2026 07:18 PM"
+    "createdAt": "24/12/2026 07:18 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2124",
@@ -256,6 +258,26 @@
     "updatedAt": "24/12/2026 07:19 PM",
     "approvalDate": "24/12/2026 07:19 PM",
     "id": "my1rnpuyudl72",
-    "createdAt": "24/12/2026 07:18 PM"
+    "createdAt": "24/12/2026 07:18 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2125",
+    "branch": "الرئيسي",
+    "customerId": "my1s0w0xrk8c3",
+    "customerPhone": "779588548",
+    "customer": "اسامه محمد احمد عتش",
+    "location": "شبوه",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب باحاج",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 07:29 PM",
+    "approvalDate": "24/12/2026 07:29 PM",
+    "id": "my1s17rg2chnh",
+    "createdAt": "24/12/2026 07:29 PM"
   }
 ]
