@@ -42368,5 +42368,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "24/12/2026 06:07 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2088",
+    "branch": "الرئيسي",
+    "customerId": "c162",
+    "customerPhone": "77315597",
+    "customer": "أم عوض باسباع",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس ازرق",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 11:39 AM",
+    "approvalDate": "24/12/2026 11:39 AM",
+    "id": "my1b8dyqtv6jl",
+    "createdAt": "24/12/2026 11:39 AM",
+    "waSentCount": 0,
+    "transferredAt": "24/12/2026 05:01 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "24/12/2026 06:09 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "24/12/2026 06:09 PM",
+    "archivedBy": "المحل"
   }
 ]
