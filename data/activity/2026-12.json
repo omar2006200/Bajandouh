@@ -1,5 +1,17 @@
 [
   {
+    "id": "my16mrrq959ma",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2055",
+    "description": "العميل: احمد محمد محسن",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "24/12/2026 09:30 AM",
+    "ts": 1798093815830,
+    "month": "2026-12"
+  },
+  {
     "id": "my161tkrwshlc",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2042",
