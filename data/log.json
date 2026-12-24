@@ -42341,5 +42341,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "24/12/2026 06:06 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2115",
+    "branch": "الرئيسي",
+    "customerId": "c116",
+    "customerPhone": "772663032",
+    "customer": "متجر ايلا",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 12:47 PM",
+    "approvalDate": "24/12/2026 12:47 PM",
+    "id": "my1doffchsunr",
+    "createdAt": "24/12/2026 12:47 PM",
+    "transferredAt": "24/12/2026 05:01 PM",
+    "transferredBy": "عمر باحسين",
+    "waSentCount": 0,
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "24/12/2026 06:07 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "24/12/2026 06:07 PM",
+    "archivedBy": "المحل"
   }
 ]
