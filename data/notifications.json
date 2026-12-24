@@ -1,5 +1,19 @@
 [
   {
+    "id": "my1vilgz1yojf",
+    "title": "نقل طلبات",
+    "message": "تم نقل 4 طلب إلى قسم \"التي تم نقلها\"",
+    "type": "info",
+    "time": "24/12/2026 09:06 PM",
+    "ts": 1798135611444,
+    "createdBy": "عمر باحسين",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": null,
+    "orderInvoice": null
+  },
+  {
     "id": "my1vkclaa2s8g",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل محمد احمد عوض غصان",
@@ -3408,23 +3422,5 @@
     "category": "delivery",
     "orderId": "mxougasy2evkj",
     "orderInvoice": "1893"
-  },
-  {
-    "id": "mxqa3zfn1a3jh",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام يوسف سهيل خديجه عوض عمر برعيه",
-    "type": "success",
-    "time": "16/12/2026 06:22 PM",
-    "ts": 1797434529827,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxedk9zh0ltv6",
-    "orderInvoice": "1731"
   }
 ]
