@@ -222,26 +222,6 @@
     "waSentCount": 0
   },
   {
-    "invoice": "2123",
-    "branch": "الرئيسي",
-    "customerId": "muz9aoqbnvvrn",
-    "customerPhone": "776497405",
-    "customer": "ام ابراهيم  محمد باموسى",
-    "location": "فوة",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "كيس لثلاجة حضرموت",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "24/12/2026 07:18 PM",
-    "approvalDate": "24/12/2026 07:18 PM",
-    "id": "my1rmt3okpf0i",
-    "createdAt": "24/12/2026 07:18 PM",
-    "waSentCount": 0
-  },
-  {
     "invoice": "2124",
     "branch": "الرئيسي",
     "customerId": "muwxs0t663yqg",
@@ -398,7 +378,8 @@
     "updatedAt": "24/12/2026 08:22 PM",
     "approvalDate": "24/12/2026 08:22 PM",
     "id": "my1txpj03etid",
-    "createdAt": "24/12/2026 08:22 PM"
+    "createdAt": "24/12/2026 08:22 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2132",
@@ -417,7 +398,8 @@
     "updatedAt": "24/12/2026 08:26 PM",
     "approvalDate": "24/12/2026 08:26 PM",
     "id": "my1u2acn49gmi",
-    "createdAt": "24/12/2026 08:26 PM"
+    "createdAt": "24/12/2026 08:26 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2133",
@@ -436,7 +418,8 @@
     "updatedAt": "24/12/2026 08:27 PM",
     "approvalDate": "24/12/2026 08:27 PM",
     "id": "my1u40jfd8al8",
-    "createdAt": "24/12/2026 08:27 PM"
+    "createdAt": "24/12/2026 08:27 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2134",
@@ -455,7 +438,8 @@
     "updatedAt": "24/12/2026 08:29 PM",
     "approvalDate": "24/12/2026 08:29 PM",
     "id": "my1u6vmotqmw5",
-    "createdAt": "24/12/2026 08:29 PM"
+    "createdAt": "24/12/2026 08:29 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2135",
@@ -474,6 +458,7 @@
     "updatedAt": "24/12/2026 08:31 PM",
     "approvalDate": "24/12/2026 08:31 PM",
     "id": "my1u994wg5mlm",
-    "createdAt": "24/12/2026 08:31 PM"
+    "createdAt": "24/12/2026 08:31 PM",
+    "waSentCount": 0
   }
 ]
