@@ -1,5 +1,19 @@
 [
   {
+    "id": "my1nsedhvijzi",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل فهمي حسن بادبيس",
+    "type": "success",
+    "time": "24/12/2026 05:30 PM",
+    "ts": 1798122631877,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my0fb7tfvd8ky",
+    "orderInvoice": "2083"
+  },
+  {
     "id": "my1n5llsuf62s",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل سوزان محمد بلبحيث",
@@ -3452,23 +3466,5 @@
     "category": "delivery",
     "orderId": "mxoegm829u6su",
     "orderInvoice": "1888"
-  },
-  {
-    "id": "mxorb9tcs04u9",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل عبدالله احمد العنودي - متجر شوكولاتة الريم",
-    "type": "success",
-    "time": "15/12/2026 04:48 PM",
-    "ts": 1797342490992,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "1",
-      "عمر باحسين",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxnffl89kknod",
-    "orderInvoice": "1868"
   }
 ]
