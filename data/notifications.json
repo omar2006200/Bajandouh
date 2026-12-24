@@ -1,5 +1,19 @@
 [
   {
+    "id": "my16mrrqsft1e",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل احمد محمد محسن",
+    "type": "success",
+    "time": "24/12/2026 09:30 AM",
+    "ts": 1798093815830,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxzu1wrb6455y",
+    "orderInvoice": "2055"
+  },
+  {
     "id": "my161tkr41ink",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل متجر اوليفيا سعيد احمد سعيد البعوض بن",
@@ -3396,23 +3410,5 @@
     "category": "delivery",
     "orderId": "mxmz5kw8ajvql",
     "orderInvoice": "1858"
-  },
-  {
-    "id": "mxnk9dsx4cwjl",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام سعيد بن طالب",
-    "type": "success",
-    "time": "14/12/2026 08:42 PM",
-    "ts": 1797270179361,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxm4lorkpkx51",
-    "orderInvoice": "1849"
   }
 ]
