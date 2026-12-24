@@ -687,5 +687,24 @@
     "approvalDate": "24/12/2026 12:04 PM",
     "id": "my1c4sbhfc84f",
     "createdAt": "24/12/2026 12:04 PM"
+  },
+  {
+    "invoice": "2096",
+    "branch": "الرئيسي",
+    "customerId": "mvqbb4i6t1yek",
+    "customerPhone": "773950869",
+    "customer": "ام هديل صالح سعيد صالح حريبان",
+    "location": "وادي العين - حورة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 12:05 PM",
+    "approvalDate": "24/12/2026 12:05 PM",
+    "id": "my1c5sc82v83d",
+    "createdAt": "24/12/2026 12:05 PM"
   }
 ]
