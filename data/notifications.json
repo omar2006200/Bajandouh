@@ -3432,23 +3432,5 @@
     "category": "delivery",
     "orderId": "mxoxgi2qv1hfj",
     "orderInvoice": "1900"
-  },
-  {
-    "id": "mxq7cfbid0bge",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل مجدي ابوبكر بن قاسم باعشن",
-    "type": "success",
-    "time": "16/12/2026 05:04 PM",
-    "ts": 1797429884814,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxll2rt046ec7",
-    "orderInvoice": "1831"
   }
 ]
