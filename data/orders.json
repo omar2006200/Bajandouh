@@ -158,7 +158,8 @@
     "updatedAt": "24/12/2026 06:40 PM",
     "approvalDate": "24/12/2026 06:40 PM",
     "id": "my1q9r65kxo9l",
-    "createdAt": "24/12/2026 06:40 PM"
+    "createdAt": "24/12/2026 06:40 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2120",
@@ -177,6 +178,26 @@
     "updatedAt": "24/12/2026 06:42 PM",
     "approvalDate": "24/12/2026 06:42 PM",
     "id": "my1qdjfzc2gvk",
-    "createdAt": "24/12/2026 06:42 PM"
+    "createdAt": "24/12/2026 06:42 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2121",
+    "branch": "الرئيسي",
+    "customerId": "mvt87rr3fn8l8",
+    "customerPhone": "773734521",
+    "customer": "فائزة علي سالم الشبيبي",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون  عطوه بن يعقوب",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 07:08 PM",
+    "approvalDate": "24/12/2026 07:08 PM",
+    "id": "my1raia2ktcan",
+    "createdAt": "24/12/2026 07:08 PM"
   }
 ]
