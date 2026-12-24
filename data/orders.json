@@ -198,6 +198,26 @@
     "updatedAt": "24/12/2026 07:08 PM",
     "approvalDate": "24/12/2026 07:08 PM",
     "id": "my1raia2ktcan",
-    "createdAt": "24/12/2026 07:08 PM"
+    "createdAt": "24/12/2026 07:08 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2122",
+    "branch": "الرئيسي",
+    "customerId": "c158",
+    "customerPhone": "",
+    "customer": "ابرار فؤاد",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 07:15 PM",
+    "approvalDate": "24/12/2026 07:15 PM",
+    "id": "my1rj9ojcgnkq",
+    "createdAt": "24/12/2026 07:15 PM"
   }
 ]
