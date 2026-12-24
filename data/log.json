@@ -42665,5 +42665,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "24/12/2026 06:50 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2094",
+    "branch": "الرئيسي",
+    "customerId": "c144",
+    "customerPhone": "781687839",
+    "customer": "ام علي محمد",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 12:03 PM",
+    "approvalDate": "24/12/2026 12:03 PM",
+    "id": "my1c44kvtxzpq",
+    "createdAt": "24/12/2026 12:03 PM",
+    "waSentCount": 0,
+    "transferredAt": "24/12/2026 05:01 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "24/12/2026 07:11 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "24/12/2026 07:11 PM",
+    "archivedBy": "المحل"
   }
 ]
