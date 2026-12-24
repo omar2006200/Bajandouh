@@ -1,5 +1,17 @@
 [
   {
+    "id": "my1q6jo1msvf4",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2050",
+    "description": "العميل: ام عبدالله بن عمرو صفاء حسين محسن الع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "24/12/2026 06:37 PM",
+    "ts": 1798126651153,
+    "month": "2026-12"
+  },
+  {
     "id": "my1q0c6aguhjn",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2035",
