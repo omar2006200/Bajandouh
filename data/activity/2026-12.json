@@ -1,14 +1,14 @@
 [
   {
-    "id": "my1t1olzueahq",
-    "action": "add-order",
-    "title": "طلب جديد: 2130",
-    "description": "",
+    "id": "my1txclagiabl",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2104",
+    "description": "العميل: حفوظ عوض محفوظ فليحان",
     "type": "success",
     "orderId": null,
-    "user": "عمر باحسين",
-    "time": "24/12/2026 07:57 PM",
-    "ts": 1798131463127,
+    "user": "المحل",
+    "time": "24/12/2026 08:22 PM",
+    "ts": 1798132940542,
     "month": "2026-12"
   },
   {
@@ -21,6 +21,18 @@
     "user": "المحل",
     "time": "24/12/2026 07:59 PM",
     "ts": 1798131577571,
+    "month": "2026-12"
+  },
+  {
+    "id": "my1t1olzueahq",
+    "action": "add-order",
+    "title": "طلب جديد: 2130",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "عمر باحسين",
+    "time": "24/12/2026 07:57 PM",
+    "ts": 1798131463127,
     "month": "2026-12"
   },
   {
