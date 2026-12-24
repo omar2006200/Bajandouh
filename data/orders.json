@@ -437,5 +437,24 @@
     "approvalDate": "24/12/2026 08:27 PM",
     "id": "my1u40jfd8al8",
     "createdAt": "24/12/2026 08:27 PM"
+  },
+  {
+    "invoice": "2134",
+    "branch": "الرئيسي",
+    "customerId": "mw614zmbyvfaq",
+    "customerPhone": "779498105",
+    "customer": "ام نواف بن مخاشن",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس لمركز فوه",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 08:29 PM",
+    "approvalDate": "24/12/2026 08:29 PM",
+    "id": "my1u6vmotqmw5",
+    "createdAt": "24/12/2026 08:29 PM"
   }
 ]
