@@ -42042,5 +42042,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "24/12/2026 09:13 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2055",
+    "branch": "الرئيسي",
+    "customerId": "mvp2lqy3jphfk",
+    "customerPhone": "771036595",
+    "customer": "احمد محمد محسن",
+    "location": "شبوة - الروضة",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب باحاج",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "23/12/2026 10:50 AM",
+    "approvalDate": "23/12/2026 10:50 AM",
+    "id": "mxzu1wrb6455y",
+    "createdAt": "23/12/2026 10:50 AM",
+    "waSentCount": 0,
+    "transferredAt": "23/12/2026 11:52 AM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "24/12/2026 09:30 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "24/12/2026 09:30 AM",
+    "archivedBy": "المحل"
   }
 ]
