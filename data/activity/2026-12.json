@@ -1,5 +1,17 @@
 [
   {
+    "id": "my1p800uim9x8",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2077",
+    "description": "العميل: محمد عبدالقادر سالم بريكات",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "24/12/2026 06:10 PM",
+    "ts": 1798125039390,
+    "month": "2026-12"
+  },
+  {
     "id": "my1p6wpasehw2",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2106",
