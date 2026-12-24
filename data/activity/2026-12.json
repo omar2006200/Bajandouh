@@ -1,5 +1,17 @@
 [
   {
+    "id": "my1urbbecpzdx",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2081",
+    "description": "العميل: متجر فيوكه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "24/12/2026 08:45 PM",
+    "ts": 1798134338570,
+    "month": "2026-12"
+  },
+  {
     "id": "my1u994wn8703",
     "action": "add-order",
     "title": "طلب جديد: 2135",
