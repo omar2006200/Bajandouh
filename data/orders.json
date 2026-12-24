@@ -138,6 +138,26 @@
     "updatedAt": "24/12/2026 06:36 PM",
     "approvalDate": "",
     "id": "my1q4jtv6xf12",
-    "createdAt": "24/12/2026 06:35 PM"
+    "createdAt": "24/12/2026 06:35 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2119",
+    "branch": "الرئيسي",
+    "customerId": "c57",
+    "customerPhone": "775868502",
+    "customer": "متجر الاناقة",
+    "location": "دوعن",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 06:40 PM",
+    "approvalDate": "24/12/2026 06:40 PM",
+    "id": "my1q9r65kxo9l",
+    "createdAt": "24/12/2026 06:40 PM"
   }
 ]
