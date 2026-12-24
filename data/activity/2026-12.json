@@ -1,5 +1,17 @@
 [
   {
+    "id": "my1pfw4ciffnb",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2089",
+    "description": "العميل: احمد انيس منى سالم فرج مرعي بن طالب",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "24/12/2026 06:16 PM",
+    "ts": 1798125407580,
+    "month": "2026-12"
+  },
+  {
     "id": "my1pf53zdfgxg",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2067",
