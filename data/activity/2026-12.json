@@ -1,14 +1,14 @@
 [
   {
-    "id": "my1raia2gke3u",
-    "action": "add-order",
-    "title": "طلب جديد: 2121",
-    "description": "",
+    "id": "my1rep83cax7g",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2094",
+    "description": "العميل: ام علي محمد",
     "type": "success",
     "orderId": null,
-    "user": "عمر باحسين",
-    "time": "24/12/2026 07:08 PM",
-    "ts": 1798128515594,
+    "user": "المحل",
+    "time": "24/12/2026 07:11 PM",
+    "ts": 1798128711219,
     "month": "2026-12"
   },
   {
