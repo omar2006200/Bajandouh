@@ -497,5 +497,24 @@
     "approvalDate": "24/12/2026 11:33 AM",
     "id": "my1b1itx3dtbb",
     "createdAt": "24/12/2026 11:33 AM"
+  },
+  {
+    "invoice": "2086",
+    "branch": "الرئيسي",
+    "customerId": "my1b48cbt3u6d",
+    "customerPhone": "77475517",
+    "customer": "يزن محمد علي بادبيس",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 11:36 AM",
+    "approvalDate": "24/12/2026 11:36 AM",
+    "id": "my1b4ka6b2km1",
+    "createdAt": "24/12/2026 11:36 AM"
   }
 ]
