@@ -42476,5 +42476,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "24/12/2026 06:15 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2067",
+    "branch": "الرئيسي",
+    "customerId": "mx05haqvqqjf5",
+    "customerPhone": "781739875",
+    "customer": "ام الا نور عوض سعيد بن نويصر",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "23/12/2026 07:14 PM",
+    "approvalDate": "23/12/2026 07:13 PM",
+    "id": "my0c11t6cabxs",
+    "createdAt": "23/12/2026 07:13 PM",
+    "waSentCount": 0,
+    "transferredAt": "24/12/2026 05:01 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "24/12/2026 06:16 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "24/12/2026 06:16 PM",
+    "archivedBy": "المحل"
   }
 ]
