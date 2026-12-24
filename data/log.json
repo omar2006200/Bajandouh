@@ -42800,5 +42800,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "24/12/2026 07:56 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2100",
+    "branch": "الرئيسي",
+    "customerId": "c32",
+    "customerPhone": "735125613",
+    "customer": "ام سجى باحبارة",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 12:10 PM",
+    "approvalDate": "24/12/2026 12:10 PM",
+    "id": "my1ccm0pqo64n",
+    "createdAt": "24/12/2026 12:10 PM",
+    "waSentCount": 0,
+    "transferredAt": "24/12/2026 05:01 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "24/12/2026 07:59 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "24/12/2026 07:59 PM",
+    "archivedBy": "المحل"
   }
 ]
