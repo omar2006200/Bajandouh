@@ -495,5 +495,24 @@
     "approvalDate": "26/12/2026 11:01 AM",
     "id": "my44r65ncac1u",
     "createdAt": "26/12/2026 11:01 AM"
+  },
+  {
+    "invoice": "2141",
+    "branch": "الرئيسي",
+    "customerId": "c142",
+    "customerPhone": "783965143",
+    "customer": "ام منى",
+    "location": "فوة القديمة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 11:01 AM",
+    "approvalDate": "26/12/2026 11:01 AM",
+    "id": "my44s1uwikpgk",
+    "createdAt": "26/12/2026 11:01 AM"
   }
 ]
