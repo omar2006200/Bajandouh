@@ -972,5 +972,24 @@
     "approvalDate": "26/12/2026 12:34 PM",
     "id": "my4832cazyqny",
     "createdAt": "26/12/2026 12:34 PM"
+  },
+  {
+    "invoice": "2165",
+    "branch": "الرئيسي",
+    "customerId": "mvhuz1z7j87wh",
+    "customerPhone": "776047332",
+    "customer": "ام رنا باعيسى منار عدنان بافنع",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 12:34 PM",
+    "approvalDate": "26/12/2026 12:34 PM",
+    "id": "my483vqzvbox0",
+    "createdAt": "26/12/2026 12:34 PM"
   }
 ]
