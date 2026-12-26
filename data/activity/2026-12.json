@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4l0xat3a9cg",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2127",
+    "description": "العميل: اقل سعر ميمونة عمر عبدالله البيتي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 06:36 PM",
+    "ts": 1798299389333,
+    "month": "2026-12"
+  },
+  {
     "id": "my4kti92qmpz3",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2152",
