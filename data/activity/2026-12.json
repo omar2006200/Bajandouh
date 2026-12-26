@@ -1,14 +1,14 @@
 [
   {
-    "id": "my4qp8f4bddln",
-    "action": "receipt-received",
-    "title": "تأكيد استلام: 2063",
-    "description": "العميل: ام ناصر بامكاندو",
+    "id": "my4qlwl960r0w",
+    "action": "add-order",
+    "title": "طلب جديد: 2212",
+    "description": "",
     "type": "success",
     "orderId": null,
-    "user": "المحل",
-    "time": "26/12/2026 09:15 PM",
-    "ts": 1798308921568,
+    "user": "اشرف",
+    "time": "26/12/2026 09:12 PM",
+    "ts": 1798308766269,
     "month": "2026-12"
   },
   {
