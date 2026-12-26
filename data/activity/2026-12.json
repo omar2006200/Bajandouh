@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4rdm1yzwqzb",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2098",
+    "description": "العميل: ام ريان محمد محسن بانبوع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 09:34 PM",
+    "ts": 1798310058982,
+    "month": "2026-12"
+  },
+  {
     "id": "my4qtif4wh265",
     "action": "transfer-single",
     "title": "تحويل: 2191",
