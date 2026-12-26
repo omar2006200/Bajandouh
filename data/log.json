@@ -44183,5 +44183,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "26/12/2026 08:52 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2140",
+    "branch": "الرئيسي",
+    "customerId": "c79",
+    "customerPhone": "772438871",
+    "customer": "ام احمد الحبشي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 11:01 AM",
+    "approvalDate": "26/12/2026 11:01 AM",
+    "id": "my44r65ncac1u",
+    "createdAt": "26/12/2026 11:01 AM",
+    "waSentCount": 0,
+    "transferredAt": "26/12/2026 01:14 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "26/12/2026 09:01 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "26/12/2026 09:01 PM",
+    "archivedBy": "المحل"
   }
 ]
