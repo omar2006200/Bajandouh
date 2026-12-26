@@ -3527,23 +3527,5 @@
     "category": "delivery",
     "orderId": "mxoed1tw5wm83",
     "orderInvoice": "1886"
-  },
-  {
-    "id": "mxu5zxh6sbglp",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل رامي سعيد عمر بادبيان",
-    "type": "success",
-    "time": "19/12/2026 11:38 AM",
-    "ts": 1797669486907,
-    "createdBy": "اشرف",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "المحل"
-    ],
-    "category": "delivery",
-    "orderId": "mxhs90bmp9x6b",
-    "orderInvoice": "1794"
   }
 ]
