@@ -1,5 +1,29 @@
 [
   {
+    "id": "my4hqv26f2nxx",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1928",
+    "description": "العميل: محمد عبيد صالح الحداد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 05:04 PM",
+    "ts": 1798293881022,
+    "month": "2026-12"
+  },
+  {
+    "id": "my4gvlkzzvtb1",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 04:40 PM",
+    "ts": 1798292422403,
+    "month": "2026-12"
+  },
+  {
     "id": "my4d737cpb1x4",
     "action": "logout",
     "title": "خروج: المحل",
