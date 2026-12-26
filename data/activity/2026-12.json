@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4pckxz64oxi",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2103",
+    "description": "العميل: نور عبدالله محفوظ لجرب",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 08:37 PM",
+    "ts": 1798306651655,
+    "month": "2026-12"
+  },
+  {
     "id": "my4p1x34txno9",
     "action": "edit-transferred",
     "title": "تعديل مُنقل: 2151",
