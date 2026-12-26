@@ -559,5 +559,24 @@
     "approvalDate": "26/12/2026 11:14 AM",
     "id": "my45837phge31",
     "createdAt": "26/12/2026 11:14 AM"
+  },
+  {
+    "invoice": "2144",
+    "branch": "الرئيسي",
+    "customerId": "mxukm5u9ravjo",
+    "customerPhone": "700709866",
+    "customer": "سهل كمال وحدين",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 11:18 AM",
+    "approvalDate": "26/12/2026 11:18 AM",
+    "id": "my45dv9x9avjl",
+    "createdAt": "26/12/2026 11:18 AM"
   }
 ]
