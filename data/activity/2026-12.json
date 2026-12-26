@@ -1,5 +1,17 @@
 [
   {
+    "id": "my43b82h9erg8",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2108",
+    "description": "العميل: ام امير - مروان سعيد عمر الحامدي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 10:20 AM",
+    "ts": 1798269636761,
+    "month": "2026-12"
+  },
+  {
     "id": "my4289ljrug7b",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2027",
