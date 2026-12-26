@@ -120,6 +120,26 @@
     "updatedAt": "26/12/2026 06:08 PM",
     "approvalDate": "26/12/2026 06:08 PM",
     "id": "my4k10qhu4lz3",
-    "createdAt": "26/12/2026 06:08 PM"
+    "createdAt": "26/12/2026 06:08 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2174",
+    "branch": "الرئيسي",
+    "customerId": "c27",
+    "customerPhone": "781331920",
+    "customer": "احلام علي بلفخر",
+    "location": "كيس",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "26/12/2026 06:09 PM",
+    "approvalDate": "26/12/2026 06:09 PM",
+    "id": "my4k2tle31i3c",
+    "createdAt": "26/12/2026 06:09 PM"
   }
 ]
