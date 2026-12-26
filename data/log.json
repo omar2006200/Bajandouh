@@ -43205,5 +43205,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "26/12/2026 09:50 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2108",
+    "branch": "الرئيسي",
+    "customerId": "mvqvner8ss691",
+    "customerPhone": "737509410",
+    "customer": "ام امير - مروان سعيد عمر الحامدي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 12:15 PM",
+    "approvalDate": "24/12/2026 12:15 PM",
+    "id": "my1ciun9hb95e",
+    "createdAt": "24/12/2026 12:15 PM",
+    "waSentCount": 0,
+    "transferredAt": "24/12/2026 05:01 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "26/12/2026 10:20 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "26/12/2026 10:20 AM",
+    "archivedBy": "المحل"
   }
 ]
