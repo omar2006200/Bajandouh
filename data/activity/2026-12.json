@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4srf3y52ijv",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2015",
+    "description": "العميل: احلام علي بلفخر",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 10:13 PM",
+    "ts": 1798312382782,
+    "month": "2026-12"
+  },
+  {
     "id": "my4rotwl5uc0p",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2066",
