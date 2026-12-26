@@ -1,14 +1,14 @@
 [
   {
-    "id": "my4k69uhjhbf3",
-    "action": "receipt-received",
-    "title": "تأكيد استلام: 1551",
-    "description": "العميل: سعيد صالح عبود باموسي - 771425685",
+    "id": "my4k2tle1raca",
+    "action": "add-order",
+    "title": "طلب جديد: 2174",
+    "description": "",
     "type": "success",
     "orderId": null,
-    "user": "المحل",
-    "time": "26/12/2026 06:12 PM",
-    "ts": 1798297959257,
+    "user": "عمر باحسين",
+    "time": "26/12/2026 06:09 PM",
+    "ts": 1798297798226,
     "month": "2026-12"
   },
   {
