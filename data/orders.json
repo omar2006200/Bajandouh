@@ -160,6 +160,26 @@
     "updatedAt": "26/12/2026 06:15 PM",
     "approvalDate": "26/12/2026 06:15 PM",
     "id": "my4k9fcmd1g1o",
-    "createdAt": "26/12/2026 06:15 PM"
+    "createdAt": "26/12/2026 06:15 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2176",
+    "branch": "الرئيسي",
+    "customerId": "mw370uzymyoxd",
+    "customerPhone": "783525984",
+    "customer": "خالد سالم فوة مريم خالد بن هامل",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس ازرق + كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "26/12/2026 06:26 PM",
+    "approvalDate": "26/12/2026 06:26 PM",
+    "id": "my4knzr26e4yp",
+    "createdAt": "26/12/2026 06:26 PM"
   }
 ]
