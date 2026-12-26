@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4klw0vxwqdl",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2150",
+    "description": "العميل: ليتن محمد عبود بن سويدان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 06:24 PM",
+    "ts": 1798298687839,
+    "month": "2026-12"
+  },
+  {
     "id": "my4kh5tcdihqg",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1953",
