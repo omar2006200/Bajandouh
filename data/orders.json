@@ -102,5 +102,24 @@
     "waSentCount": 0,
     "returnedAt": "26/12/2026 01:13 PM",
     "returnedBy": "اشرف"
+  },
+  {
+    "invoice": "2173",
+    "branch": "الرئيسي",
+    "customerId": "mxnha4lfjbm3e",
+    "customerPhone": "737600497",
+    "customer": "عمر منصور حسن باشقير",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "26/12/2026 06:08 PM",
+    "approvalDate": "26/12/2026 06:08 PM",
+    "id": "my4k10qhu4lz3",
+    "createdAt": "26/12/2026 06:08 PM"
   }
 ]
