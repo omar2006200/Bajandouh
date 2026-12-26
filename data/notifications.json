@@ -1,5 +1,33 @@
 [
   {
+    "id": "my4noh7je8184",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام جود الشحر هاله حفيظ خميس باسواد",
+    "type": "success",
+    "time": "26/12/2026 07:50 PM",
+    "ts": 1798303847455,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxnhozmruflff",
+    "orderInvoice": "1876"
+  },
+  {
+    "id": "my4nofoi801sz",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام جود الشحر هاله حفيظ خميس باسواد",
+    "type": "success",
+    "time": "26/12/2026 07:50 PM",
+    "ts": 1798303845474,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my1u40jfd8al8",
+    "orderInvoice": "2133"
+  },
+  {
     "id": "my4no9eo4xzvk",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام ابراهيم بن ثابت",
@@ -3529,23 +3557,5 @@
     "category": "delivery",
     "orderId": "mxhs7hgstycwu",
     "orderInvoice": "1796"
-  },
-  {
-    "id": "mxruyva1hexna",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل صالح عبدالله دحدح",
-    "type": "success",
-    "time": "17/12/2026 08:53 PM",
-    "ts": 1797530029273,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxqfxtooafqho",
-    "orderInvoice": "1932"
   }
 ]
