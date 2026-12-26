@@ -660,28 +660,6 @@
     "transferredBy": "اشرف"
   },
   {
-    "invoice": "2155",
-    "branch": "الرئيسي",
-    "customerId": "mwax1yc6af4ug",
-    "customerPhone": "772306952",
-    "customer": "ساره فرج بازياد",
-    "location": "شبام",
-    "status": "جاهز",
-    "receiptMethod": "مكتب",
-    "driver": "مكتب الجعيدي",
-    "driverPhone": "لايوجد",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "26/12/2026 12:13 PM",
-    "approvalDate": "26/12/2026 12:13 PM",
-    "id": "my47bz0casucx",
-    "createdAt": "26/12/2026 12:13 PM",
-    "waSentCount": 0,
-    "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
-  },
-  {
     "invoice": "2156",
     "branch": "الرئيسي",
     "customerId": "mvp1llj4s70f3",
