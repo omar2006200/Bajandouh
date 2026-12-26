@@ -669,5 +669,24 @@
     "approvalDate": "26/12/2026 09:08 PM",
     "id": "my4qg8txdg5l2",
     "createdAt": "26/12/2026 09:08 PM"
+  },
+  {
+    "invoice": "2211",
+    "branch": "الرئيسي",
+    "customerId": "mvp1nlpkiqhu6",
+    "customerPhone": "784561081",
+    "customer": "عبدالعزيز محمد الشادلي",
+    "location": "حجر",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس ازرق",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 09:08 PM",
+    "approvalDate": "26/12/2026 09:08 PM",
+    "id": "my4qgzlyqaolo",
+    "createdAt": "26/12/2026 09:08 PM"
   }
 ]
