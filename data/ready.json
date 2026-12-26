@@ -638,28 +638,6 @@
     "transferredBy": "اشرف"
   },
   {
-    "invoice": "2151",
-    "branch": "الرئيسي",
-    "customerId": "mvj9qgdlsc6lo",
-    "customerPhone": "770677507",
-    "customer": "علوي البرك الحمودي",
-    "location": "حضرموت - سيئون",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "26/12/2026 11:59 AM",
-    "approvalDate": "26/12/2026 11:59 AM",
-    "id": "my46tu0wpm3xi",
-    "createdAt": "26/12/2026 11:59 AM",
-    "waSentCount": 0,
-    "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
-  },
-  {
     "invoice": "2153",
     "branch": "الرئيسي",
     "customerId": "c188",
