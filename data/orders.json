@@ -62,5 +62,27 @@
     "waSentCount": 0,
     "returnedAt": "26/12/2026 01:01 PM",
     "returnedBy": "اشرف"
+  },
+  {
+    "invoice": "2118",
+    "branch": "الرئيسي",
+    "customerId": "my1q4c2w6h1gp",
+    "customerPhone": "777279377",
+    "customer": "عبدالله حسن علي المنهالي",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "3 اكياس + ملمين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 01:01 PM",
+    "approvalDate": "24/12/2026 07:45 PM",
+    "id": "my1q4jtv6xf12",
+    "createdAt": "24/12/2026 06:35 PM",
+    "waSentCount": 0,
+    "returnedAt": "26/12/2026 01:01 PM",
+    "returnedBy": "اشرف"
   }
 ]
