@@ -84,5 +84,24 @@
     "waSentCount": 0,
     "returnedAt": "26/12/2026 01:09 PM",
     "returnedBy": "اشرف"
+  },
+  {
+    "invoice": "2171",
+    "branch": "الرئيسي",
+    "customerId": "mxbkpe61jbt4n",
+    "customerPhone": "701886381",
+    "customer": "ام سعيد قندوس",
+    "location": "الغيل",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "مش معتمد",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 01:11 PM",
+    "approvalDate": "",
+    "id": "my49ffddid373",
+    "createdAt": "26/12/2026 01:11 PM"
   }
 ]
