@@ -3539,23 +3539,5 @@
     "category": "delivery",
     "orderId": "mxljm2kn0tf85",
     "orderInvoice": "1828"
-  },
-  {
-    "id": "mxu3cdtbda8na",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام عبدالرحمن بكير",
-    "type": "success",
-    "time": "19/12/2026 10:23 AM",
-    "ts": 1797665029103,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxhs7hgstycwu",
-    "orderInvoice": "1796"
   }
 ]
