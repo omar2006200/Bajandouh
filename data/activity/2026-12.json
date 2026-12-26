@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4hv0501554g",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2159",
+    "description": "العميل: ندى سالمين بن هميم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 05:07 PM",
+    "ts": 1798294074228,
+    "month": "2026-12"
+  },
+  {
     "id": "my4hrfjq956c9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2164",
