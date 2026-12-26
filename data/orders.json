@@ -240,5 +240,24 @@
     "id": "my4nm4pdp7z7v",
     "createdAt": "26/12/2026 07:48 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "2188",
+    "branch": "الرئيسي",
+    "customerId": "mxyxhvvei02d3",
+    "customerPhone": "770636511",
+    "customer": "عوض عدنان مسيعد",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس ازرق",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "26/12/2026 08:02 PM",
+    "approvalDate": "26/12/2026 08:02 PM",
+    "id": "my4o3yxzrewox",
+    "createdAt": "26/12/2026 08:02 PM"
   }
 ]
