@@ -82,28 +82,6 @@
     "waSentCount": 0
   },
   {
-    "invoice": "2116",
-    "branch": "الرئيسي",
-    "customerId": "c34",
-    "customerPhone": "783826722",
-    "customer": "ام احمد ابراهيم",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيسين",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "26/12/2026 01:13 PM",
-    "approvalDate": "24/12/2026 06:06 PM",
-    "id": "my1p2dwm9ji0e",
-    "createdAt": "24/12/2026 06:06 PM",
-    "waSentCount": 0,
-    "returnedAt": "26/12/2026 01:13 PM",
-    "returnedBy": "اشرف"
-  },
-  {
     "invoice": "2175",
     "branch": "الرئيسي",
     "customerId": "c177",
