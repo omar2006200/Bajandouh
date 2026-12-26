@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4jjrhgg7g5n",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1984",
+    "description": "العميل: ام علي حسين بادبيان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 05:55 PM",
+    "ts": 1798296909028,
+    "month": "2026-12"
+  },
+  {
     "id": "my4hxzhxid5fp",
     "action": "move-transferred",
     "title": "نقل 1 طلب",
