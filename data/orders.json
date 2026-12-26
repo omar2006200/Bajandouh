@@ -258,7 +258,8 @@
     "updatedAt": "26/12/2026 08:15 PM",
     "approvalDate": "26/12/2026 08:02 PM",
     "id": "my4o3yxzrewox",
-    "createdAt": "26/12/2026 08:02 PM"
+    "createdAt": "26/12/2026 08:02 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2190",
@@ -277,7 +278,8 @@
     "updatedAt": "26/12/2026 08:12 PM",
     "approvalDate": "26/12/2026 08:09 PM",
     "id": "my4oceathvh0d",
-    "createdAt": "26/12/2026 08:09 PM"
+    "createdAt": "26/12/2026 08:09 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2191",
@@ -296,6 +298,26 @@
     "updatedAt": "26/12/2026 08:13 PM",
     "approvalDate": "26/12/2026 08:13 PM",
     "id": "my4oibkgtsj7z",
-    "createdAt": "26/12/2026 08:13 PM"
+    "createdAt": "26/12/2026 08:13 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2192",
+    "branch": "الرئيسي",
+    "customerId": "c178",
+    "customerPhone": "7",
+    "customer": "ام محمد بن عفيف محمد عمر مبارك برقه",
+    "location": "الديس الشرقيه",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس ازرق + كيس مناديل",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "26/12/2026 08:41 PM",
+    "approvalDate": "26/12/2026 08:41 PM",
+    "id": "my4pho13208a9",
+    "createdAt": "26/12/2026 08:41 PM"
   }
 ]
