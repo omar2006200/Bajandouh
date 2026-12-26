@@ -1,25 +1,5 @@
 [
   {
-    "invoice": "2099",
-    "branch": "الرئيسي",
-    "customerId": "muwe49g3vp4i1",
-    "customerPhone": "734425800",
-    "customer": "أم قصي محمد  باكثير",
-    "location": "فوه المساكن",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "26/12/2026 08:01 PM",
-    "approvalDate": "26/12/2026 08:01 PM",
-    "id": "my1cbp3m5pxoj",
-    "createdAt": "24/12/2026 12:09 PM",
-    "waSentCount": 0
-  },
-  {
     "invoice": "2118",
     "branch": "الرئيسي",
     "customerId": "my1q4c2w6h1gp",
