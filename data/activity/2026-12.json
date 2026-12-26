@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4m8phjl6ztt",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1968",
+    "description": "العميل: متجر شيماء - شيماء عبدالكريم باقحوم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 07:10 PM",
+    "ts": 1798301432071,
+    "month": "2026-12"
+  },
+  {
     "id": "my4let6awazjk",
     "action": "add-order",
     "title": "طلب جديد: 2180",
