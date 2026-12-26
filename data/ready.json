@@ -1,27 +1,5 @@
 [
   {
-    "invoice": "2116",
-    "branch": "الرئيسي",
-    "customerId": "c34",
-    "customerPhone": "783826722",
-    "customer": "ام احمد ابراهيم",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيسين",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "24/12/2026 06:06 PM",
-    "approvalDate": "24/12/2026 06:06 PM",
-    "id": "my1p2dwm9ji0e",
-    "createdAt": "24/12/2026 06:06 PM",
-    "waSentCount": 0,
-    "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
-  },
-  {
     "invoice": "2119",
     "branch": "الرئيسي",
     "customerId": "c57",
@@ -700,7 +678,8 @@
     "id": "my47e35o7p3ar",
     "createdAt": "26/12/2026 12:14 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2158",
@@ -721,7 +700,8 @@
     "id": "my47erounx7qv",
     "createdAt": "26/12/2026 12:15 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2159",
@@ -742,7 +722,8 @@
     "id": "my47ftp2w4xee",
     "createdAt": "26/12/2026 12:16 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2160",
@@ -763,7 +744,8 @@
     "id": "my47gjm57hbat",
     "createdAt": "26/12/2026 12:16 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2161",
@@ -784,7 +766,8 @@
     "id": "my480hwof7gb1",
     "createdAt": "26/12/2026 12:32 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2162",
@@ -805,7 +788,8 @@
     "id": "my4819x5q4okz",
     "createdAt": "26/12/2026 12:32 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2163",
@@ -826,7 +810,8 @@
     "id": "my482043is9s6",
     "createdAt": "26/12/2026 12:33 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2164",
@@ -847,7 +832,8 @@
     "id": "my4832cazyqny",
     "createdAt": "26/12/2026 12:34 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2165",
@@ -868,7 +854,8 @@
     "id": "my483vqzvbox0",
     "createdAt": "26/12/2026 12:34 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2166",
@@ -889,7 +876,8 @@
     "id": "my485986v575d",
     "createdAt": "26/12/2026 12:35 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2167",
@@ -910,7 +898,8 @@
     "id": "my486rhuw5klc",
     "createdAt": "26/12/2026 12:37 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2168",
@@ -931,7 +920,8 @@
     "id": "my487kjnfwi4e",
     "createdAt": "26/12/2026 12:37 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2169",
@@ -952,7 +942,8 @@
     "id": "my4890ptz3ufi",
     "createdAt": "26/12/2026 12:38 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "2170",
@@ -973,7 +964,8 @@
     "id": "my48m70ifd90r",
     "createdAt": "26/12/2026 12:49 PM",
     "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
+    "transferredBy": "اشرف",
+    "waSentCount": 0
   },
   {
     "invoice": "1876",
