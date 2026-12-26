@@ -184,7 +184,7 @@
     "waSentCount": 0
   },
   {
-    "invoice": "2179",
+    "invoice": "2178",
     "branch": "الرئيسي",
     "customerId": "mv7ul2vzmiejq",
     "customerPhone": "771950264",
@@ -197,9 +197,10 @@
     "notes": "كيس + سله + كرتون مرايه",
     "customData": {},
     "lastEditBy": "عمر باحسين",
-    "updatedAt": "26/12/2026 06:39 PM",
+    "updatedAt": "26/12/2026 06:42 PM",
     "approvalDate": "26/12/2026 06:39 PM",
     "id": "my4l4uc3scgqf",
-    "createdAt": "26/12/2026 06:39 PM"
+    "createdAt": "26/12/2026 06:39 PM",
+    "waSentCount": 0
   }
 ]
