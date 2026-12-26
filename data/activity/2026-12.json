@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4ke7ugxdxwa",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2120",
+    "description": "العميل: ام محمد الكثيري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 06:18 PM",
+    "ts": 1798298329912,
+    "month": "2026-12"
+  },
+  {
     "id": "my4k9fcn6or3t",
     "action": "add-order",
     "title": "طلب جديد: 2175",
