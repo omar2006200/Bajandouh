@@ -140,6 +140,26 @@
     "updatedAt": "26/12/2026 06:09 PM",
     "approvalDate": "26/12/2026 06:09 PM",
     "id": "my4k2tle31i3c",
-    "createdAt": "26/12/2026 06:09 PM"
+    "createdAt": "26/12/2026 06:09 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2175",
+    "branch": "الرئيسي",
+    "customerId": "c177",
+    "customerPhone": "774652905",
+    "customer": "ام عبدالله بن دهري",
+    "location": "الشحر",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "سامي حيدر",
+    "driverPhone": "772974809",
+    "notes": "كيس ازرق",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "26/12/2026 06:15 PM",
+    "approvalDate": "26/12/2026 06:15 PM",
+    "id": "my4k9fcmd1g1o",
+    "createdAt": "26/12/2026 06:15 PM"
   }
 ]
