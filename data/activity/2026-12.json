@@ -1,5 +1,29 @@
 [
   {
+    "id": "my4jmbak0ielg",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2072",
+    "description": "العميل: مجدي ابوبكر بن قاسم باعشن",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 05:57 PM",
+    "ts": 1798297028012,
+    "month": "2026-12"
+  },
+  {
+    "id": "my4jll907zhtg",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2071",
+    "description": "العميل: ام يسلم-ديس المكلا نزهه فؤاد ابوبكر عباد-771509934",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 05:56 PM",
+    "ts": 1798296994260,
+    "month": "2026-12"
+  },
+  {
     "id": "my4jlj5op15sh",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2021",
