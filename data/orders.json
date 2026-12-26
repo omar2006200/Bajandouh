@@ -158,6 +158,26 @@
     "updatedAt": "26/12/2026 06:47 PM",
     "approvalDate": "26/12/2026 06:47 PM",
     "id": "my4let6atgn8p",
-    "createdAt": "26/12/2026 06:47 PM"
+    "createdAt": "26/12/2026 06:47 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2181",
+    "branch": "الرئيسي",
+    "customerId": "mv6dzccxktucb",
+    "customerPhone": "770766717",
+    "customer": "ام بشرى شحير عبدالله مبارك عبدالله الحيقي",
+    "location": "شحير - المكلا",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس ازرق+ ملمين",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "26/12/2026 07:11 PM",
+    "approvalDate": "26/12/2026 07:11 PM",
+    "id": "my4ma5mkpd8sc",
+    "createdAt": "26/12/2026 07:11 PM"
   }
 ]
