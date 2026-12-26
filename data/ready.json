@@ -660,28 +660,6 @@
     "transferredBy": "اشرف"
   },
   {
-    "invoice": "2152",
-    "branch": "الرئيسي",
-    "customerId": "muz67cxs7p38p",
-    "customerPhone": "772040167",
-    "customer": "فاطمة محمد عبدالله القثمي",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "26/12/2026 12:09 PM",
-    "approvalDate": "26/12/2026 12:09 PM",
-    "id": "my476tzqa0z2g",
-    "createdAt": "26/12/2026 12:09 PM",
-    "waSentCount": 0,
-    "transferredAt": "26/12/2026 12:50 PM",
-    "transferredBy": "اشرف"
-  },
-  {
     "invoice": "2153",
     "branch": "الرئيسي",
     "customerId": "c188",
