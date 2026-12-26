@@ -43529,5 +43529,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "26/12/2026 06:12 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2120",
+    "branch": "الرئيسي",
+    "customerId": "c157",
+    "customerPhone": "774079226",
+    "customer": "ام محمد الكثيري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 06:42 PM",
+    "approvalDate": "24/12/2026 06:42 PM",
+    "id": "my1qdjfzc2gvk",
+    "createdAt": "24/12/2026 06:42 PM",
+    "waSentCount": 0,
+    "transferredAt": "26/12/2026 01:14 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "26/12/2026 06:18 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "26/12/2026 06:18 PM",
+    "archivedBy": "المحل"
   }
 ]
