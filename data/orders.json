@@ -1067,5 +1067,24 @@
     "approvalDate": "26/12/2026 12:38 PM",
     "id": "my4890ptz3ufi",
     "createdAt": "26/12/2026 12:38 PM"
+  },
+  {
+    "invoice": "2170",
+    "branch": "الرئيسي",
+    "customerId": "mvc4mopf95uq4",
+    "customerPhone": "778191437",
+    "customer": "ام خالد بن دهري ساميه صالح بن جوهر",
+    "location": "المكلا",
+    "status": "قيد التجهيز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 12:49 PM",
+    "approvalDate": "",
+    "id": "my48m70ifd90r",
+    "createdAt": "26/12/2026 12:49 PM"
   }
 ]
