@@ -62,5 +62,27 @@
     "waSentCount": 0,
     "returnedAt": "26/12/2026 01:01 PM",
     "returnedBy": "اشرف"
+  },
+  {
+    "invoice": "2125",
+    "branch": "الرئيسي",
+    "customerId": "my1s0w0xrk8c3",
+    "customerPhone": "779588548",
+    "customer": "اسامه محمد احمد عتش",
+    "location": "شبوه",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب باحاج",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 01:08 PM",
+    "approvalDate": "24/12/2026 07:29 PM",
+    "id": "my1s17rg2chnh",
+    "createdAt": "24/12/2026 07:29 PM",
+    "waSentCount": 0,
+    "returnedAt": "26/12/2026 01:08 PM",
+    "returnedBy": "اشرف"
   }
 ]
