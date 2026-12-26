@@ -378,7 +378,8 @@
     "updatedAt": "26/12/2026 08:55 PM",
     "approvalDate": "26/12/2026 08:53 PM",
     "id": "my4pxgkeobrvs",
-    "createdAt": "26/12/2026 08:53 PM"
+    "createdAt": "26/12/2026 08:53 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2196",
@@ -397,7 +398,8 @@
     "updatedAt": "26/12/2026 08:55 PM",
     "approvalDate": "26/12/2026 08:54 PM",
     "id": "my4pyctwlsy10",
-    "createdAt": "26/12/2026 08:54 PM"
+    "createdAt": "26/12/2026 08:54 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2197",
@@ -416,7 +418,8 @@
     "updatedAt": "26/12/2026 08:55 PM",
     "approvalDate": "26/12/2026 08:55 PM",
     "id": "my4pz47s59u3s",
-    "createdAt": "26/12/2026 08:55 PM"
+    "createdAt": "26/12/2026 08:55 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2198",
@@ -435,7 +438,8 @@
     "updatedAt": "26/12/2026 08:56 PM",
     "approvalDate": "26/12/2026 08:56 PM",
     "id": "my4q0uziyzufh",
-    "createdAt": "26/12/2026 08:56 PM"
+    "createdAt": "26/12/2026 08:56 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2199",
@@ -454,6 +458,26 @@
     "updatedAt": "26/12/2026 08:57 PM",
     "approvalDate": "26/12/2026 08:57 PM",
     "id": "my4q2p0k1t99p",
-    "createdAt": "26/12/2026 08:57 PM"
+    "createdAt": "26/12/2026 08:57 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2200",
+    "branch": "الرئيسي",
+    "customerId": "my4q4yisct9an",
+    "customerPhone": "737688872",
+    "customer": "سفيان صبري باجابر",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 08:59 PM",
+    "approvalDate": "26/12/2026 08:59 PM",
+    "id": "my4q57uhfd4lh",
+    "createdAt": "26/12/2026 08:59 PM"
   }
 ]
