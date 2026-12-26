@@ -593,5 +593,24 @@
     "approvalDate": "26/12/2026 09:04 PM",
     "id": "my4qbq05rgomt",
     "createdAt": "26/12/2026 09:04 PM"
+  },
+  {
+    "invoice": "2207",
+    "branch": "الرئيسي",
+    "customerId": "mvge5iwcho93s",
+    "customerPhone": "770361428",
+    "customer": "ام محمد عليو افراح عبدالله علي باعباد",
+    "location": "الحامي",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 09:05 PM",
+    "approvalDate": "26/12/2026 09:05 PM",
+    "id": "my4qccx2h9zqr",
+    "createdAt": "26/12/2026 09:05 PM"
   }
 ]
