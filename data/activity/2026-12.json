@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4rotwl5uc0p",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2066",
+    "description": "العميل: ام هبة بافقير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 09:43 PM",
+    "ts": 1798310582373,
+    "month": "2026-12"
+  },
+  {
     "id": "my4re425jtfqv",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2158",
