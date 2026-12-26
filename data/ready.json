@@ -1106,5 +1106,29 @@
     "returnedBy": "اشرف",
     "transferredAt": "26/12/2026 01:08 PM",
     "transferredBy": "اشرف"
+  },
+  {
+    "invoice": "2155",
+    "branch": "الرئيسي",
+    "customerId": "mwax1yc6af4ug",
+    "customerPhone": "772306952",
+    "customer": "ساره فرج بازياد",
+    "location": "شبام",
+    "status": "جاهز",
+    "receiptMethod": "مكتب",
+    "driver": "مكتب الجعيدي",
+    "driverPhone": "لايوجد",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 01:11 PM",
+    "approvalDate": "26/12/2026 12:13 PM",
+    "id": "my47bz0casucx",
+    "createdAt": "26/12/2026 12:13 PM",
+    "waSentCount": 0,
+    "returnedAt": "26/12/2026 01:09 PM",
+    "returnedBy": "اشرف",
+    "transferredAt": "26/12/2026 01:13 PM",
+    "transferredBy": "اشرف"
   }
 ]
