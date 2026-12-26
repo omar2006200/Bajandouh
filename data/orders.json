@@ -536,5 +536,24 @@
     "approvalDate": "26/12/2026 09:01 PM",
     "id": "my4q7v08icx0j",
     "createdAt": "26/12/2026 09:01 PM"
+  },
+  {
+    "invoice": "2204",
+    "branch": "الرئيسي",
+    "customerId": "c175",
+    "customerPhone": "716295823",
+    "customer": "ام محمد بن دهري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 09:02 PM",
+    "approvalDate": "26/12/2026 09:02 PM",
+    "id": "my4q8y0kyccz1",
+    "createdAt": "26/12/2026 09:02 PM"
   }
 ]
