@@ -1,5 +1,19 @@
 [
   {
+    "id": "my4klw0vsrp1q",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ليتن محمد عبود بن سويدان",
+    "type": "success",
+    "time": "26/12/2026 06:24 PM",
+    "ts": 1798298687839,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my46jj3mnecwc",
+    "orderInvoice": "2150"
+  },
+  {
     "id": "my4kh5tczkc7y",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل متجر نون بيوتي",
@@ -3537,23 +3551,5 @@
     "category": "delivery",
     "orderId": "mxrr3q2kga3tw",
     "orderInvoice": "1945"
-  },
-  {
-    "id": "mxrru9hvz8dou",
-    "title": "نقل طلبات",
-    "message": "تم نقل 2 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "17/12/2026 07:26 PM",
-    "ts": 1797524775571,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "1",
-      "اشرف",
-      "المحل"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
