@@ -1,5 +1,17 @@
 [
   {
+    "id": "my4pvf04u8501",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2092",
+    "description": "العميل: متجر ميم ستور مريم حسين سالم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "26/12/2026 08:52 PM",
+    "ts": 1798307530420,
+    "month": "2026-12"
+  },
+  {
     "id": "my4pp7j0lqqph",
     "action": "add-order",
     "title": "طلب جديد: 2193",
