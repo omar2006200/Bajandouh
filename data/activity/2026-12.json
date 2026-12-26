@@ -1,5 +1,17 @@
 [
   {
+    "id": "my44790ifatx8",
+    "action": "add-order",
+    "title": "طلب جديد: 2136",
+    "description": "",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "26/12/2026 10:45 AM",
+    "ts": 1798271130978,
+    "month": "2026-12"
+  },
+  {
     "id": "my43b82h9erg8",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2108",
