@@ -44237,5 +44237,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "26/12/2026 09:15 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2098",
+    "branch": "الرئيسي",
+    "customerId": "c89",
+    "customerPhone": "39995354",
+    "customer": "ام ريان محمد محسن بانبوع",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "24/12/2026 12:09 PM",
+    "approvalDate": "24/12/2026 12:09 PM",
+    "id": "my1cb1z48j7p3",
+    "createdAt": "24/12/2026 12:09 PM",
+    "waSentCount": 0,
+    "transferredAt": "24/12/2026 05:01 PM",
+    "transferredBy": "عمر باحسين",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "26/12/2026 09:34 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "26/12/2026 09:34 PM",
+    "archivedBy": "المحل"
   }
 ]
