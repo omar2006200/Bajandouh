@@ -673,5 +673,24 @@
     "approvalDate": "26/12/2026 11:42 AM",
     "id": "my467xtf4694m",
     "createdAt": "26/12/2026 11:42 AM"
+  },
+  {
+    "invoice": "2150",
+    "branch": "الرئيسي",
+    "customerId": "my46jcbz1sgnp",
+    "customerPhone": "777738276",
+    "customer": "ليتن محمد عبود بن سويدان",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 11:51 AM",
+    "approvalDate": "26/12/2026 11:51 AM",
+    "id": "my46jj3mnecwc",
+    "createdAt": "26/12/2026 11:51 AM"
   }
 ]
