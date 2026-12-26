@@ -86,6 +86,28 @@
     "id": "my4lawt25njww",
     "createdAt": "26/12/2026 06:44 PM",
     "transferredAt": "26/12/2026 06:44 PM",
+    "transferredBy": "عمر باحسين",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2185",
+    "branch": "الرئيسي",
+    "customerId": "c62",
+    "customerPhone": "775452095",
+    "customer": "ناصر احمد",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "26/12/2026 07:45 PM",
+    "approvalDate": "26/12/2026 07:45 PM",
+    "id": "my4ni9ky55k9e",
+    "createdAt": "26/12/2026 07:45 PM",
+    "transferredAt": "26/12/2026 07:46 PM",
     "transferredBy": "عمر باحسين"
   }
 ]
