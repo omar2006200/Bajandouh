@@ -417,5 +417,24 @@
     "approvalDate": "26/12/2026 08:55 PM",
     "id": "my4pz47s59u3s",
     "createdAt": "26/12/2026 08:55 PM"
+  },
+  {
+    "invoice": "2198",
+    "branch": "الرئيسي",
+    "customerId": "mv6af04u3pzqu",
+    "customerPhone": "739387446",
+    "customer": "صالح عوض بابقي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 08:56 PM",
+    "approvalDate": "26/12/2026 08:56 PM",
+    "id": "my4q0uziyzufh",
+    "createdAt": "26/12/2026 08:56 PM"
   }
 ]
