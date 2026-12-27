@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5xolkpjlas9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2197",
+    "description": "العميل: عبدالله احمد العنودي - متجر شوكولاتة الريم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 05:18 PM",
+    "ts": 1798381115449,
+    "month": "2026-12"
+  },
+  {
     "id": "my5xkctel7c9x",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2198",
