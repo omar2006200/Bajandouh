@@ -1,5 +1,19 @@
 [
   {
+    "id": "my5mm8vievi73",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل عمر منصور حسن باشقير",
+    "type": "success",
+    "time": "27/12/2026 12:08 PM",
+    "ts": 1798362529902,
+    "createdBy": "اشرف",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my4k10qhu4lz3",
+    "orderInvoice": "2173"
+  },
+  {
     "id": "my5mm1thw319z",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل أم قصي محمد  باكثير",
