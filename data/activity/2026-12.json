@@ -1,5 +1,17 @@
 [
   {
+    "id": "my62l21k5qyyx",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2194",
+    "description": "العميل: سامي ابوبكر احمد  باسلامة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 07:35 PM",
+    "ts": 1798389348248,
+    "month": "2026-12"
+  },
+  {
     "id": "my625k3m7sn0x",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2195",
