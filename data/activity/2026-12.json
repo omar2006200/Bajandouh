@@ -1,5 +1,17 @@
 [
   {
+    "id": "my622ngj638wv",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2208",
+    "description": "العميل: ام شهاب",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 07:21 PM",
+    "ts": 1798388489539,
+    "month": "2026-12"
+  },
+  {
     "id": "my6004akquwz3",
     "action": "edit-order",
     "title": "تعديل: 2245",
