@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5h3rpqxa550",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2148",
+    "description": "العميل: ام كرم عبدالله فهمي بوسبعه",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 09:34 AM",
+    "ts": 1798353269774,
+    "month": "2026-12"
+  },
+  {
     "id": "my5fnz8t823ez",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2160",
