@@ -1,5 +1,17 @@
 [
   {
+    "id": "my67vx8hr0vvh",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2242",
+    "description": "العميل: ابو نور المهري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 10:04 PM",
+    "ts": 1798398253313,
+    "month": "2026-12"
+  },
+  {
     "id": "my67r61uyn74z",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2243",
