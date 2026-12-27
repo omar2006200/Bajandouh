@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5fnj2jsav5e",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2155",
+    "description": "العميل: ساره فرج بازياد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 08:53 AM",
+    "ts": 1798350832459,
+    "month": "2026-12"
+  },
+  {
     "id": "my5fn77hlo98e",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2168",
