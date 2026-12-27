@@ -45836,5 +45836,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "27/12/2026 08:15 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2121",
+    "branch": "الرئيسي",
+    "customerId": "mvt87rr3fn8l8",
+    "customerPhone": "773734521",
+    "customer": "فائزة علي سالم الشبيبي",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "موصل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كرتون  عطوه بن يعقوب",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 07:08 PM",
+    "approvalDate": "24/12/2026 07:08 PM",
+    "id": "my1raia2ktcan",
+    "createdAt": "24/12/2026 07:08 PM",
+    "waSentCount": 0,
+    "transferredAt": "26/12/2026 01:14 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "27/12/2026 08:36 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "27/12/2026 08:36 PM",
+    "archivedBy": "المحل"
   }
 ]
