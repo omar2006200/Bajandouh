@@ -1,5 +1,33 @@
 [
   {
+    "id": "my623nzfkns7d",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل عبدالحافظ أحمد مبارك باغويطة",
+    "type": "success",
+    "time": "27/12/2026 07:22 PM",
+    "ts": 1798388536875,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my5l7e4ybpda8",
+    "orderInvoice": "2228"
+  },
+  {
+    "id": "my623gqj3sumv",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل سالم طلال بن عمرون",
+    "type": "success",
+    "time": "27/12/2026 07:22 PM",
+    "ts": 1798388527483,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my5l9u0wiys9s",
+    "orderInvoice": "2230"
+  },
+  {
     "id": "my622ngjhlpz6",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام شهاب",
@@ -3411,23 +3439,5 @@
     "category": "delivery",
     "orderId": "mxxictgfsoh01",
     "orderInvoice": "2018"
-  },
-  {
-    "id": "mxyrbgu1wjosm",
-    "title": "نقل طلبات",
-    "message": "تم نقل 27 طلب إلى قسم \"التي تم نقلها\"",
-    "type": "info",
-    "time": "22/12/2026 04:46 PM",
-    "ts": 1797947161849,
-    "createdBy": "عمر باحسين",
-    "deletedBy": [],
-    "readBy": [
-      "اشرف",
-      "1",
-      "المحل"
-    ],
-    "category": "delivery",
-    "orderId": null,
-    "orderInvoice": null
   }
 ]
