@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5fnqfyuv9j9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2151",
+    "description": "العميل: علوي البرك الحمودي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 08:54 AM",
+    "ts": 1798350842014,
+    "month": "2026-12"
+  },
+  {
     "id": "my5fnj2jsav5e",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2155",
