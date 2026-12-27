@@ -698,5 +698,24 @@
     "approvalDate": "27/12/2026 10:24 AM",
     "id": "my5ivl7jhn0yi",
     "createdAt": "27/12/2026 10:24 AM"
+  },
+  {
+    "invoice": "2217",
+    "branch": "الرئيسي",
+    "customerId": "mwkwin79m1qkd",
+    "customerPhone": "739796934",
+    "customer": "ام فهمي - عبدالرحيم ناصر عوض المحمدي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 10:39 AM",
+    "approvalDate": "27/12/2026 10:39 AM",
+    "id": "my5jfgrxgtkqw",
+    "createdAt": "27/12/2026 10:39 AM"
   }
 ]
