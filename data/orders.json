@@ -678,7 +678,8 @@
     "updatedAt": "27/12/2026 10:23 AM",
     "approvalDate": "27/12/2026 10:23 AM",
     "id": "my5iukdqrwove",
-    "createdAt": "27/12/2026 10:23 AM"
+    "createdAt": "27/12/2026 10:23 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2216",
@@ -697,7 +698,8 @@
     "updatedAt": "27/12/2026 10:24 AM",
     "approvalDate": "27/12/2026 10:24 AM",
     "id": "my5ivl7jhn0yi",
-    "createdAt": "27/12/2026 10:24 AM"
+    "createdAt": "27/12/2026 10:24 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2217",
@@ -716,7 +718,8 @@
     "updatedAt": "27/12/2026 10:43 AM",
     "approvalDate": "27/12/2026 10:39 AM",
     "id": "my5jfgrxgtkqw",
-    "createdAt": "27/12/2026 10:39 AM"
+    "createdAt": "27/12/2026 10:39 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2220",
@@ -735,7 +738,8 @@
     "updatedAt": "27/12/2026 10:42 AM",
     "approvalDate": "27/12/2026 10:42 AM",
     "id": "my5jjumn72ql2",
-    "createdAt": "27/12/2026 10:42 AM"
+    "createdAt": "27/12/2026 10:42 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2221",
@@ -754,7 +758,8 @@
     "updatedAt": "27/12/2026 10:48 AM",
     "approvalDate": "27/12/2026 10:48 AM",
     "id": "my5jrcdr61te9",
-    "createdAt": "27/12/2026 10:48 AM"
+    "createdAt": "27/12/2026 10:48 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2222",
@@ -773,7 +778,8 @@
     "updatedAt": "27/12/2026 10:49 AM",
     "approvalDate": "27/12/2026 10:49 AM",
     "id": "my5js8c3iukel",
-    "createdAt": "27/12/2026 10:49 AM"
+    "createdAt": "27/12/2026 10:49 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2223",
@@ -792,7 +798,8 @@
     "updatedAt": "27/12/2026 11:02 AM",
     "approvalDate": "27/12/2026 11:02 AM",
     "id": "my5k8ov1mtky0",
-    "createdAt": "27/12/2026 11:02 AM"
+    "createdAt": "27/12/2026 11:02 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2224",
@@ -811,7 +818,8 @@
     "updatedAt": "27/12/2026 11:13 AM",
     "approvalDate": "27/12/2026 11:13 AM",
     "id": "my5kmwe2kcqzl",
-    "createdAt": "27/12/2026 11:13 AM"
+    "createdAt": "27/12/2026 11:13 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2225",
@@ -830,7 +838,8 @@
     "updatedAt": "27/12/2026 11:14 AM",
     "approvalDate": "27/12/2026 11:14 AM",
     "id": "my5kowdlid2vz",
-    "createdAt": "27/12/2026 11:14 AM"
+    "createdAt": "27/12/2026 11:14 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2226",
@@ -849,7 +858,8 @@
     "updatedAt": "27/12/2026 11:25 AM",
     "approvalDate": "27/12/2026 11:25 AM",
     "id": "my5l2rxue5k24",
-    "createdAt": "27/12/2026 11:25 AM"
+    "createdAt": "27/12/2026 11:25 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2227",
@@ -868,7 +878,8 @@
     "updatedAt": "27/12/2026 11:28 AM",
     "approvalDate": "27/12/2026 11:27 AM",
     "id": "my5l4zr5z5vq7",
-    "createdAt": "27/12/2026 11:27 AM"
+    "createdAt": "27/12/2026 11:27 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2228",
@@ -887,7 +898,8 @@
     "updatedAt": "27/12/2026 11:29 AM",
     "approvalDate": "27/12/2026 11:29 AM",
     "id": "my5l7e4ybpda8",
-    "createdAt": "27/12/2026 11:29 AM"
+    "createdAt": "27/12/2026 11:29 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2229",
@@ -906,7 +918,8 @@
     "updatedAt": "27/12/2026 11:30 AM",
     "approvalDate": "27/12/2026 11:30 AM",
     "id": "my5l8bw9rd8qc",
-    "createdAt": "27/12/2026 11:30 AM"
+    "createdAt": "27/12/2026 11:30 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2230",
@@ -925,7 +938,8 @@
     "updatedAt": "27/12/2026 11:31 AM",
     "approvalDate": "27/12/2026 11:31 AM",
     "id": "my5l9u0wiys9s",
-    "createdAt": "27/12/2026 11:31 AM"
+    "createdAt": "27/12/2026 11:31 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2231",
@@ -944,7 +958,8 @@
     "updatedAt": "27/12/2026 11:32 AM",
     "approvalDate": "27/12/2026 11:32 AM",
     "id": "my5lbs549tuz5",
-    "createdAt": "27/12/2026 11:32 AM"
+    "createdAt": "27/12/2026 11:32 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2232",
@@ -963,7 +978,8 @@
     "updatedAt": "27/12/2026 11:34 AM",
     "approvalDate": "27/12/2026 11:34 AM",
     "id": "my5le4lag3b38",
-    "createdAt": "27/12/2026 11:34 AM"
+    "createdAt": "27/12/2026 11:34 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2233",
@@ -982,7 +998,8 @@
     "updatedAt": "27/12/2026 11:35 AM",
     "approvalDate": "27/12/2026 11:35 AM",
     "id": "my5lfaoms8c7z",
-    "createdAt": "27/12/2026 11:35 AM"
+    "createdAt": "27/12/2026 11:35 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2234",
@@ -1001,7 +1018,8 @@
     "updatedAt": "27/12/2026 11:36 AM",
     "approvalDate": "27/12/2026 11:36 AM",
     "id": "my5lh6zkkvgxy",
-    "createdAt": "27/12/2026 11:36 AM"
+    "createdAt": "27/12/2026 11:36 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2235",
@@ -1020,7 +1038,8 @@
     "updatedAt": "27/12/2026 11:38 AM",
     "approvalDate": "27/12/2026 11:38 AM",
     "id": "my5ljinittilx",
-    "createdAt": "27/12/2026 11:38 AM"
+    "createdAt": "27/12/2026 11:38 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2236",
@@ -1039,7 +1058,8 @@
     "updatedAt": "27/12/2026 11:40 AM",
     "approvalDate": "27/12/2026 11:40 AM",
     "id": "my5llrec26kkt",
-    "createdAt": "27/12/2026 11:40 AM"
+    "createdAt": "27/12/2026 11:40 AM",
+    "waSentCount": 0
   },
   {
     "invoice": "2237",
@@ -1058,6 +1078,26 @@
     "updatedAt": "27/12/2026 11:56 AM",
     "approvalDate": "27/12/2026 11:56 AM",
     "id": "my5m6sr9vlby4",
-    "createdAt": "27/12/2026 11:56 AM"
+    "createdAt": "27/12/2026 11:56 AM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2238",
+    "branch": "الرئيسي",
+    "customerId": "mxupcwu3dsyuf",
+    "customerPhone": "733055065",
+    "customer": "ابراهيم عبدالله سعيد بن حميد",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "",
+    "driverPhone": "",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 12:32 PM",
+    "approvalDate": "27/12/2026 12:32 PM",
+    "id": "my5ngnbkyj9ev",
+    "createdAt": "27/12/2026 12:32 PM"
   }
 ]
