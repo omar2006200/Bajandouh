@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5h7olh3yh4p",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2165",
+    "description": "العميل: ام رنا باعيسى منار عدنان بافنع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 09:37 AM",
+    "ts": 1798353452357,
+    "month": "2026-12"
+  },
+  {
     "id": "my5h44mmlpj1g",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2124",
