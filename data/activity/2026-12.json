@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5wrcj2h7b59",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2143",
+    "description": "العميل: ام ورده بن سميدع",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 04:52 PM",
+    "ts": 1798379564078,
+    "month": "2026-12"
+  },
+  {
     "id": "my5vpye7b85bh",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2119",
