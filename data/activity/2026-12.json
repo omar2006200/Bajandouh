@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5mln0rjf44p",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2214",
+    "description": "العميل: محمد سالم باسنان",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "27/12/2026 12:08 PM",
+    "ts": 1798362501579,
+    "month": "2026-12"
+  },
+  {
     "id": "my5ml0ylbk1d2",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2179",
