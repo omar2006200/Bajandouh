@@ -1,5 +1,53 @@
 [
   {
+    "id": "my623zfnwig8e",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2224",
+    "description": "العميل: صابرين صالح بن شابظ",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 07:22 PM",
+    "ts": 1798388551715,
+    "month": "2026-12"
+  },
+  {
+    "id": "my623tuzzf0be",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2231",
+    "description": "العميل: ام ابراهيم بن ثابت",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 07:22 PM",
+    "ts": 1798388544491,
+    "month": "2026-12"
+  },
+  {
+    "id": "my623nzfzpyms",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2228",
+    "description": "العميل: عبدالحافظ أحمد مبارك باغويطة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 07:22 PM",
+    "ts": 1798388536875,
+    "month": "2026-12"
+  },
+  {
+    "id": "my623gqjb29xp",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2230",
+    "description": "العميل: سالم طلال بن عمرون",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 07:22 PM",
+    "ts": 1798388527483,
+    "month": "2026-12"
+  },
+  {
     "id": "my622ngj638wv",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2208",
