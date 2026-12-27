@@ -44891,5 +44891,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "27/12/2026 04:23 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2143",
+    "branch": "الرئيسي",
+    "customerId": "c37",
+    "customerPhone": "776270487",
+    "customer": "ام ورده بن سميدع",
+    "location": "روكب",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 11:14 AM",
+    "approvalDate": "26/12/2026 11:14 AM",
+    "id": "my45837phge31",
+    "createdAt": "26/12/2026 11:14 AM",
+    "waSentCount": 0,
+    "transferredAt": "26/12/2026 01:14 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "27/12/2026 04:52 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "27/12/2026 04:52 PM",
+    "archivedBy": "المحل"
   }
 ]
