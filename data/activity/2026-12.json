@@ -1,5 +1,17 @@
 [
   {
+    "id": "my63ry3fclhlw",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2182",
+    "description": "العميل: ماجد سالم القثمي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 08:09 PM",
+    "ts": 1798391349339,
+    "month": "2026-12"
+  },
+  {
     "id": "my62ub8vj1rxu",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2220",
