@@ -38,7 +38,8 @@
     "updatedAt": "27/12/2026 06:00 PM",
     "approvalDate": "27/12/2026 06:00 PM",
     "id": "my5z6j6j593vh",
-    "createdAt": "27/12/2026 06:00 PM"
+    "createdAt": "27/12/2026 06:00 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2243",
@@ -57,7 +58,8 @@
     "updatedAt": "27/12/2026 06:01 PM",
     "approvalDate": "27/12/2026 06:01 PM",
     "id": "my5z848r5osxy",
-    "createdAt": "27/12/2026 06:01 PM"
+    "createdAt": "27/12/2026 06:01 PM",
+    "waSentCount": 0
   },
   {
     "invoice": "2244",
@@ -76,6 +78,26 @@
     "updatedAt": "27/12/2026 06:03 PM",
     "approvalDate": "27/12/2026 06:03 PM",
     "id": "my5z9uusny1pf",
-    "createdAt": "27/12/2026 06:03 PM"
+    "createdAt": "27/12/2026 06:03 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2245",
+    "branch": "الرئيسي",
+    "customerId": "mv6bbe2v4sx7c",
+    "customerPhone": "782390995",
+    "customer": "متجر امواج وفاء بافقاس",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 06:23 PM",
+    "approvalDate": "27/12/2026 06:23 PM",
+    "id": "my5zztv08zs1d",
+    "createdAt": "27/12/2026 06:23 PM"
   }
 ]
