@@ -1,89 +1,5 @@
 [
   {
-    "id": "my625eiyod04l",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام صالح جبران محمد صالح جبران",
-    "type": "success",
-    "time": "27/12/2026 07:23 PM",
-    "ts": 1798388617930,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [],
-    "category": "delivery",
-    "orderId": "my4pyctwlsy10",
-    "orderInvoice": "2196"
-  },
-  {
-    "id": "my6258mbklnqa",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل علي احمد محمد بن بريك",
-    "type": "success",
-    "time": "27/12/2026 07:23 PM",
-    "ts": 1798388610275,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [],
-    "category": "delivery",
-    "orderId": "my5js8c3iukel",
-    "orderInvoice": "2222"
-  },
-  {
-    "id": "my6252kzlyall",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام محمد بن عفيف محمد عمر مبارك برقه",
-    "type": "success",
-    "time": "27/12/2026 07:23 PM",
-    "ts": 1798388602451,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [],
-    "category": "delivery",
-    "orderId": "my4pho13208a9",
-    "orderInvoice": "2192"
-  },
-  {
-    "id": "my624tvnljsxq",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل محمد احمد العوبثاني",
-    "type": "success",
-    "time": "27/12/2026 07:23 PM",
-    "ts": 1798388591171,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [],
-    "category": "delivery",
-    "orderId": "my4n03gwe3n6f",
-    "orderInvoice": "2183"
-  },
-  {
-    "id": "my624jub6gk1x",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام الحسن خريص",
-    "type": "success",
-    "time": "27/12/2026 07:22 PM",
-    "ts": 1798388578163,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [],
-    "category": "delivery",
-    "orderId": "my4l4uc3scgqf",
-    "orderInvoice": "2178"
-  },
-  {
-    "id": "my624c43x444b",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام عبدالله بن دهري",
-    "type": "success",
-    "time": "27/12/2026 07:22 PM",
-    "ts": 1798388568147,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [],
-    "category": "delivery",
-    "orderId": "my4k9fcmd1g1o",
-    "orderInvoice": "2175"
-  },
-  {
     "id": "my6244kq2lzaj",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ام يوسف سهيل خديجه عوض عمر برعيه",
@@ -92,7 +8,9 @@
     "ts": 1798388558378,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my4let6atgn8p",
     "orderInvoice": "2180"
@@ -106,7 +24,9 @@
     "ts": 1798388551715,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5kmwe2kcqzl",
     "orderInvoice": "2224"
@@ -120,7 +40,9 @@
     "ts": 1798388544491,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5lbs549tuz5",
     "orderInvoice": "2231"
@@ -134,7 +56,9 @@
     "ts": 1798388536875,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5l7e4ybpda8",
     "orderInvoice": "2228"
@@ -148,7 +72,9 @@
     "ts": 1798388527483,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5l9u0wiys9s",
     "orderInvoice": "2230"
@@ -162,7 +88,9 @@
     "ts": 1798388489539,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my4qe3hr6yvy7",
     "orderInvoice": "2208"
@@ -176,7 +104,9 @@
     "ts": 1798384914758,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my44i5ah20w23",
     "orderInvoice": "2139"
@@ -3403,5 +3333,113 @@
     "category": "delivery",
     "orderId": "mxkn72arevpl6",
     "orderInvoice": "01841"
+  },
+  {
+    "id": "mxyua7ei52d6f",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ياسر محفوظ سالم باغفار",
+    "type": "success",
+    "time": "22/12/2026 06:09 PM",
+    "ts": 1797952141818,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [
+      "عمر باحسين",
+      "1",
+      "اشرف"
+    ],
+    "category": "delivery",
+    "orderId": "mxw1svkr0jkil",
+    "orderInvoice": "1996"
+  },
+  {
+    "id": "mxytrpytwym3c",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل وليد يسلم سالمين الحاوي",
+    "type": "success",
+    "time": "22/12/2026 05:54 PM",
+    "ts": 1797951279413,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [
+      "عمر باحسين",
+      "1",
+      "اشرف"
+    ],
+    "category": "delivery",
+    "orderId": "mxulyxv0xrjpn",
+    "orderInvoice": "1976"
+  },
+  {
+    "id": "mxytqng5cavo7",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام جبران عبدالقادر الحوثري",
+    "type": "success",
+    "time": "22/12/2026 05:53 PM",
+    "ts": 1797951229493,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [
+      "عمر باحسين",
+      "1",
+      "اشرف"
+    ],
+    "category": "delivery",
+    "orderId": "mxvlhhmazgbui",
+    "orderInvoice": "1989"
+  },
+  {
+    "id": "mxytq5wlpdcop",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام عبدالله الهندي",
+    "type": "success",
+    "time": "22/12/2026 05:53 PM",
+    "ts": 1797951206757,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [
+      "عمر باحسين",
+      "1",
+      "اشرف"
+    ],
+    "category": "delivery",
+    "orderId": "mxygbn68erbvx",
+    "orderInvoice": "2028"
+  },
+  {
+    "id": "mxysgv3gpin2s",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام الهيثم هيثم هادي مبارك الحيقي",
+    "type": "success",
+    "time": "22/12/2026 05:18 PM",
+    "ts": 1797949093228,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [
+      "اشرف",
+      "عمر باحسين",
+      "1"
+    ],
+    "category": "delivery",
+    "orderId": "mxygwdv83ucyu",
+    "orderInvoice": "2036"
+  },
+  {
+    "id": "mxysgj6lmf5ym",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل جمعان عوض حيتر",
+    "type": "success",
+    "time": "22/12/2026 05:17 PM",
+    "ts": 1797949077789,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [
+      "اشرف",
+      "عمر باحسين",
+      "1"
+    ],
+    "category": "delivery",
+    "orderId": "mxxg4hisc8z87",
+    "orderInvoice": "2010"
   }
 ]
