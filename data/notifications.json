@@ -1,19 +1,5 @@
 [
   {
-    "id": "my6244kq2lzaj",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام يوسف سهيل خديجه عوض عمر برعيه",
-    "type": "success",
-    "time": "27/12/2026 07:22 PM",
-    "ts": 1798388558378,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [],
-    "category": "delivery",
-    "orderId": "my4let6atgn8p",
-    "orderInvoice": "2180"
-  },
-  {
     "id": "my623zfnral8k",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل صابرين صالح بن شابظ",
@@ -22,7 +8,9 @@
     "ts": 1798388551715,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5kmwe2kcqzl",
     "orderInvoice": "2224"
@@ -36,7 +24,9 @@
     "ts": 1798388544491,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5lbs549tuz5",
     "orderInvoice": "2231"
@@ -50,7 +40,9 @@
     "ts": 1798388536875,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5l7e4ybpda8",
     "orderInvoice": "2228"
@@ -64,7 +56,9 @@
     "ts": 1798388527483,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5l9u0wiys9s",
     "orderInvoice": "2230"
@@ -78,7 +72,9 @@
     "ts": 1798388489539,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my4qe3hr6yvy7",
     "orderInvoice": "2208"
@@ -92,7 +88,9 @@
     "ts": 1798384914758,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my44i5ah20w23",
     "orderInvoice": "2139"
@@ -3427,5 +3425,23 @@
     "category": "delivery",
     "orderId": "mxxg4hisc8z87",
     "orderInvoice": "2010"
+  },
+  {
+    "id": "mxysg1ctwzp5t",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام سعيد باعباد",
+    "type": "success",
+    "time": "22/12/2026 05:17 PM",
+    "ts": 1797949054685,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [
+      "اشرف",
+      "عمر باحسين",
+      "1"
+    ],
+    "category": "delivery",
+    "orderId": "mxxhh30fe4uqa",
+    "orderInvoice": "2014"
   }
 ]
