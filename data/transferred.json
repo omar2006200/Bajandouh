@@ -966,28 +966,5 @@
     "transferredAt": "27/12/2026 12:07 PM",
     "transferredBy": "اشرف",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "2206",
-    "branch": "الرئيسي",
-    "customerId": "mvc4cjjmlvqnk",
-    "customerPhone": "735989038",
-    "customer": "محمد ماجد سليمان الجعيدي - خالد بن حترش",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس ازرق",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "26/12/2026 09:05 PM",
-    "approvalDate": "26/12/2026 09:04 PM",
-    "id": "my4qbq05rgomt",
-    "createdAt": "26/12/2026 09:04 PM",
-    "waSentCount": 0,
-    "transferredAt": "27/12/2026 12:49 PM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا"
   }
 ]
