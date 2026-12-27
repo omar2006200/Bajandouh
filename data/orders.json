@@ -700,5 +700,24 @@
     "id": "my4qlwl9y7tb3",
     "createdAt": "26/12/2026 09:12 PM",
     "waSentCount": 0
+  },
+  {
+    "invoice": "2215",
+    "branch": "الرئيسي",
+    "customerId": "c86",
+    "customerPhone": "734346672",
+    "customer": "ام عزام",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 10:23 AM",
+    "approvalDate": "27/12/2026 10:23 AM",
+    "id": "my5iukdqrwove",
+    "createdAt": "27/12/2026 10:23 AM"
   }
 ]
