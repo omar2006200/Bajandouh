@@ -368,29 +368,6 @@
     "receiptStatus": "لا"
   },
   {
-    "invoice": "2121",
-    "branch": "الرئيسي",
-    "customerId": "mvt87rr3fn8l8",
-    "customerPhone": "773734521",
-    "customer": "فائزة علي سالم الشبيبي",
-    "location": "الغيل",
-    "status": "جاهز",
-    "receiptMethod": "موصل",
-    "driver": "",
-    "driverPhone": "",
-    "notes": "كرتون  عطوه بن يعقوب",
-    "customData": {},
-    "lastEditBy": "عمر باحسين",
-    "updatedAt": "24/12/2026 07:08 PM",
-    "approvalDate": "24/12/2026 07:08 PM",
-    "id": "my1raia2ktcan",
-    "createdAt": "24/12/2026 07:08 PM",
-    "waSentCount": 0,
-    "transferredAt": "26/12/2026 01:14 PM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا"
-  },
-  {
     "invoice": "2128",
     "branch": "الرئيسي",
     "customerId": "mxh925cgat81i",
@@ -1493,6 +1470,7 @@
     "createdAt": "27/12/2026 08:24 PM",
     "transferredAt": "27/12/2026 08:26 PM",
     "transferredBy": "عمر باحسين",
-    "receiptStatus": "لا"
+    "receiptStatus": "لا",
+    "waSentCount": 0
   }
 ]
