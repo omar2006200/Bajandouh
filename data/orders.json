@@ -983,5 +983,24 @@
     "approvalDate": "27/12/2026 11:35 AM",
     "id": "my5lfaoms8c7z",
     "createdAt": "27/12/2026 11:35 AM"
+  },
+  {
+    "invoice": "2234",
+    "branch": "الرئيسي",
+    "customerId": "my5lgys7pi0ii",
+    "customerPhone": "778281735",
+    "customer": "رمزي صالح عمر بن مخاشن",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس ازرق",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 11:36 AM",
+    "approvalDate": "27/12/2026 11:36 AM",
+    "id": "my5lh6zkkvgxy",
+    "createdAt": "27/12/2026 11:36 AM"
   }
 ]
