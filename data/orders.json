@@ -850,5 +850,24 @@
     "approvalDate": "27/12/2026 11:25 AM",
     "id": "my5l2rxue5k24",
     "createdAt": "27/12/2026 11:25 AM"
+  },
+  {
+    "invoice": "2227",
+    "branch": "الرئيسي",
+    "customerId": "mwt0imvq5l814",
+    "customerPhone": "776493344",
+    "customer": "ام انهار نزهه خالد محمد عبدالله بن سليم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 11:27 AM",
+    "approvalDate": "27/12/2026 11:27 AM",
+    "id": "my5l4zr5z5vq7",
+    "createdAt": "27/12/2026 11:27 AM"
   }
 ]
