@@ -45701,5 +45701,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "27/12/2026 07:38 PM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2157",
+    "branch": "الرئيسي",
+    "customerId": "c19",
+    "customerPhone": "737569919",
+    "customer": "متجر نور الكثيري",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 12:14 PM",
+    "approvalDate": "26/12/2026 12:14 PM",
+    "id": "my47e35o7p3ar",
+    "createdAt": "26/12/2026 12:14 PM",
+    "transferredAt": "26/12/2026 01:14 PM",
+    "transferredBy": "اشرف",
+    "waSentCount": 0,
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "27/12/2026 07:38 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "27/12/2026 07:38 PM",
+    "archivedBy": "المحل"
   }
 ]
