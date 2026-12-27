@@ -1,5 +1,17 @@
 [
   {
+    "id": "my62ub8vj1rxu",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2220",
+    "description": "العميل: اماني عمر  مبارك بن عويد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 07:43 PM",
+    "ts": 1798389780079,
+    "month": "2026-12"
+  },
+  {
     "id": "my62ohhc87j08",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2157",
