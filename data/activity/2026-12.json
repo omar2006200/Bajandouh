@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5vpye7b85bh",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2119",
+    "description": "العميل: متجر الاناقة",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 04:23 PM",
+    "ts": 1798377819487,
+    "month": "2026-12"
+  },
+  {
     "id": "my5vpivv1iz0v",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2162",
