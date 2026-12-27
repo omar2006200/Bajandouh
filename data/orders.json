@@ -907,5 +907,24 @@
     "approvalDate": "27/12/2026 11:30 AM",
     "id": "my5l8bw9rd8qc",
     "createdAt": "27/12/2026 11:30 AM"
+  },
+  {
+    "invoice": "2230",
+    "branch": "الرئيسي",
+    "customerId": "mxouq5seh9ov8",
+    "customerPhone": "775429057",
+    "customer": "سالم طلال بن عمرون",
+    "location": "الديس الشرقية",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 11:31 AM",
+    "approvalDate": "27/12/2026 11:31 AM",
+    "id": "my5l9u0wiys9s",
+    "createdAt": "27/12/2026 11:31 AM"
   }
 ]
