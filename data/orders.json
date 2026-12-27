@@ -20,5 +20,24 @@
     "waSentCount": 0,
     "returnedAt": "26/12/2026 01:01 PM",
     "returnedBy": "اشرف"
+  },
+  {
+    "invoice": "2242",
+    "branch": "الرئيسي",
+    "customerId": "mx07msg7s13g0",
+    "customerPhone": "716080407",
+    "customer": "ابو نور المهري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 06:00 PM",
+    "approvalDate": "27/12/2026 06:00 PM",
+    "id": "my5z6j6j593vh",
+    "createdAt": "27/12/2026 06:00 PM"
   }
 ]
