@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5h44mmlpj1g",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2124",
+    "description": "العميل: ام عبيد عمر باموسى - الغليلة -774588012",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 09:34 AM",
+    "ts": 1798353286510,
+    "month": "2026-12"
+  },
+  {
     "id": "my5h3rpqxa550",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2148",
