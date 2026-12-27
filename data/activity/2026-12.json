@@ -1,5 +1,17 @@
 [
   {
+    "id": "my64qx5onwozo",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2121",
+    "description": "العميل: فائزة علي سالم الشبيبي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 08:36 PM",
+    "ts": 1798392981084,
+    "month": "2026-12"
+  },
+  {
     "id": "my64eg8ti1g39",
     "action": "move-transferred",
     "title": "نقل 5 طلب",
