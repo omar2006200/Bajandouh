@@ -945,5 +945,24 @@
     "approvalDate": "27/12/2026 11:32 AM",
     "id": "my5lbs549tuz5",
     "createdAt": "27/12/2026 11:32 AM"
+  },
+  {
+    "invoice": "2232",
+    "branch": "الرئيسي",
+    "customerId": "mvxgsrdtmgfet",
+    "customerPhone": "778831197",
+    "customer": "ابرار باعفي امينة باسلوم",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر + ملمين",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 11:34 AM",
+    "approvalDate": "27/12/2026 11:34 AM",
+    "id": "my5le4lag3b38",
+    "createdAt": "27/12/2026 11:34 AM"
   }
 ]
