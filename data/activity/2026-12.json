@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5mklv17v851",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2185",
+    "description": "العميل: ناصر احمد",
+    "type": "success",
+    "orderId": null,
+    "user": "اشرف",
+    "time": "27/12/2026 12:07 PM",
+    "ts": 1798362453421,
+    "month": "2026-12"
+  },
+  {
     "id": "my5mkft1ph9gy",
     "action": "move-transferred",
     "title": "نقل 8 طلب",
