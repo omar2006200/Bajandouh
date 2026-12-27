@@ -98,6 +98,26 @@
     "updatedAt": "27/12/2026 06:23 PM",
     "approvalDate": "27/12/2026 06:23 PM",
     "id": "my5zztv08zs1d",
-    "createdAt": "27/12/2026 06:23 PM"
+    "createdAt": "27/12/2026 06:23 PM",
+    "waSentCount": 0
+  },
+  {
+    "invoice": "2246",
+    "branch": "الرئيسي",
+    "customerId": "c104",
+    "customerPhone": "",
+    "customer": "ابراهيم خالد عوض باحشوان باطرفي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس ازرق",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "27/12/2026 08:24 PM",
+    "approvalDate": "27/12/2026 08:24 PM",
+    "id": "my64c249wva7r",
+    "createdAt": "27/12/2026 08:24 PM"
   }
 ]
