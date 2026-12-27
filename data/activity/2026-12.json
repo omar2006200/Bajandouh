@@ -1,5 +1,17 @@
 [
   {
+    "id": "my66dmcdqrp8x",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2203",
+    "description": "العميل: الخال محمد باعيسى",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 09:21 PM",
+    "ts": 1798395719773,
+    "month": "2026-12"
+  },
+  {
     "id": "my64t3t6bg2jo",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2221",
