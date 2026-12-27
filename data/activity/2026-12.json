@@ -1,5 +1,17 @@
 [
   {
+    "id": "my5zy151yodve",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2139",
+    "description": "العميل: ام سعيد فهد الكثيري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "27/12/2026 06:21 PM",
+    "ts": 1798384914757,
+    "month": "2026-12"
+  },
+  {
     "id": "my5z9uus1wdew",
     "action": "add-order",
     "title": "طلب جديد: 2244",
