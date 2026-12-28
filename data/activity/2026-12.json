@@ -1,5 +1,17 @@
 [
   {
+    "id": "my7lodt9maw69",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2244",
+    "description": "العميل: عبدالعزيز باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 09:18 PM",
+    "ts": 1798481882349,
+    "month": "2026-12"
+  },
+  {
     "id": "my7lfkqezktc9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 1415",
