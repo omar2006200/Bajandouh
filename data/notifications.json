@@ -1,5 +1,19 @@
 [
   {
+    "id": "my6yh6ytgua35",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام سعيد قندوس",
+    "type": "success",
+    "time": "28/12/2026 10:28 AM",
+    "ts": 1798442915717,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my49ffddid373",
+    "orderInvoice": "2171"
+  },
+  {
     "id": "my6yh2g5xme8c",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل همسة فجر اماني سالم محمد باوزير",
