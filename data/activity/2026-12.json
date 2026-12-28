@@ -1,5 +1,17 @@
 [
   {
+    "id": "my6xzdm2zh7t0",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2237",
+    "description": "العميل: ام  حمزة محمد احمد باحاج",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 10:14 AM",
+    "ts": 1798442084522,
+    "month": "2026-12"
+  },
+  {
     "id": "my6ulr7h4u6vt",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2116",
