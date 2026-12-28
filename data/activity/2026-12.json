@@ -1,5 +1,17 @@
 [
   {
+    "id": "my718j87b8kst",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2082",
+    "description": "العميل: ياسر محمد اللطف العسكري",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 11:45 AM",
+    "ts": 1798447550551,
+    "month": "2026-12"
+  },
+  {
     "id": "my70rz7vxn20w",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2211",
