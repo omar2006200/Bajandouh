@@ -1,5 +1,17 @@
 [
   {
+    "id": "my6ygm11pv5ai",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2167",
+    "description": "العميل: خالد احمد فرح برقعان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 10:28 AM",
+    "ts": 1798442888581,
+    "month": "2026-12"
+  },
+  {
     "id": "my6yexrhvu48h",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2128",
