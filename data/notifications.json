@@ -3305,23 +3305,5 @@
     "category": "delivery",
     "orderId": "mxyg3aafqyzav",
     "orderInvoice": "2022"
-  },
-  {
-    "id": "my0c5yixsl78t",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام احمد شهاب مهاء عبدالله محمد بامثقال",
-    "type": "success",
-    "time": "23/12/2026 07:17 PM",
-    "ts": 1798042642953,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxyx0bhhe1r41",
-    "orderInvoice": "2041"
   }
 ]
