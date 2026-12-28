@@ -1,5 +1,17 @@
 [
   {
+    "id": "my7lfkqezktc9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1415",
+    "description": "العميل: ام جنات حنتوي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 09:11 PM",
+    "ts": 1798481471414,
+    "month": "2026-12"
+  },
+  {
     "id": "my7ld5fbx8t7z",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2245",
