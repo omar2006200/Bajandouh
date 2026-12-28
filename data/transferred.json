@@ -1,28 +1,5 @@
 [
   {
-    "invoice": "1415",
-    "branch": "الرئيسي",
-    "customerId": "mws3ov8q43yez",
-    "customerPhone": "777253896",
-    "customer": "ام جنات حنتوي",
-    "location": "المكلا",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "22/11/2026 08:35 PM",
-    "approvalDate": "22/11/2026 08:35 PM",
-    "id": "mws3p0lpj94qp",
-    "createdAt": "22/11/2026 08:18 PM",
-    "waSentCount": 0,
-    "transferredAt": "23/11/2026 04:50 PM",
-    "transferredBy": "اشرف",
-    "receiptStatus": "لا"
-  },
-  {
     "invoice": "1811",
     "branch": "الرئيسي",
     "customerId": "c26",
