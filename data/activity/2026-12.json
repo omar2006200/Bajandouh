@@ -1,5 +1,17 @@
 [
   {
+    "id": "my7fjxptbd50h",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2068",
+    "description": "العميل: ام علي حلة - علي عبدالله صالح باتيس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 06:26 PM",
+    "ts": 1798471597169,
+    "month": "2026-12"
+  },
+  {
     "id": "my7egel4i1rt9",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2205",
