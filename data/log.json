@@ -46297,5 +46297,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "28/12/2026 10:25 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2128",
+    "branch": "الرئيسي",
+    "customerId": "mxh925cgat81i",
+    "customerPhone": "779941355",
+    "customer": "عبدالله سالم عمر الجعيدي",
+    "location": "المكلا - جول المسحة",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "عمر باحسين",
+    "updatedAt": "24/12/2026 07:52 PM",
+    "approvalDate": "24/12/2026 07:52 PM",
+    "id": "my1suph66vhga",
+    "createdAt": "24/12/2026 07:52 PM",
+    "waSentCount": 0,
+    "transferredAt": "26/12/2026 01:14 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "28/12/2026 10:26 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "28/12/2026 10:26 AM",
+    "archivedBy": "المحل"
   }
 ]
