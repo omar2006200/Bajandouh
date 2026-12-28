@@ -619,28 +619,5 @@
     "transferredAt": "27/12/2026 05:02 PM",
     "transferredBy": "اشرف",
     "receiptStatus": "لا"
-  },
-  {
-    "invoice": "2244",
-    "branch": "الرئيسي",
-    "customerId": "mv896gwel0u1x",
-    "customerPhone": "770897212",
-    "customer": "عبدالعزيز باوزير",
-    "location": "",
-    "status": "جاهز",
-    "receiptMethod": "المحل",
-    "driver": "عبدالرحمن باجندوح",
-    "driverPhone": "733853185",
-    "notes": "كيس ازرق",
-    "customData": {},
-    "lastEditBy": "اشرف",
-    "updatedAt": "27/12/2026 06:03 PM",
-    "approvalDate": "27/12/2026 06:03 PM",
-    "id": "my5z9uusny1pf",
-    "createdAt": "27/12/2026 06:03 PM",
-    "waSentCount": 0,
-    "transferredAt": "27/12/2026 08:26 PM",
-    "transferredBy": "عمر باحسين",
-    "receiptStatus": "لا"
   }
 ]
