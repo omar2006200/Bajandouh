@@ -1,5 +1,19 @@
 [
   {
+    "id": "my7l5n4xbj1zl",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام فرح باوزير مروان محمد مبارك باوزير",
+    "type": "success",
+    "time": "28/12/2026 09:03 PM",
+    "ts": 1798481007969,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my4qg8txdg5l2",
+    "orderInvoice": "2210"
+  },
+  {
     "id": "my7jw6pe8mtog",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل متجر ام سالم الحداد",
@@ -3283,23 +3297,5 @@
     "category": "delivery",
     "orderId": "mxu6qs31e0c07",
     "orderInvoice": "1964"
-  },
-  {
-    "id": "my0fcan6fdd7h",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل عمر خالد سعيد بن عبدات",
-    "type": "success",
-    "time": "23/12/2026 08:46 PM",
-    "ts": 1798047977442,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxu5o6ohcj7gq",
-    "orderInvoice": "1955"
   }
 ]
