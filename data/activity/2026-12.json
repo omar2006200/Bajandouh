@@ -1,5 +1,29 @@
 [
   {
+    "id": "my7egel4i1rt9",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2205",
+    "description": "العميل: حلا احمد محمد باعلي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 05:55 PM",
+    "ts": 1798469752792,
+    "month": "2026-12"
+  },
+  {
+    "id": "my7eg20xzrx7f",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2200",
+    "description": "العميل: سفيان صبري باجابر",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 05:55 PM",
+    "ts": 1798469736513,
+    "month": "2026-12"
+  },
+  {
     "id": "my7edw4aamoh1",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2156",
