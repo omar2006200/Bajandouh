@@ -1,5 +1,17 @@
 [
   {
+    "id": "my7l5n4x6nnok",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2210",
+    "description": "العميل: ام فرح باوزير مروان محمد مبارك باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 09:03 PM",
+    "ts": 1798481007969,
+    "month": "2026-12"
+  },
+  {
     "id": "my7jw6pecmb5b",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2029",
