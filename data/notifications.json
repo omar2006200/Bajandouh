@@ -1,5 +1,19 @@
 [
   {
+    "id": "my7hej582prkz",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ام عبدالله باعطيه",
+    "type": "success",
+    "time": "28/12/2026 07:18 PM",
+    "ts": 1798474704236,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "my5o096hww78i",
+    "orderInvoice": "2240"
+  },
+  {
     "id": "my7hak65b4235",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل شيماء صلاح مبارك غصان",
@@ -3295,23 +3309,5 @@
     "category": "delivery",
     "orderId": "mxu5ksyhtx33w",
     "orderInvoice": "1952"
-  },
-  {
-    "id": "my0fb4np3ce2b",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل ام جابر جابر زايد هادي",
-    "type": "success",
-    "time": "23/12/2026 08:45 PM",
-    "ts": 1798047923029,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxqfzcxz77gyo",
-    "orderInvoice": "1933"
   }
 ]
