@@ -1,5 +1,17 @@
 [
   {
+    "id": "my6yexrhvu48h",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2128",
+    "description": "العميل: عبدالله سالم عمر الجعيدي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 10:26 AM",
+    "ts": 1798442810477,
+    "month": "2026-12"
+  },
+  {
     "id": "my6ydr0an9j35",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2132",
