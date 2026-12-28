@@ -1,5 +1,29 @@
 [
   {
+    "id": "my6yh6yt8zr0i",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2171",
+    "description": "العميل: ام سعيد قندوس",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 10:28 AM",
+    "ts": 1798442915717,
+    "month": "2026-12"
+  },
+  {
+    "id": "my6yh2g5qeb23",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2147",
+    "description": "العميل: همسة فجر اماني سالم محمد باوزير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 10:28 AM",
+    "ts": 1798442909861,
+    "month": "2026-12"
+  },
+  {
     "id": "my6ygm11pv5ai",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2167",
