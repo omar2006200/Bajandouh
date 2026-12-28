@@ -1,5 +1,29 @@
 [
   {
+    "id": "my7bq3qcesiqz",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2232",
+    "description": "العميل: ابرار باعفي امينة باسلوم",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 04:39 PM",
+    "ts": 1798465166436,
+    "month": "2026-12"
+  },
+  {
+    "id": "my7bpi62ebojt",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 04:38 PM",
+    "ts": 1798465138490,
+    "month": "2026-12"
+  },
+  {
     "id": "my718j87b8kst",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2082",
