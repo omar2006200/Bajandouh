@@ -1,5 +1,17 @@
 [
   {
+    "id": "my7edw4aamoh1",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2156",
+    "description": "العميل: متجر لبسي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 05:53 PM",
+    "ts": 1798469635545,
+    "month": "2026-12"
+  },
+  {
     "id": "my7bq3qcesiqz",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2232",
