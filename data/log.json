@@ -46160,5 +46160,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "28/12/2026 08:39 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2212",
+    "branch": "الرئيسي",
+    "customerId": "c84",
+    "customerPhone": "",
+    "customer": "وجدان الجيلاني مروىمحمد حسين شبوه",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كرتون",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 09:12 PM",
+    "approvalDate": "26/12/2026 09:12 PM",
+    "id": "my4qlwl9y7tb3",
+    "createdAt": "26/12/2026 09:12 PM",
+    "waSentCount": 0,
+    "transferredAt": "27/12/2026 05:02 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "28/12/2026 08:39 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "28/12/2026 08:39 AM",
+    "archivedBy": "المحل"
   }
 ]
