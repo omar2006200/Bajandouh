@@ -1,5 +1,17 @@
 [
   {
+    "id": "my7hak65xf6wp",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2202",
+    "description": "العميل: شيماء صلاح مبارك غصان",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "28/12/2026 07:15 PM",
+    "ts": 1798474518941,
+    "month": "2026-12"
+  },
+  {
     "id": "my7g710s6ceoo",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2169",
