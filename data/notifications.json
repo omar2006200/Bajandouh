@@ -1,5 +1,19 @@
 [
   {
+    "id": "my8s5y0b0fcpb",
+    "title": "تأكيد استلام",
+    "message": "تم استلام الطلب للعميل ولاية ناجي محمد",
+    "type": "success",
+    "time": "29/12/2026 05:07 PM",
+    "ts": 1798553245547,
+    "createdBy": "المحل",
+    "deletedBy": [],
+    "readBy": [],
+    "category": "delivery",
+    "orderId": "mxr9h4l3gklhj",
+    "orderInvoice": "1942"
+  },
+  {
     "id": "my8iln6limapv",
     "title": "تأكيد استلام",
     "message": "تم استلام الطلب للعميل ابراهيم عبدالله سعيد بن حميد",
@@ -3291,23 +3305,5 @@
     "category": "delivery",
     "orderId": "mxvjwz3syxm1d",
     "orderInvoice": "1982"
-  },
-  {
-    "id": "my0fda8prl0yc",
-    "title": "تأكيد استلام",
-    "message": "تم استلام الطلب للعميل علي محمود بن صديق",
-    "type": "success",
-    "time": "23/12/2026 08:47 PM",
-    "ts": 1798048023577,
-    "createdBy": "المحل",
-    "deletedBy": [],
-    "readBy": [
-      "عمر باحسين",
-      "1",
-      "اشرف"
-    ],
-    "category": "delivery",
-    "orderId": "mxvjuftizei4k",
-    "orderInvoice": "1981"
   }
 ]
