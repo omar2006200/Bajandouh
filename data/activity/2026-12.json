@@ -1,5 +1,29 @@
 [
   {
+    "id": "my8s5y0btai1r",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 1942",
+    "description": "العميل: ولاية ناجي محمد",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/12/2026 05:07 PM",
+    "ts": 1798553245547,
+    "month": "2026-12"
+  },
+  {
+    "id": "my8s5rzx3ixkc",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "29/12/2026 05:07 PM",
+    "ts": 1798553237757,
+    "month": "2026-12"
+  },
+  {
     "id": "my8iln6lncwal",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2238",
