@@ -46945,5 +46945,32 @@
     "receiptUpdatedBy": "عمر باحسين",
     "archivedAt": "30/12/2026 04:50 PM",
     "archivedBy": "عمر باحسين"
+  },
+  {
+    "invoice": "2137",
+    "branch": "الرئيسي",
+    "customerId": "c16",
+    "customerPhone": "",
+    "customer": "محمد سالم باوزير",
+    "location": "الغيل",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 10:46 AM",
+    "approvalDate": "26/12/2026 10:46 AM",
+    "id": "my4487yutu3rk",
+    "createdAt": "26/12/2026 10:46 AM",
+    "waSentCount": 0,
+    "transferredAt": "26/12/2026 01:14 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "31/12/2026 12:58 PM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "31/12/2026 12:58 PM",
+    "archivedBy": "المحل"
   }
 ]
