@@ -17,5 +17,24 @@
     "approvalDate": "02/01/2027 10:57 AM",
     "id": "mye4paf6rwp9l",
     "createdAt": "02/01/2027 10:57 AM"
+  },
+  {
+    "invoice": "2250",
+    "branch": "الرئيسي",
+    "customerId": "mvsbqno5ubmoj",
+    "customerPhone": "718753294",
+    "customer": "رجب الحضرمي",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/01/2027 10:57 AM",
+    "approvalDate": "02/01/2027 10:57 AM",
+    "id": "mye4q5g98iblo",
+    "createdAt": "02/01/2027 10:57 AM"
   }
 ]
