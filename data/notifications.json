@@ -8,7 +8,9 @@
     "ts": 1798871476274,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my44790indsbz",
     "orderInvoice": "2136"
@@ -22,7 +24,9 @@
     "ts": 1798871454106,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my4oceathvh0d",
     "orderInvoice": "2190"
@@ -36,7 +40,9 @@
     "ts": 1798871434793,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5k8ov1mtky0",
     "orderInvoice": "2223"
@@ -50,7 +56,9 @@
     "ts": 1798871424594,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5lh6zkkvgxy",
     "orderInvoice": "2234"
@@ -64,7 +72,9 @@
     "ts": 1798871410482,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my1txpj03etid",
     "orderInvoice": "2131"
@@ -78,7 +88,9 @@
     "ts": 1798871385739,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my1clofw96n2w",
     "orderInvoice": "2111"
@@ -92,7 +104,9 @@
     "ts": 1798871352010,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "mxztd1i4c5a6p",
     "orderInvoice": "2054"
@@ -106,7 +120,9 @@
     "ts": 1798734299462,
     "createdBy": "المحل",
     "deletedBy": [],
-    "readBy": [],
+    "readBy": [
+      "عمر باحسين"
+    ],
     "category": "delivery",
     "orderId": "my5l8bw9rd8qc",
     "orderInvoice": "2229"
@@ -121,7 +137,8 @@
     "createdBy": "المحل",
     "deletedBy": [],
     "readBy": [
-      "1"
+      "1",
+      "عمر باحسين"
     ],
     "category": "delivery",
     "orderId": "my4487yutu3rk",
@@ -155,7 +172,8 @@
     "deletedBy": [],
     "readBy": [
       "اشرف",
-      "1"
+      "1",
+      "عمر باحسين"
     ],
     "category": "delivery",
     "orderId": "my5lfaoms8c7z",
@@ -172,7 +190,8 @@
     "deletedBy": [],
     "readBy": [
       "اشرف",
-      "1"
+      "1",
+      "عمر باحسين"
     ],
     "category": "delivery",
     "orderId": "mxr9h4l3gklhj",
@@ -189,7 +208,8 @@
     "deletedBy": [],
     "readBy": [
       "اشرف",
-      "1"
+      "1",
+      "عمر باحسين"
     ],
     "category": "delivery",
     "orderId": "my5ngnbkyj9ev",
