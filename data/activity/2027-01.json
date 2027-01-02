@@ -1,5 +1,17 @@
 [
   {
+    "id": "mye1ksjvi0gjt",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2111",
+    "description": "العميل: ام محمد هاني بلخير",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/01/2027 09:29 AM",
+    "ts": 1798871385739,
+    "month": "2027-01"
+  },
+  {
     "id": "mye1k2iyfef7x",
     "action": "receipt-received",
     "title": "تأكيد استلام: 2054",
