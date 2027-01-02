@@ -47107,5 +47107,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "02/01/2027 09:30 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2223",
+    "branch": "الرئيسي",
+    "customerId": "c95",
+    "customerPhone": "777103760",
+    "customer": "سالم علي بالحيلف الجوهي",
+    "location": "ريدة الجوهيين",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "27/12/2026 11:02 AM",
+    "approvalDate": "27/12/2026 11:02 AM",
+    "id": "my5k8ov1mtky0",
+    "createdAt": "27/12/2026 11:02 AM",
+    "waSentCount": 0,
+    "transferredAt": "27/12/2026 05:02 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "02/01/2027 09:30 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "02/01/2027 09:30 AM",
+    "archivedBy": "المحل"
   }
 ]
