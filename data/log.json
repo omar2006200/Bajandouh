@@ -47161,5 +47161,32 @@
     "receiptUpdatedBy": "المحل",
     "archivedAt": "02/01/2027 09:30 AM",
     "archivedBy": "المحل"
+  },
+  {
+    "invoice": "2136",
+    "branch": "الرئيسي",
+    "customerId": "c105",
+    "customerPhone": "12203",
+    "customer": "ام يسلم بن مخاشن",
+    "location": "",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "26/12/2026 10:45 AM",
+    "approvalDate": "26/12/2026 10:45 AM",
+    "id": "my44790indsbz",
+    "createdAt": "26/12/2026 10:45 AM",
+    "waSentCount": 0,
+    "transferredAt": "26/12/2026 01:14 PM",
+    "transferredBy": "اشرف",
+    "receiptStatus": "تم",
+    "receiptUpdatedAt": "02/01/2027 09:31 AM",
+    "receiptUpdatedBy": "المحل",
+    "archivedAt": "02/01/2027 09:31 AM",
+    "archivedBy": "المحل"
   }
 ]
