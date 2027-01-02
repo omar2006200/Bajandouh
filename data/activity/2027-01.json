@@ -1,5 +1,29 @@
 [
   {
+    "id": "myegjd0ffvc29",
+    "action": "receipt-received",
+    "title": "تأكيد استلام: 2193",
+    "description": "العميل: احمد حسين علي باعلوي",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/01/2027 04:28 PM",
+    "ts": 1798896513183,
+    "month": "2027-01"
+  },
+  {
+    "id": "myegj1f9jnz3x",
+    "action": "login",
+    "title": "تسجيل دخول: المحل",
+    "description": "الدور: عامل",
+    "type": "success",
+    "orderId": null,
+    "user": "المحل",
+    "time": "02/01/2027 04:28 PM",
+    "ts": 1798896498165,
+    "month": "2027-01"
+  },
+  {
     "id": "mye77221ojhi5",
     "action": "add-order",
     "title": "طلب جديد: 2252",
