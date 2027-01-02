@@ -55,5 +55,24 @@
     "approvalDate": "02/01/2027 11:51 AM",
     "id": "mye6nc33qn3um",
     "createdAt": "02/01/2027 11:51 AM"
+  },
+  {
+    "invoice": "2252",
+    "branch": "الرئيسي",
+    "customerId": "mxxjtks5yb3kx",
+    "customerPhone": "770028625",
+    "customer": "ام عمر سليمان العكبري",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/01/2027 12:07 PM",
+    "approvalDate": "02/01/2027 12:07 PM",
+    "id": "mye77221fi3ym",
+    "createdAt": "02/01/2027 12:07 PM"
   }
 ]
