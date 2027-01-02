@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "invoice": "2249",
+    "branch": "الرئيسي",
+    "customerId": "mwkwzeqinwusk",
+    "customerPhone": "737471066",
+    "customer": "ام عبدالله باعطيه",
+    "location": "المكلا",
+    "status": "جاهز",
+    "receiptMethod": "المحل",
+    "driver": "عبدالرحمن باجندوح",
+    "driverPhone": "733853185",
+    "notes": "كيس اصفر",
+    "customData": {},
+    "lastEditBy": "اشرف",
+    "updatedAt": "02/01/2027 10:57 AM",
+    "approvalDate": "02/01/2027 10:57 AM",
+    "id": "mye4paf6rwp9l",
+    "createdAt": "02/01/2027 10:57 AM"
+  }
+]
